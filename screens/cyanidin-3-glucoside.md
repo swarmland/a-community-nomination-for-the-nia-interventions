@@ -10,7 +10,12 @@
 
 ## Fly survival evidence
 
-A Drosophila study tested honeysuckle extract and its constituent C3G in separate treatments. The authors report lifespan increases of up to 8% in their summary of the 100 µM results. That summary covers multiple treatment and endpoint comparisons. A reviewer should use the individual C3G arms to assign an estimate by sex and endpoint before using a numerical fly effect in candidate ranking. This adds a second invertebrate model with direct survival measurements. [Primary fly study, PMID 35122571](https://pubmed.ncbi.nlm.nih.gov/35122571/)
+Golubev et al.’s main Table 3 separates purified C3G from the honeysuckle extract. At 100 µM C3G, the reported 8% increase applies to **male age at 90% mortality**. Neither sex had a significant median increase in this comparison. Each row below combines two replicates. P values use the authors’ Holm–Bonferroni correction. [Primary study, Table 3](https://link.springer.com/article/10.1007/s10522-022-09954-1/tables/3)
+
+| Sex (control / treated flies) | Median, control → C3G | Age at 90% mortality, control → C3G |
+| --- | --- | --- |
+| Male (251 / 273) | 57 → 53 days (−7%, adjusted P = 0.999) | 64 → 69 days (+8%, adjusted P displayed as 0 at the table’s precision) |
+| Female (260 / 262) | 60 → 62 days (+3%, adjusted P = 0.648) | 72 → 74 days (+3%, adjusted P = 0.16) |
 
 Golubev et al.’s Supplementary Table 4 gives separate results for the da-GAL4 and UAS(RNAi)-Sirt6 parental lines. In the da-GAL4 line, median lifespan was 42 days in controls and at 100 µM C3G in each sex. The 90th-percentile age rose from 52 to 56 days in males and from 58 to 63 days in females (Bonferroni-adjusted Wang–Allison P = 0.461 and 0.198, respectively). These particular comparisons do not demonstrate an increase in median or late survival. The parental-line results should be kept separate from the primary survival cohort and the crossed knockdown flies. [Supplementary Table 4](https://static-content.springer.com/esm/art%3A10.1007%2Fs10522-022-09954-1/MediaObjects/10522_2022_9954_MOESM1_ESM.docx)
 
