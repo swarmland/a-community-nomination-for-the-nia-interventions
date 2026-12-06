@@ -10,6 +10,13 @@ A search on 6 December 2026 found indexed NIA intervention rows through the 2025
 
 The 2026 publication that includes AKG explicitly identifies its experimental cohort as **C2022**. Using publication year as cohort year would place those arms four years too late and could make a historical list look current. Record the cohort named in the methods or selection notice alongside its publication date. [ITP cohort report](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356140/)
 
+## Reserve candidates excluded by a direct match
+
+| Candidate screened | Matching ITP intervention | Decision |
+| --- | --- | --- |
+| D-glucosamine | Glucosamine sulfate (Gsa), 2025 cohort, 5,500 ppm from seven months. NIA lists testing in progress. | Exclude from the untested-compound milestone. The separate late-start mouse study is relevant to efficacy, but the NIA cohort establishes overlap. [NIA table](https://www.nia.nih.gov/es/node/45) · [Weimer et al., Figure 3](https://doi.org/10.1038/ncomms4563) |
+| 4-phenylbutyrate | PBA, 2019 cohort, 1,000 ppm from nine months. The ITP publication reports no significant lifespan effect in either sex at the dose and schedule tested. | Exclude from the milestone. Searching the full name also distinguishes PBA from other butyrate compounds. [NIA table](https://www.nia.nih.gov/es/node/45) · [ITP survival study, PMID 38041783](https://pubmed.ncbi.nlm.nih.gov/38041783/) |
+
 ## Selections, pilots and lifespan cohorts
 
 NIA's 18 February 2026 call sought proposals for **2027 study entry**. It set a 27 February 2026 receipt deadline and anticipated about five acceptances. It names no selected compounds. For each candidate, check announced selections for future study entry as well as cohorts already under way, and record the notice date separately from the planned entry year. [NIA call, NOT-AG-25-014](https://grants.nih.gov/grants/guide/notice-files/NOT-AG-25-014.html)
