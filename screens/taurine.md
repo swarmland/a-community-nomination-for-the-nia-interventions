@@ -1,0 +1,5 @@
+# Taurine reserve-candidate screen
+
+**Exclude from the ten untested candidates.** On 6 December 2026, the indexed NIA Supported Interventions table identified taurine (Tau) in the 2025 cohort at 6,000 ppm in feed, starting at seven months of age, with status “In Progress”. The candidate name matches the tested agent directly. One verified trial suffices to establish overlap regardless of whether the table covers newer selections or every combination arm. [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
+Singh et al. compared daily oral taurine with vehicle from age 14 months in wild-type C57BL/6J mice. Figure 1D presents female survival and Figure 1E presents male survival. The authors report increased median lifespan in both sexes, in the range of 10–12%. The 2025 longitudinal study assessed how circulating taurine changes with age, a different question from whether treatment changes survival. Neither result changes the direct ITP cohort match. [Mouse survival study, Figure 1D–E](https://doi.org/10.1126/science.abn9257) · [Longitudinal biomarker study](https://doi.org/10.1126/science.adl2116)
