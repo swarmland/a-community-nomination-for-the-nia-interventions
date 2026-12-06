@@ -63,6 +63,8 @@ NIA invites prospective applicants to discuss candidates with an ITP principal i
 
 > We are preparing a community nomination for the Interventions Testing Program. The public cohort rows we could verify extend through 2025. Where can we find the complete list of interventions selected since then, including combination arms? Does that list cover pilots as well as lifespan cohorts, and through what date is it current?
 >
-> If a complete roster is unavailable, could you identify any prior or current ITP overlap for ergothioneine, spermidine, fucoxanthin, β-nicotinamide mononucleotide (NMN), rilmenidine, trans-4,4′-dimethoxychalcone, L-carnosine, L-theanine, lithocholic acid, or trans-pterostilbene? We would record each match with its formulation, cohort and pilot or lifespan status.
+> We have one question about the historical record. Michigan listed spermidine as a preliminary 2011 selection while pilot studies were underway. Was spermidine administered to ITP mice, and is there a public record of the final decision? [Michigan cohort account](https://websites.umich.edu/~millerr/ITP.htm)
+>
+> If a complete roster is unavailable, could you identify any known pilot or lifespan-study overlap for the other nine candidates (ergothioneine, fucoxanthin, β-nicotinamide mononucleotide, rilmenidine, trans-4,4′-dimethoxychalcone, L-carnosine, L-theanine, lithocholic acid and trans-pterostilbene) or our two reserves (SRT1720 and cyanidin-3-glucoside, also called kuromanin)? For any match, the formulation, cohort and study stage would help us interpret it.
 
 This draft records no contact or response. When evidence becomes available, record its date, scope and source in each affected dossier. A response about a subset of compounds or cohorts resolves only that subset.
