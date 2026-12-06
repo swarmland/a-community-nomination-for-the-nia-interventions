@@ -35,6 +35,10 @@ Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin
 3. Cross-check the [ITP DCC](https://phenome.jax.org/projects/ITP1), the [ITP publication index](https://mouseion.jax.org/itp_pubs/), and dated selection announcements for the candidate itself. Preserve source links and distinguish compound administration from measurement as a metabolite.
 4. If searches return no candidate match, report the specific sources and cohort years checked. Where newer selections exist and complete coverage remains unverified, record eligibility as unresolved. A compound with unresolved eligibility needs further evidence before it counts toward the ten.
 
+### Running the row check
+
+Copy the NIA table cells to a UTF-8 text file, preserving tab or pipe separators and one row per line. From the repository root run `python3 checks/search-cohort-table.py roster.tsv trametinib taurine resveratrol spermidine SRT1720`. For the 13 April 2026 table, the check read 118 rows and returned 1, 1, 3, 0 and 0 matches respectively. The search matches whole names or phrases within the compound cell after case and punctuation normalization. Supply alternate spellings, abbreviations and salt names explicitly. Record the source, retrieval date and cohort coverage with the output. A zero result applies only to the supplied names and rows. [Row check](search-cohort-table.py)
+
 ## Resolving the missing cohort roster
 
 NIA invites prospective applicants to discuss candidates with an ITP principal investigator before submission. A dated, complete intervention list is preferable because reviewers can repeat the check for every candidate. The following inquiry is ready for a project representative to use. [NIA program contacts](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) · [NIA description of pre-submission discussions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp)
