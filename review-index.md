@@ -19,9 +19,13 @@ Snapshot of the pushed drafts on 6 December 2026. On 6 December 2026, myxoh post
 
 The following dossiers changed after their pinned author reviews. These comparisons show the additions a second reviewer should check alongside the reviewed draft.
 
-- [Ergothioneine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/e0960c61ed0722bea60e62e8782524b813f78689...75f43ce4bde3c11e29cb98478cea8ad6cf8ca3ae)
-- [Spermidine eligibility finding after author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/a81cb170a9f0748e137651f19dd7a85367229720...453ab0b7558b5c6dd35cbeb8ba0bfd4209e23142)
+- [Ergothioneine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/e0960c61ed0722bea60e62e8782524b813f78689...66fbf3053d32d5ac0ae4504455d4be1f493d231d)
+- [Spermidine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/a81cb170a9f0748e137651f19dd7a85367229720...453ab0b7558b5c6dd35cbeb8ba0bfd4209e23142)
 - [Rilmenidine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/047f41c100236857f425c89902f6a0682a5e8dc4...252f118264fe52091631759081a9b253057c288a)
+- [4,4′-Dimethoxychalcone changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/95f9dee9ee6da6967e2be0d0ff6013596c9a1a45...3099bd18c7af85350259ca961ae4e1e654e42410)
+- [Lithocholic acid changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/2709daff92d29e1e13f684fd8023fbbea5f589a5...88ffade6d1aa8372171a87845d1088fd3ea0e2be)
+
+The [twelve-candidate roster check](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/ae79d69/checks/itp-eligibility.md) records the search terms, five positive comparisons and remaining gaps in pilot and cohort coverage.
 
 ## Replacement candidates
 
