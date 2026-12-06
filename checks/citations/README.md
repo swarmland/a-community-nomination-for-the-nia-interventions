@@ -87,3 +87,13 @@ PubMed linked the following records in CommentsCorrectionsList.
 - PMID 27841876 carries CommentIn for PMID 28408448.
 - PMID 30783116 carries CommentIn for PMID 31114793.
 - PMID 30783116 carries CommentIn for PMID 31248332.
+
+## Follow-up on three feeding studies
+
+These checks cover sources added after the pinned snapshot. The original counts above apply to that snapshot.
+
+| Dossier revision | Identifier check on 6 December 2026 |
+| --- | --- |
+| [Carnosine, 97a745a](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/97a745a/dossiers/carnosine.md) | Crossref returned HTTP 404 for DOI 10.51029/jtnrs.36.0_66. The DOI Foundation identifies JaLC as its registration agency, and the DOI resolved to the study on J-STAGE (HTTP 200). The publisher lists a correction dated 15 December 2021 and describes its details in Japanese. [Registration agency](https://doi.org/ra/10.51029/jtnrs.36.0_66) · [Publisher record](https://www.jstage.jst.go.jp/article/jtnrs/36/0/36_66/_article/-char/en) |
+| [Fucoxanthin, ca71c38](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/ca71c38/dossiers/fucoxanthin.md) | Crossref resolved 10.1007/s13765-016-0151-1 to the mouse study of Phaeodactylum tricornutum. The registry record returned no entries in the two update fields checked, `update-to` and `updated-by`. [Crossref record](https://api.crossref.org/works/10.1007/s13765-016-0151-1) |
+| [Spermidine, 7c652f9](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/7c652f9/dossiers/spermidine.md) | Crossref resolved 10.1016/j.fct.2023.114428 to the spermidine trihydrochloride toxicity study. Both checked update fields were empty. PubMed 38163454 reports the same DOI. [Crossref record](https://api.crossref.org/works/10.1016/j.fct.2023.114428) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38163454/) |
