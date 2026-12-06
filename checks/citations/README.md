@@ -1,0 +1,47 @@
+# DOI and PubMed audit · 6 December 2026
+
+The ten pinned drafts contain 32 Markdown links bearing a DOI or PMID. All 16 directly linked DOIs resolved in Crossref. All 19 explicit PMIDs resolved in PubMed. Six DOI links also label a PMID; each pair agrees with the PubMed DOI. Title and identity checks support source tracing. Scientific claims, eligibility and reviewer sign-offs require separate verification.
+
+## Publication records
+
+| Dossier | Registry title | DOI | PMID | Links in draft |
+| --- | --- | --- | --- | ---: |
+| carnosine | Effect of Carnosine on Age-Induced Changes in Senescence-Accelerated Mice | [DOI](https://doi.org/10.1089/rej.1.1999.2.337) | No PubMed match in lookup | 2 |
+| carnosine | Effect of beta-alanine and carnosine supplementation on muscle contractility in mice. | [DOI](https://doi.org/10.1249/MSS.0b013e31826cdb68) | [22895378](https://pubmed.ncbi.nlm.nih.gov/22895378/) | 1 |
+| carnosine | Iron scavenging and suppression of collagen cross-linking underlie antifibrotic effects of carnosine in the heart with obesity. | [DOI](https://doi.org/10.3389/fphar.2023.1275388) | [38348353](https://pubmed.ncbi.nlm.nih.gov/38348353/) | 1 |
+| dimethoxychalcone | The flavonoid 4,4'-dimethoxychalcone promotes autophagy-dependent longevity across species. | [DOI](https://doi.org/10.1038/s41467-019-08555-w) | [30783116](https://pubmed.ncbi.nlm.nih.gov/30783116/) | 1 |
+| ergothioneine | Ergothioneine promotes longevity and healthy aging in male mice. | [DOI](https://doi.org/10.1007/s11357-024-01111-5) | [38446314](https://pubmed.ncbi.nlm.nih.gov/38446314/) | 2 |
+| ergothioneine | Reproductive safety evaluation of L-Ergothioneine. | [DOI](https://doi.org/10.1016/j.fct.2015.02.019) | [25736892](https://pubmed.ncbi.nlm.nih.gov/25736892/) | 3 |
+| ergothioneine | Distribution and accumulation of dietary ergothioneine and its metabolites in mouse tissues. | [DOI](https://doi.org/10.1038/s41598-018-20021-z) | [29371632](https://pubmed.ncbi.nlm.nih.gov/29371632/) | 1 |
+| ergothioneine | Multi-tissue metabolomic signatures of five longevity interventions converge on ergothioneine and lipid remodeling in male UM-HET3 mice. | [DOI](https://doi.org/10.3389/fragi.2026.1972744) | [43065872](https://pubmed.ncbi.nlm.nih.gov/43065872/) | 1 |
+| fucoxanthin | Transcriptome analysis reveals mechanisms of geroprotective effects of fucoxanthin in Drosophila. | [DOI](https://doi.org/10.1186/s12864-018-4471-x) | [29504896](https://pubmed.ncbi.nlm.nih.gov/29504896/) | 1 |
+| fucoxanthin | The distribution and accumulation of fucoxanthin and its metabolites after oral administration in mice. | [DOI](https://doi.org/10.1017/S0007114508199007) | [19173766](https://pubmed.ncbi.nlm.nih.gov/19173766/) | 1 |
+| fucoxanthin | Identification and tissue distribution of fucoxanthinol and amarouciaxanthin A fatty acid esters in fucoxanthin-fed mice. | [DOI](https://doi.org/10.1016/j.foodchem.2022.135318) | [36608549](https://pubmed.ncbi.nlm.nih.gov/36608549/) | 1 |
+| fucoxanthin | Single and repeated oral dose toxicity study of fucoxanthin (FX), a marine carotenoid, in mice. | [DOI](https://doi.org/10.2131/jts.34.501) | [19797858](https://pubmed.ncbi.nlm.nih.gov/19797858/) | 1 |
+| fucoxanthin | [Single and 13-week oral toxicity study of fucoxanthin oil from microalgae in rats]. | [DOI](https://doi.org/10.3358/shokueishi.52.183) | [21720124](https://pubmed.ncbi.nlm.nih.gov/21720124/) | 1 |
+| l-theanine | Theanine intake improves the shortened lifespan, cognitive dysfunction and behavioural depression that are induced by chronic psychosocial stress in mice. | [DOI](https://doi.org/10.3109/10715762.2011.566869) | [21425911](https://pubmed.ncbi.nlm.nih.gov/21425911/) | 1 |
+| l-theanine | A 13-week dietary toxicity and toxicokinetic study with l-theanine in rats. | [DOI](https://doi.org/10.1016/j.fct.2006.03.014) | [16759779](https://pubmed.ncbi.nlm.nih.gov/16759779/) | 1 |
+| l-theanine | Evaluation of resveratrol, green tea extract, curcumin, oxaloacetic acid, and medium-chain triglyceride oil on life span of genetically heterogeneous mice. | [DOI](https://doi.org/10.1093/gerona/gls070) | [22451473](https://pubmed.ncbi.nlm.nih.gov/22451473/) | 1 |
+| lithocholic-acid | Lithocholic acid phenocopies anti-ageing effects of calorie restriction. | [DOI](https://doi.org/10.1038/s41586-024-08329-5) | [39695227](https://pubmed.ncbi.nlm.nih.gov/39695227/) | 2 |
+| lithocholic-acid | Author Correction: Lithocholic acid phenocopies anti-ageing effects of calorie restriction. | [DOI](https://doi.org/10.1038/s41586-025-08693-w) | [39875609](https://pubmed.ncbi.nlm.nih.gov/39875609/) | 1 |
+| nicotinamide-mononucleotide | Long-term NMN treatment increases lifespan and healthspan in mice in a sex dependent manner | [DOI](https://doi.org/10.21203/rs.3.rs-10913337/v1) | No PubMed match in lookup | 1 |
+| nicotinamide-mononucleotide | LONG-TERM NMN TREATMENT INCREASES LIFESPAN AND HEALTHSPAN IN MICE IN A SEX DEPENDENT MANNER | [DOI](https://doi.org/10.1093/geroni/igad104.3459) | No PubMed match in lookup | 1 |
+| nicotinamide-mononucleotide | Long-term NMN treatment increases lifespan and healthspan in mice in a sex dependent manner. | [DOI](https://doi.org/10.1101/2024.06.21.599604) | [38979132](https://pubmed.ncbi.nlm.nih.gov/38979132/) | 1 |
+| nicotinamide-mononucleotide | Long-Term Administration of Nicotinamide Mononucleotide Mitigates Age-Associated Physiological Decline in Mice. | [DOI](https://doi.org/10.1016/j.cmet.2016.09.013) | [28068222](https://pubmed.ncbi.nlm.nih.gov/28068222/) | 1 |
+| pterostilbene | Pterostilbene Promotes Mean Lifespan in Both Male and Female Drosophila Melanogaster Modulating Different Proteins in the Two Sexes. | [DOI](https://doi.org/10.1155/2022/1744408) | [35222791](https://pubmed.ncbi.nlm.nih.gov/35222791/) | 1 |
+| pterostilbene | Low-dose pterostilbene, but not resveratrol, is a potent neuromodulator in aging and Alzheimer's disease. | [DOI](https://doi.org/10.1016/j.neurobiolaging.2011.08.015) | [21982274](https://pubmed.ncbi.nlm.nih.gov/21982274/) | 1 |
+| rilmenidine | Rilmenidine extends lifespan and healthspan in Caenorhabditis elegans via a nischarin I1-imidazoline receptor. | [DOI](https://doi.org/10.1111/acel.13774) | [36670049](https://pubmed.ncbi.nlm.nih.gov/36670049/) | 1 |
+| spermidine | Cardioprotection and lifespan extension by the natural polyamine spermidine. | [DOI](https://doi.org/10.1038/nm.4222) | [27841876](https://pubmed.ncbi.nlm.nih.gov/27841876/) | 1 |
+| spermidine | Increased polyamine intake inhibits age-associated alteration in global DNA methylation and 1,2-dimethylhydrazine-induced tumorigenesis. | [DOI](https://doi.org/10.1371/journal.pone.0064357) | [23696883](https://pubmed.ncbi.nlm.nih.gov/23696883/) | 1 |
+
+## Linked updates
+
+- The lithocholic acid article and its published correction link to one another in PubMed and Crossref. The correction concerns an extended-data histology image. The dossier cites both. [Correction](https://doi.org/10.1038/s41586-025-08693-w)
+- PubMed identifies the ergothioneine metabolomics article as an update of a preprint. The draft cites the journal article. [Journal record](https://pubmed.ncbi.nlm.nih.gov/43065872/)
+- The spermidine and dimethoxychalcone records link to commentaries. PubMed classifies these links as CommentIn. No retrieved PubMed record carried a retraction notice. Registry metadata can change.
+
+## Reproduction
+
+Read each revision and path in revisions.tsv with git show REV:PATH. Fetch the corresponding evidence branches if the objects are absent. Extract DOI URLs and PubMed URLs plus PMID labels in Markdown links. The accompanying script prints the 32 matching links as tab-separated rows. Run it from a checkout with Python 3.
+
+For each explicit DOI, retrieve the Crossref works record. Inspect title, subtype, update-to and updated-by. Resolve additional PubMed identifiers with the Europe PMC search expression SRC:MED AND (DOI:"…" OR …), then retrieve all explicit and mapped PMIDs using NCBI EFetch (db=pubmed, retmode=xml). Compare the DOI in each PubMed ArticleIdList against the linked DOI. Inspect CommentsCorrectionsList and publication types. The combined PubMed lookup returned 24 records. Absence of a PubMed match for a DOI only describes this lookup.
