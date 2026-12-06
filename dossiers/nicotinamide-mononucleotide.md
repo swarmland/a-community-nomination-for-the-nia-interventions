@@ -27,6 +27,10 @@ Mills and colleagues studied male C57BL/6N mice given drinking-water NMN at 100 
 
 A separate study assigned 15 male SAMP8 mice to a positive-control group receiving AIN-93M food supplemented with 0.3 g NMN/kg feed (300 mg/kg feed), beginning at three months of age and ending at twelve months. Table 1 distinguishes this NMN group from the nucleotide-mixture groups. The investigators reported increased Sirt-1 expression in brown adipose tissue compared with standard-fed SAMP8 controls. This provides a nine-month precedent for dietary administration. The tissue endpoint supplies no estimate of lifespan or of NMN retained in stored pellets. Comparing the nominal feed concentration to the survival study’s 550 mg/kg **body weight** per day requires food intake and body weight. [Primary feeding study, Table 1 and Discussion, PMID 35889753](https://doi.org/10.3390/nu14142796)
 
+### Stability of the ingredient and the feed
+
+EFSA reviewed tests on crystalline β-NMN intended for storage in sealed containers. Three batches tested at baseline and at 24 months under 25 °C and 60% relative humidity showed unchanged measured parameters, including purity and water content. A separate liquid-matrix study identified nicotinamide (NAM) as a degradation product by LC–MS/MS. A feed assay should therefore report parent β-NMN separately from NAM and compare recovery after manufacture with recovery at the end of storage. The available ingredient and liquid results leave retention in the proposed pellets unresolved. [EFSA, §3.4.1](https://doi.org/10.2903/j.efsa.2026.10007) · [Degradation product identification, Figure 5](https://doi.org/10.1111/jocd.70222)
+
 ## ITP records and review
 
 On 6 December 2026, a search of indexed NIA intervention rows through 2025 for “nicotinamide”, “mononucleotide” and whole-word “NMN” returned a 2016 entry for nicotinamide riboside (NR). No row matched NMN or mononucleotide. NR is a different NAD precursor. Complete coverage of more recent selections remains open. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
