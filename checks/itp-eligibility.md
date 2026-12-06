@@ -6,7 +6,9 @@ A search on 6 December 2026 found indexed NIA intervention rows through the 2025
 | --- | --- | --- |
 | Alpha-ketoglutarate (AKG) | NIA rows for 2020 and 2022. The investigators subsequently reported a UM-HET3 survival experiment including AKG. [NIA table](https://www.nia.nih.gov/es/node/45) · [ITP publication, PMID 41843349](https://pubmed.ncbi.nlm.nih.gov/41843349/) | Prior ITP testing is established. Confirm which arm and formulation a newly proposed intervention would duplicate. |
 | Urolithin A (Uro) | The indexed NIA table lists the 2025 cohort as in progress. [NIA table](https://www.nia.nih.gov/es/node/45) | A published lifespan result is unnecessary to establish overlap with this cohort. |
-| LNS8801 | No LNS8801 name match in the retrieved cohort rows through 2025. The sponsor announced ITP selection on 9 June 2026. [Sponsor’s dated announcement in News and Updates](https://linnaeustx.com/) | Record a sponsor-reported selection. Its announcement gives no complete roster, completed survival outcome, or proof that dosing began. |
+| LNS8801 | No LNS8801 name match in the retrieved cohort rows through 2025. On 9 June 2026 the sponsor reported completed pilot testing and selection for lifespan testing in the **2026 cohort**. [Dated Linnaeus Therapeutics announcement](https://www.globenewswire.com/news-release/2026/06/09/3308743/0/en/linnaeus-therapeutics-announces-selection-of-lns8801-into-the-national-institute-on-aging-interventions-testing-program.html) | Record a sponsor-reported selection. Its announcement gives no complete roster, completed survival outcome, or proof that dosing began. |
+
+The 2026 publication that includes AKG explicitly identifies its experimental cohort as **C2022**. Using publication year as cohort year would place those arms four years too late and could make a historical list look current. Record the cohort named in the methods or selection notice alongside its publication date. [ITP cohort report](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356140/)
 
 ## Repeating the check
 
