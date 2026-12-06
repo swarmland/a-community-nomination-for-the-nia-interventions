@@ -48,6 +48,10 @@ A separate mouse study measured ergothioneine in ten tissues by LC-MS/MS. Male C
 
 In the rat feeding study, systemic exposure increased less than proportionally with dietary dose. The investigators observed no treatment effect on the reproductive endpoints they assessed, including fertility and litter viability. They identify the feed used for studies 2 and 3 as SAFE A04 C P2.5. This identifies the tested matrix and the scope of the safety observations. A quantitative assay of retention and homogeneity in the proposed ITP feed remains outstanding. [Forster et al., dietary administration and reproductive endpoints](https://doi.org/10.1016/j.fct.2015.02.019)
 
+### What the rat studies establish about formulation and exposure
+
+Marone et al. verified dose concentration and homogeneity by HPLC during a 90-day rat study. The administered material was a gavage solution. Although the rats also received standard chow, the analytical results apply to the solution. A separate dietary study by Heath et al. found gradual erythrocyte accumulation when rats consumed a diet containing 0.1% synthetic ergothioneine. This supports checking the blood fraction and sampling time when interpreting dietary uptake, especially when comparing plasma with whole-blood results. Neither record verifies stability of the proposed ITP pellets. [Marone et al., dose-analysis methods](https://doi.org/10.1177/1091581816653375) · [Heath et al., dietary experiment and Table 2](https://doi.org/10.1042/bj0500530)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
