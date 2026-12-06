@@ -4,13 +4,28 @@
 
 ## Mouse survival evidence
 
-| Cohort | Initially allocated, both sexes | Removed during follow-up | Male median change | Female median change |
+| Cohort | Initially allocated, both sexes | Removed during follow-up | Male change reported in main text | Female change reported in main text |
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 679 | 37 | +5.1% | +10.3% |
 | 2 | 687 | 56 | +9.6% | +8.3% |
 | 3 | 622 | 33 | +9.4% | +12.5% |
 
 The paper reports five survival comparisons with P > 0.05. The exception was cohort 2 females (P = 0.0466). These percentages describe changes in medians, whereas the reported P values pertain to survival comparisons. Selecting the one nominally significant comparison would overstate the evidence. The Methods describe the removals as censored and excluded from the lifespan calculation. They also report animals still alive at study closure, so initial counts minus removals are not event counts. [Figure 4g, Methods and Supplementary Table 4](https://doi.org/10.1038/s41586-024-08329-5)
+
+### What denominator produces the reported percentages?
+
+Supplementary Table 4 reports median lifespan as age in days. Calculating the percentage change in median age from these values gives smaller numbers than the main text. Starting the clock at treatment instead answers a different question. The last column below illustrates remaining median life using 365 days as the assumed start. That is a sensitivity calculation; the exact treatment day for each animal was unavailable in these files.
+
+| Cohort and sex | Vehicle median age (days) | LCA median age (days) | Gain (days) | Gain / vehicle median age | Gain / (vehicle median age − 365) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 male | 779 | 800 | 21 | 2.70% | 5.07% |
+| 1 female | 750 | 793 | 43 | 5.73% | 11.17% |
+| 2 male | 800 | 842 | 42 | 5.25% | 9.66% |
+| 2 female | 786 | 821 | 35 | 4.45% | 8.31% |
+| 3 male | 790 | 830 | 40 | 5.06% | 9.41% |
+| 3 female | 765 | 815 | 50 | 6.54% | 12.50% |
+
+Using remaining life closely approximates five of the six percentages in the main text. For cohort 1 females, neither calculation reproduces the stated 10.3%. Use the absolute medians when comparing compounds until that discrepancy is reconciled. The supplementary PDF includes death and censor counts but supplies summary rows. The linked Figure 4 workbook contains sheets for panels 4c and 4f, so it cannot supply the individual event times for panel 4g. These calculations check the reported summaries; they do not independently refit the survival curves. [Supplementary Table 4, Figure 4g rows](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08329-5/MediaObjects/41586_2024_8329_MOESM7_ESM.pdf) · [Figure 4 source workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08329-5/MediaObjects/41586_2024_8329_MOESM10_ESM.xlsx)
 
 The January 2025 correction replaced a duplicated histology image in Extended Data Figure 7j and added source data. Its scope was the muscle images. [Publisher correction](https://doi.org/10.1038/s41586-025-08693-w)
 
