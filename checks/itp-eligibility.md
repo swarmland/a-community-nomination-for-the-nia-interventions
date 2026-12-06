@@ -39,6 +39,20 @@ Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin
 
 Copy the NIA table cells to a UTF-8 text file, preserving tab or pipe separators and one row per line. From the repository root run `python3 checks/search-cohort-table.py roster.tsv trametinib taurine resveratrol spermidine SRT1720`. For the 13 April 2026 table, the check read 118 rows and returned 1, 1, 3, 0 and 0 matches respectively. The search matches whole names or phrases within the compound cell after case and punctuation normalization. Supply alternate spellings, abbreviations and salt names explicitly. Record the source, retrieval date and cohort coverage with the output. A zero result applies only to the supplied names and rows. [Row check](search-cohort-table.py)
 
+### Shortlist verification, 6 December 2026
+
+The following command checked the ten original candidates and both open reserves against the same 118 rows. Each candidate term returned zero matches.
+
+```sh
+python3 checks/search-cohort-table.py roster.tsv \
+  ergothioneine ERGO EGT spermidine fucoxanthin 'nicotinamide mononucleotide' NMN \
+  rilmenidine oxaminozoline 'S 3341' S3341 dimethoxychalcone DMC carnosine L-carnosine \
+  theanine 'lithocholic acid' lithocholate LCA pterostilbene \
+  'cyanidin-3-glucoside' 'cyanidin-3-O-glucoside' kuromanin C3G SRT1720 SRT-1720
+```
+
+Checks on the same input found nicotinamide riboside in 2016, ursodeoxycholic acid in 2011, green tea extract in 2007, trametinib in 2024 and taurine in 2025. Nicotinamide riboside and ursodeoxycholic acid are distinct from NMN and lithocholic acid respectively. The extract row has no ingredient assay. The historical preliminary selection of spermidine remains a positive finding outside this table. Each candidate still needs review against current selections and prior pilots. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [Michigan preliminary selections](https://websites.umich.edu/~millerr/ITP.htm)
+
 ## Resolving the missing cohort roster
 
 NIA invites prospective applicants to discuss candidates with an ITP principal investigator before submission. A dated, complete intervention list is preferable because reviewers can repeat the check for every candidate. The following inquiry is ready for a project representative to use. [NIA program contacts](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) · [NIA description of pre-submission discussions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp)
