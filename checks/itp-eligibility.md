@@ -10,6 +10,12 @@ A search on 6 December 2026 found indexed NIA intervention rows through the 2025
 
 The 2026 publication that includes AKG explicitly identifies its experimental cohort as **C2022**. Using publication year as cohort year would place those arms four years too late and could make a historical list look current. Record the cohort named in the methods or selection notice alongside its publication date. [ITP cohort report](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356140/)
 
+## Selections, pilots and lifespan cohorts
+
+NIA's 18 February 2026 call sought proposals for **2027 study entry**. It set a 27 February 2026 receipt deadline and anticipated about five acceptances. It names no selected compounds. For each candidate, check announced selections for future study entry as well as cohorts already under way, and record the notice date separately from the planned entry year. [NIA call, NOT-AG-25-014](https://grants.nih.gov/grants/guide/notice-files/NOT-AG-25-014.html)
+
+NIA assigns the Steering Committee the decision on which Stage I studies proceed to Stage II. The program also distinguishes real-time sharing of pilot data among centers from public dissemination of published data. A candidate could therefore have undergone an ITP pilot without appearing in a published lifespan cohort. Record a documented pilot separately and leave its progression unresolved until a source confirms it. [NIA cooperative agreement, Sections I and VI](https://grants.nih.gov/grants/guide/rfa-files/RFA-AG-24-002.html)
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
