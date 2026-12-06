@@ -10,6 +10,12 @@ Unno et al. studied male SAMP10 mice. Mice exposed to confrontational housing be
 
 Borzelleca et al. administered a specified L-theanine product, Suntheanine, in feed to male and female Sprague-Dawley rats for 13 weeks. The authors report a study-specific no-observed-adverse-effect level of 4,000 mg/kg body weight/day, the highest exposure tested. This value describes the rat toxicology study. For a mouse nomination, the intended exposure, measured concentration in feed, stability after processing and storage, ingredient identity, and current availability and price require independent verification. [Primary dietary study, PMID 16759779](https://pubmed.ncbi.nlm.nih.gov/16759779/)
 
+### What the diet study actually verified
+
+The carrier was Harlan Teklad Certified Rodent Diet 8728 CM. The team prepared fresh diets weekly and adjusted the concentration to maintain target exposure as the rats grew. The Methods report periodic checks for concentration, homogeneity and stability. I could verify that the checks were performed; I could not verify a percentage retained after a specified storage interval or after pelleting from that passage. The dosing schedule therefore supplies neither one fixed feed concentration nor a validated shelf life for ITP chow. [Borzelleca et al., §§2.1–2.2](https://doi.org/10.1016/j.fct.2006.03.014)
+
+At the two higher target exposures, 3,000 and 4,000 mg/kg body weight/day, the investigators observed lower food consumption and body weight in males and females. They suggested palatability as an explanation and retained their reported NOAEL. For a survival experiment this matters even if the compound produces no overt toxicity: lower food intake changes both energy intake and the amount of test material consumed. Review intake and body weight alongside achieved exposure when assessing a proposed mouse diet. [Results §3.3, Figures 2–5](https://doi.org/10.1016/j.fct.2006.03.014)
+
 ## Prior ITP testing
 
 | Check on 6 December 2026 | Result |
