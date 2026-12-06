@@ -1,0 +1,16 @@
+# How current is the ITP eligibility search?
+
+A search on 6 December 2026 found indexed NIA intervention rows through the 2025 cohort. A separate announcement identified a selection in June 2026. This date difference affects each candidate dossier.
+
+| Control | What the sources show | How to interpret the result |
+| --- | --- | --- |
+| Alpha-ketoglutarate (AKG) | NIA rows for 2020 and 2022. The investigators subsequently reported a UM-HET3 survival experiment including AKG. [NIA table](https://www.nia.nih.gov/es/node/45) · [ITP publication, PMID 41843349](https://pubmed.ncbi.nlm.nih.gov/41843349/) | Prior ITP testing is established. Confirm which arm and formulation a newly proposed intervention would duplicate. |
+| Urolithin A (Uro) | The indexed NIA table lists the 2025 cohort as in progress. [NIA table](https://www.nia.nih.gov/es/node/45) | A published lifespan result is unnecessary to establish overlap with this cohort. |
+| LNS8801 | No LNS8801 name match in the retrieved cohort rows through 2025. The sponsor announced ITP selection on 9 June 2026. [Sponsor’s dated announcement in News and Updates](https://linnaeustx.com/) | Record a sponsor-reported selection. Its announcement gives no complete roster, completed survival outcome, or proof that dosing began. |
+
+## Repeating the check
+
+1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
+2. Search the compound name, aliases, salt or ester names, abbreviations and combination arms. Compare the historical and active controls above. For the announcement control, also search `LNS8801`, `LNS-8801` and `LNS 8801`.
+3. Cross-check the [ITP DCC](https://phenome.jax.org/projects/ITP1), the [ITP publication index](https://mouseion.jax.org/itp_pubs/), and dated selection announcements for the candidate itself. Preserve source links and distinguish compound administration from measurement as a metabolite.
+4. If searches return no candidate match, report the specific sources and cohort years checked. Where newer selections exist and complete coverage remains unverified, record eligibility as unresolved. A compound with unresolved eligibility needs further evidence before it counts toward the ten.
