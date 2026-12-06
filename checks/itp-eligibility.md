@@ -23,6 +23,10 @@ NIA's 18 February 2026 call sought proposals for **2027 study entry**. It set a 
 
 NIA assigns the Steering Committee the decision on which Stage I studies proceed to Stage II. The program also distinguishes real-time sharing of pilot data among centers from public dissemination of published data. A candidate could therefore have undergone an ITP pilot without appearing in a published lifespan cohort. Record a documented pilot separately and leave its progression unresolved until a source confirms it. [NIA cooperative agreement, Sections I and VI](https://grants.nih.gov/grants/guide/rfa-files/RFA-AG-24-002.html)
 
+### A historical check on what the cohort table covers
+
+Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. This within-cohort comparison demonstrates that retrieving dated entries for the correct year can still miss a preliminary selection. The Michigan account does not say which individual pilot arms received compound. Record spermidine as preliminarily selected and seek its specific disposition before counting it. Apply the same historical-site check to future candidates. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
