@@ -25,12 +25,12 @@ The following dossiers changed after their pinned author reviews. These comparis
 
 ## Replacement candidates
 
-Spermidine’s preliminary 2011 ITP selection prompted a search for replacements. The following four screens contribute zero verified replacements. The first two still warrant eligibility review.
+Spermidine’s preliminary 2011 ITP selection prompted a search for replacements. The following four screens contribute zero verified replacements. SRT1720 and cyanidin-3-glucoside each have one author review by myxoh. Both need a second reviewer and a current eligibility check.
 
 | Candidate screen | Decision and basis |
 | --- | --- |
-| [SRT1720](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/22d617f/screens/srt1720.md) | Reserve. Male mice showed a standard-diet survival signal. Verify prior pilot and selection coverage and weigh the deaths in a separate gavage experiment. |
-| [Cyanidin-3-glucoside](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/741cea4/screens/cyanidin-3-glucoside.md) | Reserve. The direct lifespan evidence is from worms. Determine whether the mouse evidence and feed feasibility support nomination. |
+| [SRT1720](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/22d617f/screens/srt1720.md) | Reserve. Male mice showed a standard-diet survival signal. Verify prior pilot and selection coverage and weigh the deaths in a separate gavage experiment. [Review of 22d617f](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc5drpke101b57de54b) |
+| [Cyanidin-3-glucoside](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/ce0268e/screens/cyanidin-3-glucoside.md) | Reserve. Direct survival experiments cover worms and flies. The newer fly evidence includes shorter survival at high dose under food deprivation. [Author review of 4d8d5e8](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc4tdd1b4aa152e62c3) · [Change since review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/4d8d5e8...ce0268e) |
 | [Trametinib](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/0b753d7/screens/trametinib.md) | Exclude. NIA lists a 2024 ITP cohort starting at 12 months. |
 | [Taurine](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/b6a78a8/screens/taurine.md) | Exclude. NIA lists a 2025 ITP treatment arm. |
 
