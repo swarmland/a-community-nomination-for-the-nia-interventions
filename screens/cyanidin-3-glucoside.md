@@ -1,12 +1,16 @@
 # Cyanidin-3-glucoside reserve screen
 
-**Decision, 6 December 2026.** Retain cyanidin-3-glucoside (C3G) as a reserve. The strongest direct survival comparison located was in nematodes. Current ITP eligibility, finished-feed stability and independent review remain open.
+**Decision, 6 December 2026.** Retain cyanidin-3-glucoside (C3G) as a reserve. Direct lifespan experiments are available in nematodes and fruit flies. Current ITP eligibility, finished-feed stability and independent review remain open.
 
 | Setting | Observation | Scope |
 | --- | --- | --- |
 | Unstressed C. elegans | Figure 1A reports a 2.55-day increase in mean lifespan at 25 µM C3G, summarized as 14%. | The same paper reports a 62% increase under peroxide challenge. The larger value belongs to the stress experiment. [Primary study](https://doi.org/10.52635/eamr/13.1.105-110) |
 | Polystyrene-exposed C. elegans | Another group studied C3G in the context of polystyrene exposure. | Assess this as stress-survival evidence. [Primary study, PMID 35988813](https://pubmed.ncbi.nlm.nih.gov/35988813/) |
 | Mouse metabolic disease models | The investigators report dietary C3G at 0.2% for five weeks in high-fat-fed and genetically diabetic mice. They assessed insulin resistance and hepatic steatosis. | This documents dietary administration. A survival result, measured pellet recovery and storage interval are still needed for the proposed context. [Primary study, PMID 21543211](https://pubmed.ncbi.nlm.nih.gov/21543211/) |
+
+## Fly survival evidence
+
+A Drosophila study tested honeysuckle extract and its constituent C3G in separate treatments. The authors report lifespan increases of up to 8% in their summary of the 100 µM results. That summary covers multiple treatment and endpoint comparisons. A reviewer should use the individual C3G arms to assign an estimate by sex and endpoint before using a numerical fly effect in candidate ranking. This adds a second invertebrate model with direct survival measurements. [Primary fly study, PMID 35122571](https://pubmed.ncbi.nlm.nih.gov/35122571/)
 
 ## Interpreting oral exposure in mice
 
