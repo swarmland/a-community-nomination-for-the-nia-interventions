@@ -12,6 +12,12 @@ The NIA asks applicants to assume 2,100 kg of food across the full study and rep
 
 Multiply feed mass (kg) by concentration (mg/kg), then divide by 1,000 to obtain grams of active material. Divide that result by the supplier's verified active mass fraction to estimate grams of product. Account separately for batch testing, processing losses, minimum packs and delivery.
 
+## L-carnosine and fucoxanthin feeding scenarios
+
+Nakata et al. fed mice 2.5, 5 or 10 g L-carnosine per kg diet for four weeks. At those concentrations, 2,100 kg of diet would require **5.25, 10.5 or 21 kg of active L-carnosine**, respectively, before losses. The middle concentration was the lowest tested with significantly higher liver carnosine than controls. Dose selection for a lifespan study and a supplier quote at the selected scale remain open. [Primary study, Methods and Table 3](https://doi.org/10.51029/jtnrs.36.0_66)
+
+The fucoxanthin study used whole algal powder at 15% or 30% of the diet. Reproducing those inclusion rates in 2,100 kg of feed would require **315 or 630 kg of powder**. The prepared diets assayed at 771.1 or 1,273.18 µg fucoxanthin/g feed. Scaling those measured concentrations gives approximately **1.62 or 2.67 kg of fucoxanthin in the finished feed**. For a whole-powder reproduction, price the powder and confirm the lot assay. A purified-fucoxanthin formulation would change the diet composition and would need its own recovery and exposure measurements. [Primary study, Figure 4](https://doi.org/10.1007/s13765-016-0151-1)
+
 ## Pterostilbene price scenario, 6 December 2026
 
 An indexed US catalog listing for trans-pterostilbene (CAS 537-42-8) showed 100 g at USD 105 and 98% purity. If a lot certificate confirms 98% active **by mass**, 252 g of active material requires 257.15 g of product rounded up to 0.01 g. Three 100 g packs would cover that quantity at **USD 315 in ingredient purchases for the full study** before freight, tax, feed manufacture or analytical work. Listed purity can represent chromatographic area, so the mass fraction assumption requires confirmation. The price is a public catalog observation; suitability, availability of all three packs, a dated quotation and the purchasing schedule remain open. [Supplier listing](https://www.10xchem.com/prod/537-42-8)
