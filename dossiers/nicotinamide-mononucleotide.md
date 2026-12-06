@@ -19,6 +19,10 @@ Supplementary Figure 1M–P gives the cohort-level comparisons above. Among the 
 
 The Methods describe allocation by cage based on baseline frailty and body weight. The paper reports censoring 94 animals (16.9%): 66 for deaths or euthanasia classified as unrelated to aging and 28 for tissue collection. Its data-availability statement points to molecular datasets. I did not identify an individual-level survival file from that statement. The P values here were transcribed from the plotted panels. Reanalysis would require event time, event or censor status and reason, sex, cohort, cage and treatment for each mouse.
 
+### Overlapping animals in the frailty publication
+
+A later journal article explicitly identifies its metabolomics animals as a subset of the Kane intervention study. It included 40 females and 47 males, of whom 20 females and 23 males received NMN. Its longitudinal blood samples and frailty measurements can support analyses of those endpoints. Counting the paper as an independent survival replication would count animals from the same experiment twice. The authors link a public repository of mouse metadata, metabolite measurements and analysis code. Its stated scope covers the subset and does not establish a complete survival dataset for the parent study. [Companion paper, Methods and Data availability](https://doi.org/10.1038/s41514-025-00237-w)
+
 ## Exposure and formulation
 
 Mills and colleagues studied male C57BL/6N mice given drinking-water NMN at 100 or 300 mg/kg/day for twelve months from five months of age. Their study also measured plasma NMN and liver NAD after an oral dose. This provides independent exposure evidence. The fixed-duration assessments cannot replicate the survival result. Feed manufacture, background dietary concentrations, retention during storage, current supplier and price, and chronic safety at the intended chow exposure require specific evidence. [Mills et al., Figure 1, PMID 28068222](https://pubmed.ncbi.nlm.nih.gov/28068222/)
