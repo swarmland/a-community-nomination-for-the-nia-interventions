@@ -21,6 +21,8 @@ NIA asks applicants to explain how stable the agent is in chow at room temperatu
 
 NIA describes an initial program pilot that assesses chow stability, plasma levels and toxicity after eight weeks of treatment, with pharmacodynamic measurements in some cases. A reviewer can record which application questions the published data answer and which findings would need confirmation in that pilot. A proposed pilot measurement counts as a plan until a result is available. [NIA program overview](https://www.nia.nih.gov/es/node/34032)
 
+The ITP investigators illustrate why the form of the material matters. In a rapamycin pilot they compared commercial mouse diets prepared at the same nominal 7 ppm. They measured about three times as much rapamycin in the chow prepared with encapsulated material as in the chow prepared with unencapsulated material. This comparison measures the effect of formulation on recovered concentration. It supplies neither a universal retention factor nor a storage interval for the ten candidates. When reviewing a dossier, record what was added and what was recovered in the same feed batch, with the timing of the assay. [ITP design paper, Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC2585647/)
+
 ## Recording a review
 
 Open the candidate’s idea on the project and record the revision, date and reviewer identity with your findings. Give the primary paper and figure or table checked, show any recalculation, and list the ITP records, search terms and latest cohort examined. Identify any unsupported claim or missing input and whether it changes your conclusion. If the reviewer record refers to a later revision, identify the changed evidence.
