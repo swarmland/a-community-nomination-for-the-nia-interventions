@@ -8,6 +8,17 @@ Kane and colleagues gave male and female C57BL/6NIA mice drinking water supplyin
 
 The 2023 conference abstract and 2024 bioRxiv preprint report the same female effect size. The 2026 report describes two cohorts within the study. Count the versions as a single research series. Crossref identifies the 2026 record as a preprint. [Conference abstract](https://doi.org/10.1093/geroni/igad104.3459) · [2024 preprint, PMID 38979132](https://pubmed.ncbi.nlm.nih.gov/38979132/)
 
+## What the two cohorts show separately
+
+| Sex | Cohort 1, animals per arm | Cohort 1 log-rank P | Cohort 2, animals per arm | Cohort 2 log-rank P |
+| --- | ---: | ---: | ---: | ---: |
+| Male | 109 | 0.35 | 84–89 | 0.98 |
+| Female | 20 | 0.18 | 62–63 | 0.009 |
+
+Supplementary Figure 1M–P gives the cohort-level comparisons above. The pooled female finding reaches the conventional 0.05 threshold in the larger female cohort alone. The smaller cohort's P value leaves the size and direction of its effect uncertain without an effect estimate and interval. Comparing the two P values cannot establish an interaction with cohort. [Versioned preprint and supplement](https://doi.org/10.21203/rs.3.rs-10913337/v1)
+
+The Methods describe allocation by cage based on baseline frailty and body weight. The paper reports censoring 94 animals (16.9%): 66 for deaths or euthanasia classified as unrelated to aging and 28 for tissue collection. Its data-availability statement points to molecular datasets. I did not identify an individual-level survival file from that statement. The P values here were transcribed from the plotted panels. Reanalysis would require event time, event or censor status and reason, sex, cohort, cage and treatment for each mouse.
+
 ## Exposure and formulation
 
 Mills and colleagues studied male C57BL/6N mice given drinking-water NMN at 100 or 300 mg/kg/day for twelve months from five months of age. Their study also measured plasma NMN and liver NAD after an oral dose. This provides independent exposure evidence. The fixed-duration assessments cannot replicate the survival result. Feed manufacture, background dietary concentrations, retention during storage, current supplier and price, and chronic safety at the intended chow exposure require specific evidence. [Mills et al., Figure 1, PMID 28068222](https://pubmed.ncbi.nlm.nih.gov/28068222/)
