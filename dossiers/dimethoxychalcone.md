@@ -12,6 +12,10 @@
 
 The fly survival protocol reports each replicate separately in Supplementary Table 2 because the authors observed substantial between-experiment variation. Escaped flies were censored. Treat the reported approximate 20% median gain as a summary of the publication. A pooled estimate would require the underlying survival observations. For both fly diets, DMC was added at 40 °C and food was held at 4 °C for at most one week. These preparation conditions do not measure retention in mouse pellets. [Primary study, fly media and lifespan methods](https://doi.org/10.1038/s41467-019-08555-w)
 
+### Replicate-level survival results
+
+In Figure 1g, the wild-type worm median rose from 19 to 23 days (+21.1%). Supplementary Table 2 lists six censored observations in the vehicle arm and 18 in the DMC arm. In Figure 1h the female fly median rose from 58 to 68 days (+17.2%). The four other female fly replicates in Supplementary Figures 3c–f had vehicle and DMC medians of 46 and 72, 58 and 58, 57 and 70, and 42 and 55 days, respectively. Thus one of the five female comparisons had identical medians. The table identifies the wild-type arms in Figure 4c as pooled from those five comparisons. Counting Figure 4c again would duplicate those observations. [Supplementary Table 2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-08555-w/MediaObjects/41467_2019_8555_MOESM1_ESM.pdf)
+
 ## Prior-testing check
 
 On 6 December 2026, a case-insensitive search for “chalcone” and whole-word “DMC” in the indexed NIA cohort rows returned no match. The latest cohort displayed was 2025. Searches for “chalcone” on the ITP data portal and the JAX publications index also returned no match. A reviewer should confirm current selections and verify the 4,4′ substitution pattern for any possible identity match. The abbreviation alone is ambiguous. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1) · [JAX publication index](https://mouseion.jax.org/itp_pubs/)
