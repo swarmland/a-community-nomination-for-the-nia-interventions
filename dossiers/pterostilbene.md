@@ -12,6 +12,8 @@
 
 The experiment reports mean lifespan. An estimate drawn only from the middle concentration would omit the shorter lifespan at the higher concentration. Translating any of these concentrations into a rodent feeding regimen would require additional exposure data. [Primary study, Figure 2, PMID 35222791](https://doi.org/10.1155/2022/1744408)
 
+The investigators checked food consumption at the 100 µmol/L concentration using a capillary feeding assay before supplementation and after 15 days. They detected no treatment-related difference within either sex at those checks. Treated males consumed more than treated females, so identical food concentrations need not give both sexes the same intake. Figure 3 does not establish food consumption at 200 µmol/L, where survival declined. The reason for that decline remains unresolved. [Primary study, Figure 3 and accompanying Results](https://doi.org/10.1155/2022/1744408)
+
 ## Mouse feeding precedent
 
 Five-month-old male and female SAMP8 mice received a control diet or a diet supplemented separately with pterostilbene or resveratrol at 120 mg/kg feed for eight weeks. The base diet was ProLab IsoPro RMH 3000. The authors report improved radial arm water maze performance with pterostilbene relative to control. The dose unit is mass per mass of feed. It does not give exposure per kilogram of body weight. [Primary mouse study, PMID 21982274](https://pubmed.ncbi.nlm.nih.gov/21982274/)
