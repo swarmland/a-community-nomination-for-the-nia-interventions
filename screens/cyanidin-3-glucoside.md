@@ -1,0 +1,15 @@
+# Cyanidin-3-glucoside reserve screen
+
+**Decision, 6 December 2026.** Retain cyanidin-3-glucoside (C3G) as a reserve. The strongest direct survival comparison located was in nematodes. Current ITP eligibility, finished-feed stability and independent review remain open.
+
+| Setting | Observation | Scope |
+| --- | --- | --- |
+| Unstressed C. elegans | Figure 1A reports a 2.55-day increase in mean lifespan at 25 µM C3G, summarized as 14%. | The same paper reports a 62% increase under peroxide challenge. The larger value belongs to the stress experiment. [Primary study](https://doi.org/10.52635/eamr/13.1.105-110) |
+| Polystyrene-exposed C. elegans | Another group studied C3G in the context of polystyrene exposure. | Assess this as stress-survival evidence. [Primary study, PMID 35988813](https://pubmed.ncbi.nlm.nih.gov/35988813/) |
+| Mouse metabolic disease models | The investigators report dietary C3G at 0.2% for five weeks in high-fat-fed and genetically diabetic mice. They assessed insulin resistance and hepatic steatosis. | This documents dietary administration. A survival result, measured pellet recovery and storage interval are still needed for the proposed context. [Primary study, PMID 21543211](https://pubmed.ncbi.nlm.nih.gov/21543211/) |
+
+## Prior ITP testing
+
+On 6 December 2026, an indexed NIA cohort result spanning 2004–2025 yielded no name match for cyanidin, C3G, kuromanin or the anthocyanin stem. The same result contains the 2025 glucosamine sulfate row as a positive control. A check for common berry names and extracts returned the 2007 green tea extract intervention. The listing gives no C3G assay for that extract. A negative name search cannot resolve constituents of mixtures or selections after the last indexed cohort. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
+
+This screen contributes zero completed dossiers. For a subsequent review, verify the exact chemical form used in the diet, recover feed-processing and storage measurements, and check a current roster covering pilot and lifespan cohorts.
