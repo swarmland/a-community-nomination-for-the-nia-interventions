@@ -16,6 +16,8 @@ Another mouse study checked an 80 mmol/L carnosine preparation by HPLC over the 
 
 ### Direct precedent for mixing L-carnosine into feed
 
+Nakata et al. assigned 24 young male C57BL/6J mice to four diets (six mice per group). Carnosine replaced cornstarch at 0%, 0.25%, 0.5% or 1% by weight for four weeks. The supplemented concentrations correspond to 2.5, 5 and 10 g/kg feed. The authors report dose-dependent increases in carnosine in liver and cecal contents. This provides direct mouse evidence for tissue exposure from feed. Survival, recovery after pelleting and retention during storage still require separate evidence. [Nakata et al., Methods p. 66 and results](https://doi.org/10.51029/jtnrs.36.0_66)
+
 Ibrahim et al. fed 54 young male Sprague-Dawley rats diets containing 0, 200 or 1,000 mg L-carnosine/kg feed for **15 weeks**. Vitamin E content varied independently across three levels. The authors found no significant overall effect of carnosine on the antioxidant and oxidative status assessed. This experiment establishes administered dietary concentrations and duration in rats. Pellet recovery, chronic safety in mice and lifespan at those concentrations remain open. [Primary feeding study, PMID 19326347](https://doi.org/10.1024/0300-9831.78.45.230)
 
 An eight-week mouse obesity study describes supplemented diet groups, but its methods specify that the investigators dissolved carnosine in drinking water at 4 mmol/L. Its supplier and concentration document a water preparation. [Mouse study, §§2.1–2.2](https://www.mdpi.com/1661-3821/5/4/39)
