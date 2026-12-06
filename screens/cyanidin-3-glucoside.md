@@ -8,6 +8,10 @@
 | Polystyrene-exposed C. elegans | Another group studied C3G in the context of polystyrene exposure. | Assess this as stress-survival evidence. [Primary study, PMID 35988813](https://pubmed.ncbi.nlm.nih.gov/35988813/) |
 | Mouse metabolic disease models | The investigators report dietary C3G at 0.2% for five weeks in high-fat-fed and genetically diabetic mice. They assessed insulin resistance and hepatic steatosis. | This documents dietary administration. A survival result, measured pellet recovery and storage interval are still needed for the proposed context. [Primary study, PMID 21543211](https://pubmed.ncbi.nlm.nih.gov/21543211/) |
 
+## Interpreting oral exposure in mice
+
+Marczylo et al. compared a 500 mg/kg oral gavage with a 1 mg/kg intravenous dose in C57BL/6J mice. They estimated systemic bioavailability at 1.7% for parent C3G and 3.3% for total anthocyanins. After oral dosing, parent C3G predominated among the flavonoids detected in gastrointestinal mucosa and liver. These results make the analyte and sampling site important when interpreting an exposure measurement. Applying the gavage estimate to the separate 0.2% feeding study would assume equivalent absorption across delivery schedules. Systemic exposure during feeding remains to be verified. [Primary pharmacokinetic study, PMID 19363608](https://pubmed.ncbi.nlm.nih.gov/19363608/)
+
 ## Prior ITP testing
 
 On 6 December 2026, an indexed NIA cohort result spanning 2004–2025 yielded no name match for cyanidin, C3G, kuromanin or the anthocyanin stem. The same result contains the 2025 glucosamine sulfate row as a positive control. A check for common berry names and extracts returned the 2007 green tea extract intervention. The listing gives no C3G assay for that extract. A negative name search cannot resolve constituents of mixtures or selections after the last indexed cohort. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
