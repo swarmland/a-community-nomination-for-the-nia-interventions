@@ -11,6 +11,8 @@
 
 The authors used regular drinking water in controls. Preserve the tenfold difference in water concentrations when comparing schedules. The methods passage identifies the solute as spermidine. Confirmation of the starting reagent and salt form is pending. [Eisenberg et al., Figure 1 and Methods, PMID 27841876](https://doi.org/10.1038/nm.4222) · [Supplementary Figure 1](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
 
+Supplementary Figure 1 accounts for 91 late-start controls (41 males and 50 females) and 86 treated mice (44 males and 42 females). Supplementary Figure 2f reports food and water consumption for late-start aged males in nine cages per group, four mice per cage. The cage is the unit of measurement for intake. Its mean cannot assign an individual daily dose to every mouse in the pooled survival analysis. The young female intake data in panel 2a also used cages and a different substrain (C57BL/6N). [Supplementary Figures 1 and 2, legends](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
+
 ## Diet and exposure
 
 A separate experiment measured spermidine by HPLC in pelleted mouse feeds. The low, moderate and high diets contained 224, 434 and 1,540 nmol/g, respectively. Spermine and putrescine also varied, so survival in these groups cannot isolate the effect of spermidine. These measurements document a dietary background in that experiment. The baseline concentration in the Eisenberg survival cohort and the proposed ITP diet remain unverified. [Soda et al., Methods, PMID 23696883](https://doi.org/10.1371/journal.pone.0064357)
