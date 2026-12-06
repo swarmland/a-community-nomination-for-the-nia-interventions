@@ -22,6 +22,10 @@ Marczylo et al. compared a 500 mg/kg oral gavage with a 1 mg/kg intravenous dose
 
 A 20-week experiment in male mice compared low- and high-fat diets with and without C3G. At week 15, C3G improved glucose tolerance by 26.5% in the high-fat group. The investigators found no improvement in glucose tolerance in the low-fat group and no improvement in insulin tolerance in the high-fat group. For a standard-chow longevity nomination, this limits how much weight to give the diabetic-model result above. Neither experiment measured natural lifespan. [Primary study, experiment 2](https://pubmed.ncbi.nlm.nih.gov/32470979/)
 
+## What was assayed in the pellet study?
+
+In an A/JCr mouse study, the researchers assayed C3G in freeze-dried haskap berry powder by HPLC–MS/MS. They used that powder to prepare a 2 g dry supplemental pellet with a nominal 6 mg of C3G, equivalent to 3 mg/g of supplement. Mice also had unrestricted access to regular chow, so 3 mg/g applies only to the supplement. The investigators remade the pellets every two days and refrigerated them at 4 °C in sealed containers protected from light. Their reported assay was on the ingredient. Recovery after pelleting and retention during room-temperature storage remain open for a purified-C3G feed proposal. [Primary study, Methods 4.2–4.4](https://doi.org/10.3390/molecules25173823)
+
 ## Prior ITP testing
 
 On 6 December 2026, an indexed NIA cohort result spanning 2004–2025 yielded no name match for cyanidin, C3G, kuromanin or the anthocyanin stem. The same result contains the 2025 glucosamine sulfate row as a positive control. A check for common berry names and extracts returned the 2007 green tea extract intervention. The listing gives no C3G assay for that extract. A negative name search cannot resolve constituents of mixtures or selections after the last indexed cohort. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
