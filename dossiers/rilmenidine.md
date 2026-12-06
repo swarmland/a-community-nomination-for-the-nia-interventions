@@ -12,6 +12,10 @@
 
 [Primary paper, Figures 1 and 6, PMID 36670049](https://doi.org/10.1111/acel.13774) · [Deposited mouse feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) · [Kidney study design and replicate counts](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA853205)
 
+### Verifying the tissue sample counts
+
+The kidney series lists control samples GSM6267537–GSM6267542 and treated samples GSM6267543–GSM6267546. In the companion liver series matrix, four samples (GSM3823679–GSM3823682, titled RIL_1 through RIL_4) have the compound field “Rilmenidine”. These identifiers allow a reviewer to locate the treated samples within the larger liver dataset. The tissue accession numbers alone do not establish eight distinct treated mice, and both series measure gene expression. [Kidney series and sample list](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206982) · [Liver series matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131868/matrix/GSE131868_series_matrix.txt.gz)
+
 ## Adverse outcomes in mouse disease models
 
 In male SOD1-G93A mice, the investigators defined the survival endpoint as onset of hind-limb paralysis. Treated mice reached it at 154 ± 6 days versus 159 ± 6 days for vehicle controls (mean ± SD, P < 0.05). Treatment started on postnatal day 60 and used intraperitoneal rilmenidine four times per week. In another ALS model, double-transgenic TDP-43 mice given rilmenidine had shorter survival and faster motor-neuron loss. These findings qualify the rationale from worm longevity and warrant explicit consideration in candidate selection. Neither experiment estimates all-cause lifespan under dietary treatment in healthy, genetically heterogeneous mice. [SOD1 experiment, Figure 7C and Methods](https://doi.org/10.1080/15548627.2017.1385674) · [TDP-43 experiment, PMID 33798740](https://pubmed.ncbi.nlm.nih.gov/33798740/)
