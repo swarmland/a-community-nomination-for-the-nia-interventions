@@ -6,6 +6,10 @@
 
 Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinking water from seven weeks of age. The water concentration was 0.055 mg/mL and the authors estimated intake at 4–5 mg/kg body weight/day. Figure 1a compares 36 treated mice with 35 water controls. The authors excluded one control with a malformation. They report a survival-curve difference (log-rank P < 0.001) and a 16% higher median survival in the treated group (Table 2). These observations apply to this male, single-strain cohort and water delivery. [Primary paper, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5) · [PubMed 38446314](https://pubmed.ncbi.nlm.nih.gov/38446314/)
 
+### Reconciling allocation and analysis counts
+
+Supplementary Table S1 lists 36 control and 36 treated mice for the survival test. It lists imaging, behavioral and tissue cohorts on separate rows. Figure 1a analyzes 35 controls and 36 treated mice after the reported control exclusion. Thus 72 mice were assigned to survival and 71 appear in the survival comparison. Table 2 and the plotted curves permit a check of the published summary, but I did not locate a per-mouse list of event times and censoring indicators in the linked supplementary PDF. Independent recomputation of the log-rank statistic remains open. [Experimental schedule, Table S1](https://static-content.springer.com/esm/art%3A10.1007%2Fs11357-024-01111-5/MediaObjects/11357_2024_1111_MOESM1_ESM.pdf) · [Primary article, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5)
+
 ## How the control diet affects interpretation
 
 | Survival measure | Water controls | Ergothioneine | Difference calculated from Table 2 |
