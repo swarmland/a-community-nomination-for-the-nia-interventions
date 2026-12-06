@@ -1,0 +1,21 @@
+# Trametinib reserve screen
+
+**Hold pending ITP eligibility verification.** Trametinib has single-agent mouse survival evidence in both sexes and a separate dietary experiment in UM-HET3 mice. Its status in the ITP selection and pilot records remains unresolved.
+
+## Survival comparisons
+
+| Treatment versus control | Female median lifespan change | Male median lifespan change |
+| --- | ---: | ---: |
+| Trametinib | +7.2% | +10.2% |
+| Rapamycin | +17.4% | +16.6% |
+| Combination | +34.9% | +27.4% |
+
+For trametinib alone, the final paper reports log-rank P = 0.0248 for female survival and P < 0.0001 for male survival. The upper-tail comparison gave P = 0.474 in females and P = 0.014 in males (Wang–Allison test). The reported male maximum lifespan increase was 15.8%. [Primary survival study, Figure 2b–c](https://doi.org/10.1038/s43587-025-00876-4)
+
+## Short-term mouse feeding evidence
+
+Six-month-old UM-HET3 mice received control 5LG6 chow or chow containing 2.5 ppm trametinib for 45 days. The investigators assessed liver metabolic enzymes. This documents a prior dietary experiment in genetically heterogeneous mice, and any reviewer assessing potential duplication should inspect its program affiliation. Its endpoints provide no estimate of lifespan. [Primary feeding study, Methods and Figures 7–8](https://doi.org/10.1038/s41514-026-00505-3)
+
+## Eligibility and review
+
+A targeted search for trametinib with ITP and UM-HET3 located the feeding paper above. The available sources do not establish whether that arm was an official ITP pilot or whether a subsequent lifespan study was selected. Check dated selection records, drug synonyms and combination arms, and resolve the feeding study's program status before counting this candidate. Material tolerability, retention after feed processing and independent review also remain open.
