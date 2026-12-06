@@ -21,6 +21,10 @@ To assess nomination feasibility, identify the commercial material, obtain measu
 
 A 28-day chow study used a polyamine-rich wheat germ extract. Table 1 identifies the highest exposure as 50 g **extract** per kg body weight, equivalent to 60 mg **spermidine** per kg body weight. At that level, females had higher whole-blood and cardiac spermidine and a 12% higher kidney-to-body-weight ratio than controls. The authors observed no corresponding kidney-weight change at lower exposures or after a two-week washout. They chose the next lower level, 5 g extract/kg body weight, as the study-specific no-observed-adverse-effect level. Using the same extract composition, this corresponds to about 6 mg spermidine/kg body weight. Applying that number to purified spermidine or to lifelong exposure would require additional evidence. [Primary study, Table 1, Figure 1 and Discussion](https://doi.org/10.18632/aging.101354)
 
+### A defined salt tested in feed
+
+Chrysostomou et al. tested high-purity spermidine trihydrochloride in a 90-day rat dietary study. At the highest concentration, 12,500 ppm in feed, the reported intakes of the test material were 728 mg/kg body weight/day for males and 829 mg/kg body weight/day for females. The authors found no adverse effects at that concentration and identified 728 mg/kg body weight/day as the study-specific no-observed-adverse-effect level. The intake figures refer to the trihydrochloride. Applying this evidence to a mouse lifespan proposal requires matching the chemical form, intended exposure and duration. Retention during storage in ITP chow remains unverified. [Primary study, PMID 38163454](https://doi.org/10.1016/j.fct.2023.114428)
+
 ## Eligibility and review log
 
 | Check, 6 December 2026 | Finding |
