@@ -39,4 +39,8 @@ In a 90-day Sprague-Dawley study of NMN-C, the investigators reported no observe
 
 On 6 December 2026, a search of indexed NIA intervention rows through 2025 for “nicotinamide”, “mononucleotide” and whole-word “NMN” returned a 2016 entry for nicotinamide riboside (NR). No row matched NMN or mononucleotide. NR is a different NAD precursor. Complete coverage of more recent selections remains open. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
 
+### What the prior ITP precursor trial established
+
+In cohort 2016, UM-HET3 mice began dietary nicotinamide riboside chloride at eight months (1,000 mg salt/kg feed). The pooled three-site survival analysis found no significant effect in either sex. The investigators assayed both riboside and nicotinamide in four pellet batches. In serum, mean nicotinamide was 401 ng/mL in treated mice and 105 ng/mL in controls. Riboside was below the assay’s 500 ng/mL detection limit. For an NMN nomination, a downstream nicotinamide measurement alone would leave the identity and amount of the administered precursor unresolved. The historical trial informs the monitoring rationale while NMN eligibility remains a separate question. [Harrison et al., Table 1, Figure 3 and Experimental Procedures](https://doi.org/10.1111/acel.13328)
+
 **Verification transcript.** Queried Crossref for DOI 10.21203/rs.3.rs-10913337/v1 and confirmed title and subtype. Downloaded the versioned Research Square PDF, extracted page 78 using pdftotext, and compared the plotted values 0.36 and 0.009 to the sex labels in the Figure 1 legend and the Results. Two independent reviewer sign-offs, a complete active-cohort check, and feed feasibility remain pending.
