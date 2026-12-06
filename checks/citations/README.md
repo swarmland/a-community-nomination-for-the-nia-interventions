@@ -63,3 +63,27 @@ The following DOI URLs appear in later drafts and were absent from the original 
 | spermidine at `5bd51d41f46c` | [10.18632/aging.101354](https://doi.org/10.18632/aging.101354) | Safety and tolerability of spermidine supplementation in mice and older adults with subjective cognitive decline |
 | ergothioneine at `d22ca6aa280c` | [10.1002/brb3.477](https://doi.org/10.1002/brb3.477) | Food‐derived hydrophilic antioxidant ergothioneine is distributed to the brain and exerts antidepressant effect in mice |
 | ergothioneine at `d22ca6aa280c` | [10.2903/j.efsa.2016.4629](https://doi.org/10.2903/j.efsa.2016.4629) | Safety of synthetic l‐ergothioneine (Ergoneine®) as a novel food pursuant to Regulation (EC) No 258/97 |
+
+## PubMed follow-up for current dossier drafts
+
+NCBI EFetch returned all 27 distinct PMIDs written in the ten candidate drafts as URLs or explicit PMID labels. The table records the 8 identifiers absent from the first audit table. The lookup used the remote candidate revisions available on 6 December 2026. DOI-only sources are outside this PMID-based check.
+
+| Dossier | PMID | PubMed title |
+| --- | --- | --- |
+| lithocholic-acid | [16436656](https://pubmed.ncbi.nlm.nih.gov/16436656/) | Lithocholic acid feeding induces segmental bile duct obstruction and destructive cholangitis in mice. |
+| pterostilbene | [19292443](https://pubmed.ncbi.nlm.nih.gov/19292443/) | Dietary administration of high doses of pterostilbene and quercetin to mice is not toxic. |
+| carnosine | [19326347](https://pubmed.ncbi.nlm.nih.gov/19326347/) | Effects of dietary carnosine and vitamin E on antioxidant and oxidative status of rats. |
+| pterostilbene | [23417986](https://pubmed.ncbi.nlm.nih.gov/23417986/) | Pharmacokinetics of pterostilbene in Sprague-Dawley rats: the impacts of aqueous solubility, fasting, dose escalation, and dosing route on bioavailability. |
+| nicotinamide-mononucleotide | [33587977](https://pubmed.ncbi.nlm.nih.gov/33587977/) | Safety evaluation after acute and sub-chronic oral administration of high purity nicotinamide mononucleotide (NMN-C®) in Sprague-Dawley rats. |
+| rilmenidine | [33798740](https://pubmed.ncbi.nlm.nih.gov/33798740/) | Stimulation of mTOR-independent autophagy and mitophagy by rilmenidine exacerbates the phenotype of transgenic TDP-43 mice. |
+| pterostilbene | [35253568](https://pubmed.ncbi.nlm.nih.gov/35253568/) | Subacute oral toxicology and toxicokinetics of pterostilbene, a novel Top1/Tdp1 inhibiting anti-tumor reagent. |
+| nicotinamide-mononucleotide | [35889753](https://pubmed.ncbi.nlm.nih.gov/35889753/) | Exogenous Nucleotides Improved the Oxidative Stress and Sirt-1 Protein Level of Brown Adipose Tissue on Senescence-Accelerated Mouse Prone-8 (SAMP8) Mice. |
+
+PubMed linked the following records in CommentsCorrectionsList.
+
+- PMID 27841876 carries CommentIn for PMID 27910879.
+- PMID 27841876 carries CommentIn for PMID 27923032.
+- PMID 27841876 carries CommentIn for PMID 28094271.
+- PMID 27841876 carries CommentIn for PMID 28408448.
+- PMID 30783116 carries CommentIn for PMID 31114793.
+- PMID 30783116 carries CommentIn for PMID 31248332.
