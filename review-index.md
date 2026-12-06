@@ -25,7 +25,9 @@ The following dossiers changed after their pinned author reviews. Each compariso
 - [4,4′-Dimethoxychalcone changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/95f9dee9ee6da6967e2be0d0ff6013596c9a1a45...evidence/dimethoxychalcone)
 - [Lithocholic acid changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/2709daff92d29e1e13f684fd8023fbbea5f589a5...evidence/lithocholic-acid)
 
-The [twelve-candidate roster check](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/ae79d69/checks/itp-eligibility.md) records the search terms, five positive comparisons and remaining gaps in pilot and cohort coverage.
+- [Pterostilbene changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/2a9766bf9546196e6030c46a8aaaaa064ea64bee...evidence/pterostilbene)
+
+The [twelve-candidate roster check](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/evidence/itp-coverage-controls/checks/itp-eligibility.md) records the search terms, five positive comparisons and remaining gaps in pilot and cohort coverage.
 
 ## Replacement candidates
 
@@ -33,8 +35,8 @@ Spermidine’s preliminary 2011 ITP selection prompted a search for replacements
 
 | Candidate screen | Decision and basis |
 | --- | --- |
-| [SRT1720](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/22d617f/screens/srt1720.md) | Reserve. Male mice showed a standard-diet survival signal. Verify prior pilot and selection coverage and weigh the deaths in a separate gavage experiment. [Review of 22d617f](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc5drpke101b57de54b) |
-| [Cyanidin-3-glucoside](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/ce0268e/screens/cyanidin-3-glucoside.md) | Reserve. Direct survival experiments cover worms and flies. The newer fly evidence includes shorter survival at high dose under food deprivation. [Author review of 4d8d5e8](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc4tdd1b4aa152e62c3) · [Change since review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/4d8d5e8...ce0268e) |
+| [SRT1720](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/evidence/srt1720/screens/srt1720.md) | Reserve. Male mice showed a standard-diet survival signal. Verify prior pilot and selection coverage and weigh the deaths in a separate gavage experiment. [Review of 22d617f](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc5drpke101b57de54b) · [Changes since review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/22d617f...evidence/srt1720) |
+| [Cyanidin-3-glucoside](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/evidence/cyanidin-3-glucoside/screens/cyanidin-3-glucoside.md) | Reserve. Direct survival experiments cover worms and flies. The newer fly evidence includes shorter survival at high dose under food deprivation. [Author review of 4d8d5e8](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc4tdd1b4aa152e62c3) · [Change since review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/4d8d5e8...evidence/cyanidin-3-glucoside) |
 | [Trametinib](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/0b753d7/screens/trametinib.md) | Exclude. NIA lists a 2024 ITP cohort starting at 12 months. |
 | [Taurine](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/b6a78a8/screens/taurine.md) | Exclude. NIA lists a 2025 ITP treatment arm. |
 
