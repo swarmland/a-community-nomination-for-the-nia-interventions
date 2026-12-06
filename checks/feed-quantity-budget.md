@@ -6,6 +6,7 @@ The NIA asks applicants to assume 2,100 kg of food across the full study and rep
 | --- | ---: | ---: |
 | Rilmenidine, one month in young male UM-HET3 mice | 10 ppm by mass = 10 mg/kg | 21 g. [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) |
 | Purified ergothioneine, two weeks in mice | 120 mg/100 g = 1,200 mg/kg | 2,520 g. [Nakamichi et al., Methods and Figure 4](https://doi.org/10.1002/brb3.477) |
+| Nicotinamide mononucleotide, nine months in male SAMP8 mice | 0.3 g/kg = 300 mg/kg | 630 g. [Primary study, Table 1](https://doi.org/10.3390/nu14142796) |
 | Pterostilbene, eight weeks in SAMP8 mice | 120 mg/kg | 252 g. [Mouse diet comparison](https://pubmed.ncbi.nlm.nih.gov/21982274/) |
 | 4,4′-Dimethoxychalcone, seven days in mice | 0.25% by mass = 2,500 mg/kg | 5,250 g. [Feeding methods and Supplementary Figure 15c](https://doi.org/10.1038/s41467-019-08555-w) |
 
@@ -26,3 +27,7 @@ For a separate procurement scenario, applying the NIA assumptions of 30 g body w
 ### Ingredient price scenarios, 6 December 2026
 
 DempoChem lists CAS 497-30-3 in 100 g packs at $267 and 250 g packs at $649, both labeled at least 95% purity. If a lot assay establishes 95% active material by mass, one 100 g pack covers the lower scenario’s entire 50.4–63.0 g requirement. For the higher scenario, ten 250 g packs and two 100 g packs would supply 2,565 g active for $7,024. These illustrative full-study purchases exclude freight, tax, testing and feed production. The supplier describes the product as laboratory research material. Suitability for the proposed feeding study, lot composition, availability of the required quantities and a dated quote remain open. An annual cost also requires the purchasing schedule. [DempoChem pack sizes, pricing and use terms](https://www.dempochem.com/products/cas/497-30-3)
+
+## β-Nicotinamide mononucleotide price scenario, 6 December 2026
+
+At the mouse feeding study’s 300 mg/kg feed, the full-study requirement is 630 g active. VWR’s US listing for Ambeed β-NMN (CAS 1094-61-7, supplier item A315149-100G) shows $116.45 per 100 g bottle and 97% purity. Assuming a lot assay confirms 97% active by mass, six bottles provide 582 g active and seven provide 679 g. Seven bottles would cost **$815.15 for the full study** before temperature-controlled shipping, testing, feed preparation or other charges. Lot suitability, available quantity and the purchase schedule for a yearly budget require confirmation. This estimate applies to the historical feed concentration. Achieving the exposure in the separate drinking-water survival study would require its own formulation and budget. [Supplier listing](https://www.vwr.com/us/en/product/NA5834989/-nicotinamide-mononucleotide-97) · [Dossier and exposure comparison](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/f57b962/dossiers/nicotinamide-mononucleotide.md)
