@@ -17,6 +17,10 @@ A separate experiment measured spermidine by HPLC in pelleted mouse feeds. The l
 
 To assess nomination feasibility, identify the commercial material, obtain measurements of native spermidine and retention after ITP chow processing and storage, and source chronic exposure and safety evidence. Converting a drinking-water concentration directly to a feed concentration would omit differences in intake and chemical form.
 
+### What the mouse feed safety study measured
+
+A 28-day chow study used a polyamine-rich wheat germ extract. Table 1 identifies the highest exposure as 50 g **extract** per kg body weight, equivalent to 60 mg **spermidine** per kg body weight. At that level, females had higher whole-blood and cardiac spermidine and a 12% higher kidney-to-body-weight ratio than controls. The authors observed no corresponding kidney-weight change at lower exposures or after a two-week washout. They chose the next lower level, 5 g extract/kg body weight, as the study-specific no-observed-adverse-effect level. Using the same extract composition, this corresponds to about 6 mg spermidine/kg body weight. Applying that number to purified spermidine or to lifelong exposure would require additional evidence. [Primary study, Table 1, Figure 1 and Discussion](https://doi.org/10.18632/aging.101354)
+
 ## Eligibility and review log
 
 | Check, 6 December 2026 | Finding |
