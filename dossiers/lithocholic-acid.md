@@ -6,6 +6,8 @@
 
 In Sirakawin et al.’s 6-cm dish screen, the bile-acid batch had a restricted mean lifespan of 14.13 days in 52 lithocholic-acid-treated worms and 14.12 days in 115 concurrent controls. The reported comparison gave P = 0.9716. The observed difference was 0.01 day using the rounded means. This provides a specific experimental setting in which the investigators detected no survival benefit. It does not establish equivalence. The workbook also provides plate-level survival counts. [Primary study, Figure 1b](https://doi.org/10.1111/acel.14064) · [Supplementary tables, batch 6, rows 41 and 45](https://pmc-oa-opendata.s3.amazonaws.com/PMC10928581.1/ACEL-23-e14064-s001.xlsx)
 
+I independently reconstructed the batch 6 log-rank comparison from the 6-cm raw-count worksheet. Rows 137–139 contain three treated plates and rows 152–155 contain four control plates. The counts reconcile to 37 deaths and 15 censored observations among 52 treated worms, and 80 deaths and 35 censored observations among 115 controls. At each observation day I used the pre-observation risk sets and removed censored worms after accounting for that day's deaths. The sum of observed minus expected deaths in the treated group was −0.139884, with summed hypergeometric variance 15.446153. The two-sided log-rank P was 0.971607, reproducing the reported 0.9716. This reproduces the authors’ pooled worm analysis. It does not test a plate-level treatment effect or speak to mouse survival. [Original workbook, batch 6 raw counts](https://pmc-oa-opendata.s3.amazonaws.com/PMC10928581.1/ACEL-23-e14064-s001.xlsx)
+
 ## Mouse survival evidence
 
 | Cohort | Initially allocated, both sexes | Removed during follow-up | Male change reported in main text | Female change reported in main text |
