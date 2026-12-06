@@ -10,6 +10,10 @@ Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinkin
 
 Supplementary Table S1 lists 36 control and 36 treated mice for the survival test. It lists imaging, behavioral and tissue cohorts on separate rows. Figure 1a analyzes 35 controls and 36 treated mice after the reported control exclusion. Thus 72 mice were assigned to survival and 71 appear in the survival comparison. Table 2 and the plotted curves permit a check of the published summary, but I did not locate a per-mouse list of event times and censoring indicators in the linked supplementary PDF. Independent recomputation of the log-rank statistic remains open. [Experimental schedule, Table S1](https://static-content.springer.com/esm/art%3A10.1007%2Fs11357-024-01111-5/MediaObjects/11357_2024_1111_MOESM1_ESM.pdf) · [Primary article, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5)
 
+## Worm survival and functional decline
+
+In the same paper, Figure 1b compares worm survival in untreated animals (n = 40) and animals exposed to 5 mM (n = 46) or 10 mM (n = 36) ergothioneine. The authors report that 10 mM extended lifespan (log-rank P < 0.01). Figure 1c reports a separate endpoint, time without frailty (P < 0.05 at 10 mM). The worm experiment adds evidence in another species. The mouse survival estimate comes from Figure 1a alone. [Primary paper, Figure 1 and accompanying results](https://doi.org/10.1007/s11357-024-01111-5)
+
 ## Independent survival evidence in flies
 
 A Drosophila feeding experiment compared ergothioneine with control food in males and females from two strains (Canton S and yw). Figure 1 reports increased median lifespan at 10 and 100 µM. The investigators report three repeats and show one representative experiment, so the plotted curves do not provide a pooled estimate across repeats. This adds survival evidence in a second species. Whether female mice respond, and whether the mouse finding reproduces on ordinary chow, remain open questions. [Primary fly study, Figure 1](https://doi.org/10.1039/D1FO02758A)
