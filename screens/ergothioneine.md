@@ -10,6 +10,12 @@ Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinkin
 
 Forster and colleagues fed parental rats diets containing 0.1%, 0.3% or 0.9% L-ergothioneine by weight. These concentrations equal 1, 3 and 9 g/kg of feed. Males received the diets for ten weeks before pairing and three weeks during pairing. Females received them for thirteen weeks before pairing and through gestation and early lactation. This supplies direct precedent for dietary administration in rats. A measurement of retention in the proposed ITP mouse feed after processing and storage is still needed. [Primary study, PMID 25736892](https://pubmed.ncbi.nlm.nih.gov/25736892/) · [Publisher record](https://doi.org/10.1016/j.fct.2015.02.019)
 
+## Oral exposure and safety
+
+A separate mouse study measured ergothioneine in ten tissues by LC-MS/MS. Male C57BL/6J mice received saline or ergothioneine by oral gavage at 35 or 70 mg/kg body weight/day for 1, 7 or 28 days (seven animals per group). At 70 mg/kg/day for 28 days, the largest measured reservoirs were liver and whole blood. Dose, duration and delivery differ from the drinking-water survival experiment. Use this study to establish oral uptake and identify measured tissues. Extrapolation to the intended feed exposure would require measurements at that exposure. [Mouse distribution study, Figures 2–3](https://doi.org/10.1038/s41598-018-20021-z)
+
+In the rat feeding study, systemic exposure increased less than proportionally with dietary dose. The investigators observed no treatment effect on the reproductive endpoints they assessed, including fertility and litter viability. They identify the feed used for studies 2 and 3 as SAFE A04 C P2.5. This identifies the tested matrix and the scope of the safety observations. A quantitative assay of retention and homogeneity in the proposed ITP feed remains outstanding. [Forster et al., dietary administration and reproductive endpoints](https://doi.org/10.1016/j.fct.2015.02.019)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
