@@ -14,6 +14,10 @@ Beppu et al. administered 500 or 1,000 mg fucoxanthin/kg body weight orally for 
 
 In the one-week feeding study, esters of fucoxanthinol accumulated in liver and esters of amarouciaxanthin A accumulated in epididymal white adipose tissue. The investigators found these esters less readily in serum. A reviewer evaluating uptake should record the tissue and the chemical form the assay measured. Feed retention requires a separate measurement of the parent compound in chow. [Takatani et al., PMID 36608549](https://doi.org/10.1016/j.foodchem.2022.135318)
 
+## Parent compound measured in prepared mouse feed
+
+Figure 4 of a mouse feeding study reports HPLC measurements on ethanol extracts of prepared diets containing 15% or 30% Phaeodactylum tricornutum powder. The investigators found 771.1 and 1,273.18 µg fucoxanthin per gram of whole diet, respectively. These values document measurable parent compound after preparation in two algae-containing feeds. The experiment provides a feed-assay precedent. Its two measurements compare different formulations at one stage of preparation, so they cannot establish a storage interval for fucoxanthin in ITP pellets. [Primary feeding study, Figure 4 and accompanying results](https://doi.org/10.1007/s13765-016-0151-1)
+
 ## ITP eligibility audit
 
 A search of the indexed NIA cohort rows through 2025 using the stems “fuco” and “fucox” returned no candidate row. Astaxanthin returned entries in the 2019 and 2022 cohorts. Astaxanthin is a distinct carotenoid. A separate page search of the ITP data portal for “fucoxanthin” returned no match. Coverage of compounds selected after the latest displayed cohort remains unresolved. [NIA supported interventions](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1)
