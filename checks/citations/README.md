@@ -45,3 +45,21 @@ The ten pinned drafts contain 32 Markdown links bearing a DOI or PMID. All 16 di
 Read each revision and path in revisions.tsv with git show REV:PATH. Fetch the corresponding evidence branches if the objects are absent. Extract DOI URLs and PubMed URLs plus PMID labels in Markdown links. The accompanying script prints the 32 matching links as tab-separated rows. Run it from a checkout with Python 3.
 
 For each explicit DOI, retrieve the Crossref works record. Inspect title, subtype, update-to and updated-by. Resolve additional PubMed identifiers with the Europe PMC search expression SRC:MED AND (DOI:"…" OR …), then retrieve all explicit and mapped PMIDs using NCBI EFetch (db=pubmed, retmode=xml). Compare the DOI in each PubMed ArticleIdList against the linked DOI. Inspect CommentsCorrectionsList and publication types. The combined PubMed lookup returned 24 records. Absence of a PubMed match for a DOI only describes this lookup.
+
+## Additional DOI links in subsequent revisions
+
+The following DOI URLs appear in later drafts and were absent from the original registry table. Titles are from DOI metadata returned for a request with the CSL JSON media type and a matching DOI field. Pending rows require another registry lookup. PMID-only citations and notice checks are outside this follow-up.
+
+| Dossier revision | DOI | Returned title or status |
+| --- | --- | --- |
+| carnosine at `73a3e85a2ce3` | [10.1024/0300-9831.78.45.230](https://doi.org/10.1024/0300-9831.78.45.230) | Effects of Dietary Carnosine and Vitamin E on Antioxidant and Oxidative Status of Rats |
+| nicotinamide-mononucleotide at `8fa361eb5df8` | [10.1111/jocd.70222](https://doi.org/10.1111/jocd.70222) | Permeation of Nicotinamide Mononucleotide (
+                    NMN
+                    ) in an Artificial Membrane as a Cosmetic Skin Permeability Test Model |
+| nicotinamide-mononucleotide at `8fa361eb5df8` | [10.2903/j.efsa.2026.10007](https://doi.org/10.2903/j.efsa.2026.10007) | Safety of beta‐nicotinamide mononucleotide (β‐NMN) pursuant the regulation (EU) 2015/2283 and the bioavailability of nicotinamide from this source in the context of Directive 2002/46/EC |
+| nicotinamide-mononucleotide at `8fa361eb5df8` | [10.3390/nu14142796](https://doi.org/10.3390/nu14142796) | Exogenous Nucleotides Improved the Oxidative Stress and Sirt-1 Protein Level of Brown Adipose Tissue on Senescence-Accelerated Mouse Prone-8 (SAMP8) Mice |
+| pterostilbene at `0dde9dfb5c09` | [10.1021/jf803579e](https://doi.org/10.1021/jf803579e) | Dietary Administration of High Doses of Pterostilbene and Quercetin to Mice Is Not Toxic |
+| rilmenidine at `97a94eb1ab91` | [10.1080/15548627.2017.1385674](https://doi.org/10.1080/15548627.2017.1385674) | Rilmenidine promotes MTOR-independent autophagy in the mutant SOD1 mouse model of amyotrophic lateral sclerosis without slowing disease progression |
+| spermidine at `5bd51d41f46c` | [10.18632/aging.101354](https://doi.org/10.18632/aging.101354) | Safety and tolerability of spermidine supplementation in mice and older adults with subjective cognitive decline |
+| ergothioneine at `d22ca6aa280c` | [10.1002/brb3.477](https://doi.org/10.1002/brb3.477) | Food‐derived hydrophilic antioxidant ergothioneine is distributed to the brain and exerts antidepressant effect in mice |
+| ergothioneine at `d22ca6aa280c` | [10.2903/j.efsa.2016.4629](https://doi.org/10.2903/j.efsa.2016.4629) | Safety of synthetic l‐ergothioneine (Ergoneine®) as a novel food pursuant to Regulation (EC) No 258/97 |
