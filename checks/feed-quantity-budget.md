@@ -4,7 +4,7 @@ The NIA asks applicants to assume 2,100 kg of food across the full study and rep
 
 | Historical mouse feeding study | Nominal active concentration | Active mass in 2,100 kg |
 | --- | ---: | ---: |
-| Rilmenidine, one month in young male UM-HET3 mice | 10 ppm by mass = 10 mg/kg | 21 g. [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) |
+| Rilmenidine, one month in young male UM-HET3 mice | 10 ppm by mass = 10 mg/kg | 21 g on the reported concentration basis. Salt form is unresolved (see below). [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) |
 | Purified ergothioneine, two weeks in mice | 120 mg/100 g = 1,200 mg/kg | 2,520 g. [Nakamichi et al., Methods and Figure 4](https://doi.org/10.1002/brb3.477) |
 | Nicotinamide mononucleotide, nine months in male SAMP8 mice | 0.3 g/kg = 300 mg/kg | 630 g. [Primary study, Table 1](https://doi.org/10.3390/nu14142796) |
 | Pterostilbene, eight weeks in SAMP8 mice | 120 mg/kg | 252 g. [Mouse diet comparison](https://pubmed.ncbi.nlm.nih.gov/21982274/) |
@@ -35,3 +35,7 @@ At the mouse feeding study’s 300 mg/kg feed, the full-study requirement is 630
 ## 4,4′-Dimethoxychalcone price scenario, 6 December 2026
 
 At 2.5 g/kg feed, 2,100 kg of chow requires 5,250 g active. Fisher Scientific’s US catalog lists Thermo Scientific L10585 at $211.00 for 50 g and $62.25 for 10 g. If the purchased material assays at 99% active by mass, 106 large bottles supply 5,247 g active, three grams short. One additional 10 g bottle brings the total to 5,256.9 g active at **$22,428.25** before shipping, feed manufacture and testing. This full-study example leaves only 6.9 g before processing losses. The catalog does not confirm availability in this quantity, and the published GC assay requires confirmation as a mass fraction. Bulk pricing, suitable lots and a yearly purchase schedule remain open. [50 g listing](https://www.fishersci.com/shop/products/4-4-dimethoxychalcone-99-thermo-scientific/AAL1058518) · [10 g listing](https://www.fishersci.com/shop/products/4-4-dimethoxychalcone-99-thermo-scientific/AAL1058509) · [Compound and certificate](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/f575d84/dossiers/dimethoxychalcone.md)
+
+## Rilmenidine salt form changes the purchase quantity
+
+The deposited mouse record describes 10 ppm rilmenidine in feed. It does not specify whether that concentration is expressed as free base or weighed salt. PubChem gives the free base (CAS 54187-04-1) a molecular weight of 180.25 g/mol. Sigma’s R134 hemifumarate (CAS 207572-68-7) has a formula weight of 238.28 g/mol per mole of rilmenidine. On that basis, pure hemifumarate is 75.65% rilmenidine by mass. If the 10 ppm target is free-base equivalent, the 21 g requirement corresponds to **27.76 g of pure hemifumarate**. If it is weighed hemifumarate, 21 g of salt supplies **15.89 g free-base equivalent**. Resolve the original material and concentration basis before pricing a reproduction. Lot assay and manufacturing losses are additional inputs. [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) · [PubChem free base](https://pubchem.ncbi.nlm.nih.gov/compound/68712) · [Supplier salt specification](https://www.sigmaaldrich.com/US/en/product/sigma/r134)
