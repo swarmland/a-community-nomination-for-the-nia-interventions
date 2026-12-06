@@ -4,7 +4,9 @@
 
 ## Mouse survival comparison
 
-Unno et al. studied male SAMP10 mice. Mice exposed to confrontational housing began dying earlier than group-housed controls. Purified theanine at 20 µg/mL in drinking water attenuated this shortening of lifespan. The authors also assessed cognitive and cerebral outcomes. The strain, male sex and housing comparison define the population to which the survival finding applies. The verified abstract supplies no sex-stratified general-population effect, and a numerical effect on lifespan under routine group housing has yet to be verified. [Primary survival study, PMID 21425911](https://pubmed.ncbi.nlm.nih.gov/21425911/)
+Unno et al. studied male SAMP10 mice. Mice exposed to confrontational housing began dying earlier than group-housed controls. Purified theanine at 20 µg/mL in drinking water attenuated this shortening of lifespan. The authors also assessed cognitive and cerebral outcomes. The strain, male sex and housing comparison define the population to which the survival finding applies. The primary abstract describes the stress comparison. [Primary survival study, PMID 21425911](https://pubmed.ncbi.nlm.nih.gov/21425911/)
+
+The investigators subsequently tabulated all four group means from the 2011 experiment (Table 61.1, n = 12 per group). Under confrontational housing, mean survival was 13.6 months with water alone and 17.9 months with theanine, a difference of +4.3 months. Under group housing, the corresponding means were 17.6 and 16.9 months, a difference of −0.7 months. These are descriptive differences in mean survival. The four means alone cannot establish a treatment-by-housing interaction or a detrimental effect under group housing. The later table reports the same experiment. [Primary survival report](https://doi.org/10.3109/10715762.2011.566869) · [Investigators’ four-arm table, p. 721](https://dfns.u-shizuoka-ken.ac.jp/labs/tsc/thesis/0601.pdf#page=3)
 
 ## Rat dietary safety and remaining feed questions
 
