@@ -2,6 +2,10 @@
 
 **Decision on 6 December 2026.** Give this candidate lower priority for nomination on the strength of mouse survival evidence. Qu and colleagues observed higher median survival in all six sex-by-cohort comparisons after treatment began at one year of age. They judged the evidence for a mouse lifespan benefit inconclusive.
 
+## Independent worm comparison
+
+In Sirakawin et al.’s 6-cm dish screen, the bile-acid batch had a restricted mean lifespan of 14.13 days in 52 lithocholic-acid-treated worms and 14.12 days in 115 concurrent controls. The reported comparison gave P = 0.9716. The observed difference was 0.01 day using the rounded means. This provides a specific experimental setting in which the investigators detected no survival benefit. It does not establish equivalence. The workbook also provides plate-level survival counts. [Primary study, Figure 1b](https://doi.org/10.1111/acel.14064) · [Supplementary tables, batch 6, rows 41 and 45](https://pmc-oa-opendata.s3.amazonaws.com/PMC10928581.1/ACEL-23-e14064-s001.xlsx)
+
 ## Mouse survival evidence
 
 | Cohort | Initially allocated, both sexes | Removed during follow-up | Male change reported in main text | Female change reported in main text |
