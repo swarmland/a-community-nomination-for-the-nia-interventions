@@ -15,7 +15,7 @@ The 2023 conference abstract and 2024 bioRxiv preprint report the same female ef
 | Male | 109 | 0.35 | 84–89 | 0.98 |
 | Female | 20 | 0.18 | 62–63 | 0.009 |
 
-Supplementary Figure 1M–P gives the cohort-level comparisons above. The pooled female finding reaches the conventional 0.05 threshold in the larger female cohort alone. The smaller cohort's P value leaves the size and direction of its effect uncertain without an effect estimate and interval. Comparing the two P values cannot establish an interaction with cohort. [Versioned preprint and supplement](https://doi.org/10.21203/rs.3.rs-10913337/v1)
+Supplementary Figure 1M–P gives the cohort-level comparisons above. Among the two female cohorts analysed separately, only the larger cohort reached P < 0.05. The smaller cohort's P value leaves the size and direction of its effect uncertain without an effect estimate and interval. Comparing the two P values cannot establish an interaction with cohort. [Versioned preprint and supplement](https://doi.org/10.21203/rs.3.rs-10913337/v1)
 
 The Methods describe allocation by cage based on baseline frailty and body weight. The paper reports censoring 94 animals (16.9%): 66 for deaths or euthanasia classified as unrelated to aging and 28 for tissue collection. Its data-availability statement points to molecular datasets. I did not identify an individual-level survival file from that statement. The P values here were transcribed from the plotted panels. Reanalysis would require event time, event or censor status and reason, sex, cohort, cage and treatment for each mouse.
 
