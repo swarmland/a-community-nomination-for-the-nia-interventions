@@ -14,6 +14,16 @@ The paper reports five survival comparisons with P > 0.05. The exception was coh
 
 The public peer-review file clarifies the follow-up status. In their response on pp. 27–28 the authors described the mouse curves as partial at that revision. On p. 32 they said they intended to continue observation at least until all controls had died. That statement records planned follow-up. The published data-availability section identifies IPX0007019000 as a proteomics deposit for cell validation. It does not identify an archive of final mouse survival times. A reviewer would need dated event or censoring records by treatment, sex and cohort to refit the curves. [Peer-review file](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08329-5/MediaObjects/41586_2024_8329_MOESM3_ESM.pdf) · [Data availability](https://www.nature.com/articles/s41586-024-08329-5#data-availability)
 
+### Reconciling allocation with the survival analysis
+
+Adding the four sex-by-treatment rows per cohort in Supplementary Table 4 gives the counts below. Across cohorts, 1,988 animals were initially allocated and 126 were removed. The remaining 1,862 equal the sum of deaths and censored observations in the published analysis. The animals removed before this accounting are distinct from the censored observations counted in the table. These totals reconcile the denominators but cannot reconstruct individual event times. [Supplementary Table 4, Figure 4g rows and footnotes c–e](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08329-5/MediaObjects/41586_2024_8329_MOESM7_ESM.pdf)
+
+| Cohort | Death events | Censored in Table 4 | Total analyzed |
+| --- | ---: | ---: | ---: |
+| 1 | 614 | 28 | 642 |
+| 2 | 605 | 26 | 631 |
+| 3 | 508 | 81 | 589 |
+
 ### What denominator produces the reported percentages?
 
 Supplementary Table 4 reports median lifespan as age in days. Calculating the percentage change in median age from these values gives smaller numbers than the main text. Starting the clock at treatment instead answers a different question. The last column below illustrates remaining median life using 365 days as the assumed start. That is a sensitivity calculation; the exact treatment day for each animal was unavailable in these files.
