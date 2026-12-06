@@ -22,6 +22,16 @@ The fucoxanthin study used whole algal powder at 15% or 30% of the diet. Reprodu
 
 BulkSupplements Wholesale lists L-carnosine in 15, 20 and 25 kg units with a minimum 95% assay on a dry basis. At the highest published concentration, the study-scale calculation calls for 21 kg active. A single 25 kg unit would therefore need at least 84% active **as supplied** (21 ÷ 25). A certificate reporting only a dry-basis assay needs a moisture result to establish the as-supplied fraction. The public page displayed USD 3,521.33 during the 6 December 2026 lookup. I could not verify which pack variant that price covered, so a total or yearly cost still requires a pack-specific quote, shipping and lot documentation. [Supplier specification and pack sizes](https://wholesale.bulksupplements.com/products/l-carnosine) · [Mouse feeding study](https://doi.org/10.51029/jtnrs.36.0_66)
 
+The US retail catalog separately identifies LCARNO1KG at USD 198.97 and LCARNO5KG at USD 839.97 on 6 December 2026. The supplier’s variant records link each SKU to its weight and price. Assuming a study lot is confirmed at 95% active **as supplied**, the following combinations cover the three published concentrations before processing losses. This 95% value is a budgeting assumption pending a lot assay. [1 kg retail pack](https://www.bulksupplements.com/products/l-carnosine?variant=32133419106415) · [5 kg retail pack](https://www.bulksupplements.com/products/l-carnosine?variant=32133419139183)
+
+| Active required | 5 kg packs | 1 kg packs | Active purchased at 95% | Full-study ingredient cost |
+| --- | ---: | ---: | ---: | ---: |
+| 5.25 kg | 1 | 1 | 5.70 kg | $1,038.94 |
+| 10.5 kg | 2 | 2 | 11.40 kg | $2,077.88 |
+| 21 kg | 4 | 3 | 21.85 kg | $3,956.79 |
+
+These totals exclude freight, tax, feed manufacture and testing. A yearly cost still depends on the purchasing schedule and usable shelf life.
+
 ## Pterostilbene price scenario, 6 December 2026
 
 An indexed US catalog listing for trans-pterostilbene (CAS 537-42-8) showed 100 g at USD 105 and 98% purity. If a lot certificate confirms 98% active **by mass**, 252 g of active material requires 257.15 g of product rounded up to 0.01 g. Three 100 g packs would cover that quantity at **USD 315 in ingredient purchases for the full study** before freight, tax, feed manufacture or analytical work. Listed purity can represent chromatographic area, so the mass fraction assumption requires confirmation. The price is a public catalog observation; suitability, availability of all three packs, a dated quotation and the purchasing schedule remain open. [Supplier listing](https://www.10xchem.com/prod/537-42-8)
