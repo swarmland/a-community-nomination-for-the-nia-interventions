@@ -23,6 +23,10 @@ The Methods describe allocation by cage based on baseline frailty and body weigh
 
 Mills and colleagues studied male C57BL/6N mice given drinking-water NMN at 100 or 300 mg/kg/day for twelve months from five months of age. Their study also measured plasma NMN and liver NAD after an oral dose. This provides independent exposure evidence. The fixed-duration assessments cannot replicate the survival result. Feed manufacture, background dietary concentrations, retention during storage, current supplier and price, and chronic safety at the intended chow exposure require specific evidence. [Mills et al., Figure 1, PMID 28068222](https://pubmed.ncbi.nlm.nih.gov/28068222/)
 
+### Long-term mouse feeding precedent
+
+A separate study assigned 15 male SAMP8 mice to a positive-control group receiving AIN-93M food supplemented with 0.3 g NMN/kg feed (300 mg/kg feed), beginning at three months of age and ending at twelve months. Table 1 distinguishes this NMN group from the nucleotide-mixture groups. The investigators reported increased Sirt-1 expression in brown adipose tissue compared with standard-fed SAMP8 controls. This provides a nine-month precedent for dietary administration. The tissue endpoint supplies no estimate of lifespan or of NMN retained in stored pellets. Comparing the nominal feed concentration to the survival study’s 550 mg/kg **body weight** per day requires food intake and body weight. [Primary feeding study, Table 1 and Discussion, PMID 35889753](https://doi.org/10.3390/nu14142796)
+
 ## ITP records and review
 
 On 6 December 2026, a search of indexed NIA intervention rows through 2025 for “nicotinamide”, “mononucleotide” and whole-word “NMN” returned a 2016 entry for nicotinamide riboside (NR). No row matched NMN or mononucleotide. NR is a different NAD precursor. Complete coverage of more recent selections remains open. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
