@@ -6,6 +6,10 @@
 
 Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinking water from seven weeks of age. The water concentration was 0.055 mg/mL and the authors estimated intake at 4–5 mg/kg body weight/day. Figure 1a compares 36 treated mice with 35 water controls. The authors excluded one control with a malformation. They report a survival-curve difference (log-rank P < 0.001) and a 16% higher median survival in the treated group (Table 2). These observations apply to this male, single-strain cohort and water delivery. [Primary paper, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5) · [PubMed 38446314](https://pubmed.ncbi.nlm.nih.gov/38446314/)
 
+## Evidence for dietary delivery
+
+Forster and colleagues fed parental rats diets containing 0.1%, 0.3% or 0.9% L-ergothioneine by weight. These concentrations equal 1, 3 and 9 g/kg of feed. Males received the diets for ten weeks before pairing and three weeks during pairing. Females received them for thirteen weeks before pairing and through gestation and early lactation. This supplies direct precedent for dietary administration in rats. A measurement of retention in the proposed ITP mouse feed after processing and storage is still needed. [Primary study, PMID 25736892](https://pubmed.ncbi.nlm.nih.gov/25736892/) · [Publisher record](https://doi.org/10.1016/j.fct.2015.02.019)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
