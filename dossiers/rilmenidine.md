@@ -12,6 +12,10 @@
 
 [Primary paper, Figures 1 and 6, PMID 36670049](https://doi.org/10.1111/acel.13774) · [Deposited mouse feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) · [Kidney study design and replicate counts](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA853205)
 
+### How much of the mechanism carries over to mice?
+
+Figure 5 tests whether the worm survival response depends on the nischarin homolog NISH-1. At 200 µM, wild-type worms lived longer, the response disappeared in the knockout, and restoring the wild-type gene restored the response. That comparison supports a requirement for NISH-1 in the worm experiment. The mouse tissue study measured gene expression after feeding. It leaves open whether mammalian nischarin mediates a survival effect. For nomination scoring, the mechanistic result strengthens the interpretation of the worm survival data and supplies no additional mouse survival comparison. [Primary study, Figure 5a–b and Supplementary Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9924948/)
+
 ### Verifying the tissue sample counts
 
 The kidney series lists control samples GSM6267537–GSM6267542 and treated samples GSM6267543–GSM6267546. In the companion liver series matrix, four samples (GSM3823679–GSM3823682, titled RIL_1 through RIL_4) have the compound field “Rilmenidine”. These identifiers allow a reviewer to locate the treated samples within the larger liver dataset. The tissue accession numbers alone do not establish eight distinct treated mice, and both series measure gene expression. [Kidney series and sample list](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206982) · [Liver series matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131868/matrix/GSE131868_series_matrix.txt.gz)
