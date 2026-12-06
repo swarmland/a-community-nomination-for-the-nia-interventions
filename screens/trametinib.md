@@ -16,6 +16,8 @@ For trametinib alone, the final paper reports log-rank P = 0.0248 for female sur
 
 Six-month-old UM-HET3 mice received control 5LG6 chow or chow containing 2.5 ppm trametinib for 45 days. The investigators assessed liver metabolic enzymes. This documents a prior dietary experiment in genetically heterogeneous mice, and any reviewer assessing potential duplication should inspect its program affiliation. Its endpoints provide no estimate of lifespan. [Primary feeding study, Methods and Figures 7–8](https://doi.org/10.1038/s41514-026-00505-3)
 
+The authors were based at the University of Michigan and acknowledge AG023122 among several funding sources. NIH RePORTER identifies U19AG023122 as the Longevity Consortium, including a drug-testing subproject led by Richard Miller. The publication assigns funding to the study as a whole. Neither the grant number nor the shared investigator establishes an ITP selection decision for the trametinib arm. Resolving this question requires a compound-specific selection or pilot record. [Study acknowledgements](https://doi.org/10.1038/s41514-026-00505-3) · [NIH grant record](https://reporter.nih.gov/quickSearch/U19AG023122)
+
 ## Eligibility and review
 
 A targeted search for trametinib with ITP and UM-HET3 located the feeding paper above. The available sources do not establish whether that arm was an official ITP pilot or whether a subsequent lifespan study was selected. Check dated selection records, drug synonyms and combination arms, and resolve the feeding study's program status before counting this candidate. Material tolerability, retention after feed processing and independent review also remain open.
