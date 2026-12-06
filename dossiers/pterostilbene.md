@@ -26,6 +26,10 @@ A 28-day rat oral study measured plasma exposure on days 1 and 28. At the higher
 
 A separate rat pharmacokinetic study found that the formulation affected oral bioavailability. A plasma concentration measured after administration in a vehicle therefore cannot be assumed for an equal nominal oral dose delivered in pellets. For the published 120 mg/kg feed scenario, seek separate measurements of unconjugated compound and individual metabolites during dietary exposure, alongside feed concentrations at manufacture and at the end of storage. I did not identify a time-series retention assay in the verified mouse feeding record. [Rat formulation study, PMID 23417986](https://pubmed.ncbi.nlm.nih.gov/23417986/) · [Mouse feeding study](https://pubmed.ncbi.nlm.nih.gov/21982274/)
 
+### Distinguishing the parent compound from its hydroxylated analog
+
+A mouse colon-cancer study tested pterostilbene and 3′-hydroxypterostilbene in separate dietary arms at 0.025% by weight (250 mg/kg feed). This supplies a second dietary concentration for the parent compound. The disease model and its tumor endpoints limit what it establishes about tolerability in healthy aging mice. The 90-day rat study reporting a no-observed-adverse-effect level of 200 mg/kg body weight/day tested **3′-hydroxypterostilbene**. That value applies to the hydroxylated analog and cannot supply the missing chronic safety threshold for pterostilbene. [Mouse dietary comparison](https://doi.org/10.1021/acs.jafc.6c09704) · [Rat study, PMID 28257483](https://doi.org/10.1371/journal.pone.0172770)
+
 ## ITP eligibility and review
 
 The indexed NIA cohort rows through 2025 returned no match for “pterostil” or “dimethylresveratrol”. Resveratrol appeared in the 2006 and 2007 cohorts. These related compounds were separate treatment arms in the SAMP8 study. Searches of the ITP data portal and JAX publications index for “pterostil” also returned no match on 6 December 2026. The check leaves more recent selections unresolved. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1) · [JAX publications](https://mouseion.jax.org/itp_pubs/)
