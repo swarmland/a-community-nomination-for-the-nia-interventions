@@ -8,6 +8,12 @@
 | Does orally administered material reach mouse tissues? | Oral administration produced measurable fucoxanthinol and amarouciaxanthin A. A separate one-week feeding study in male C57BL/6J mice identified esters of these metabolites in liver and white adipose tissue. | [Distribution study, PMID 19173766](https://pubmed.ncbi.nlm.nih.gov/19173766/) and [dietary study, PMID 36608549](https://pubmed.ncbi.nlm.nih.gov/36608549/) |
 | What safety observation warrants follow-up? | Plasma total cholesterol increased in all treated groups in the mouse oral toxicity study. A separate 13-week rat study used microalgal oil containing fucoxanthin. Preserve the distinction between purified material and oil when interpreting safety. | [Mouse study, PMID 19797858](https://pubmed.ncbi.nlm.nih.gov/19797858/) and [rat oil study, PMID 21720124](https://pubmed.ncbi.nlm.nih.gov/21720124/) |
 
+## Interpreting the mouse measurements
+
+Beppu et al. administered 500 or 1,000 mg fucoxanthin/kg body weight orally for 30 days. They observed higher plasma total cholesterol in the treated groups. They also showed that fucoxanthinol interfered with the plasma bilirubin determination. That assay therefore cannot establish a biological bilirubin increase on its own. The cholesterol observation remains relevant when comparing the safety of a proposed dietary exposure. [Beppu et al., PMID 19797858](https://doi.org/10.2131/jts.34.501)
+
+In the one-week feeding study, esters of fucoxanthinol accumulated in liver and esters of amarouciaxanthin A accumulated in epididymal white adipose tissue. The investigators found these esters less readily in serum. A reviewer evaluating uptake should record the tissue and the chemical form the assay measured. Feed retention requires a separate measurement of the parent compound in chow. [Takatani et al., PMID 36608549](https://doi.org/10.1016/j.foodchem.2022.135318)
+
 ## ITP eligibility audit
 
 A search of the indexed NIA cohort rows through 2025 using the stems “fuco” and “fucox” returned no candidate row. Astaxanthin returned entries in the 2019 and 2022 cohorts. Astaxanthin is a distinct carotenoid. A separate page search of the ITP data portal for “fucoxanthin” returned no match. Coverage of compounds selected after the latest displayed cohort remains unresolved. [NIA supported interventions](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1)
