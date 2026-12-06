@@ -16,3 +16,13 @@ The 2026 publication that includes AKG explicitly identifies its experimental co
 2. Search the compound name, aliases, salt or ester names, abbreviations and combination arms. Compare the historical and active controls above. For the announcement control, also search `LNS8801`, `LNS-8801` and `LNS 8801`.
 3. Cross-check the [ITP DCC](https://phenome.jax.org/projects/ITP1), the [ITP publication index](https://mouseion.jax.org/itp_pubs/), and dated selection announcements for the candidate itself. Preserve source links and distinguish compound administration from measurement as a metabolite.
 4. If searches return no candidate match, report the specific sources and cohort years checked. Where newer selections exist and complete coverage remains unverified, record eligibility as unresolved. A compound with unresolved eligibility needs further evidence before it counts toward the ten.
+
+## Resolving the missing cohort roster
+
+NIA invites prospective applicants to discuss candidates with an ITP principal investigator before submission. A dated, complete intervention list is preferable because reviewers can repeat the check for every candidate. The following inquiry is ready for a project representative to use. [NIA program contacts](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) · [NIA description of pre-submission discussions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp)
+
+> We are preparing a community nomination for the Interventions Testing Program. The public cohort rows we could verify extend through 2025. Where can we find the complete list of interventions selected since then, including combination arms? Does that list cover pilots as well as lifespan cohorts, and through what date is it current?
+>
+> If a complete roster is unavailable, could you identify any prior or current ITP overlap for ergothioneine, spermidine, fucoxanthin, β-nicotinamide mononucleotide (NMN), rilmenidine, trans-4,4′-dimethoxychalcone, L-carnosine, L-theanine, lithocholic acid, or trans-pterostilbene? We would record each match with its formulation, cohort and pilot or lifespan status.
+
+This draft records no contact or response. When evidence becomes available, record its date, scope and source in each affected dossier. A response about a subset of compounds or cohorts resolves only that subset.
