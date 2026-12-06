@@ -1,0 +1,23 @@
+# Ergothioneine candidate screen
+
+**Decision on 2026-12-06 — eligibility unresolved.** A mouse survival experiment supports further assessment. The public data and publication indexes yielded no candidate match, but coverage of active cohorts remains unverified. This screen contributes zero completed dossiers to the milestone.
+
+## Mouse survival evidence
+
+Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinking water from seven weeks of age. The water concentration was 0.055 mg/mL and the authors estimated intake at 4–5 mg/kg body weight/day. Figure 1a compares 36 treated mice with 35 water controls. The authors excluded one control with a malformation. They report a survival-curve difference (log-rank P < 0.001) and a 16% higher median survival in the treated group (Table 2). These observations apply to this male, single-strain cohort and water delivery. [Primary paper, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5) · [PubMed 38446314](https://pubmed.ncbi.nlm.nih.gov/38446314/)
+
+## Eligibility audit
+
+| Public record checked on 2026-12-06 | Query or control | Result and coverage |
+| --- | --- | --- |
+| [ITP Data Coordinating Center](https://phenome.jax.org/projects/ITP1) | Case-insensitive page searches for ergothioneine, ergothion, ERGO and EGT. Positive control acarbose. | No candidate match in the displayed index, which includes combination rows. Acarbose returned cohort entries. The page heading spans 2004–2026, but does not establish that every active arm is displayed. |
+| [JAX ITP publications index](https://mouseion.jax.org/itp_pubs/) | Page searches for ergothioneine, ERGO and EGT. | No match on the index page. The newest displayed submission year was 2025. |
+| [NIA Supported Interventions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/supported-interventions) | Open the official link from the JAX project page and inspect the cohort list. | Full table unavailable during verification. Indexed NIA material showed at least one 2024 in-progress row. The incomplete retrieval cannot establish absence. |
+| [Badenoch et al., metabolomics in UM-HET3 mice](https://doi.org/10.3389/fragi.2026.1972744) | Search for ergothioneine together with ITP and UM-HET3. | Relevant name match. Ergothioneine was a measured metabolite after other interventions. This paper supplies no direct ergothioneine treatment arm. |
+
+## Recheck and decision criteria
+
+1. Retrieve the full NIA supported-interventions table. Record its update date, latest cohort and the names of any combination arms. Repeat the alias search in the full table and resolve any abbreviations.
+2. Verify the prespecified outcome, control exclusion and group counts against the primary paper. Crossref returned the same article title for DOI 10.1007/s11357-024-01111-5.
+3. Before progressing to a dossier, obtain sourced evidence for exposure, safety, supplier identity, stability and homogeneity in chow. The drinking-water measurement alone cannot establish a dietary concentration or stability after feed preparation.
+4. Record two distinct reviewers and their findings before counting the dossier. This screen records the author’s source check only.
