@@ -1,6 +1,6 @@
 # Spermidine · candidate under review
 
-**Eligibility remains open as of 6 December 2026.** The published survival experiment warrants review. Current ITP coverage, feed formulation and two reviewer sign-offs remain outstanding.
+**Hold spermidine outside the untested shortlist.** The Michigan ITP site names spermidine among the preliminary selections for its 2011 cohort. Its December 2011 account says final selection depended on ongoing pilots. It does not give a spermidine-specific administration record, pilot outcome or final decision. Confirm that disposition before reconsidering eligibility. [Michigan ITP site, 2011 cohort](https://websites.umich.edu/~millerr/ITP.htm)
 
 ## Primary mouse survival experiment
 
