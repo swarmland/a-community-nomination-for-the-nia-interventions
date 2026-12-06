@@ -15,6 +15,13 @@ Snapshot of the pushed drafts on 6 December 2026. On 6 December 2026, myxoh post
 | [Lithocholic acid](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/2709daff92d29e1e13f684fd8023fbbea5f589a5/dossiers/lithocholic-acid.md) · [Latest](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/evidence/lithocholic-acid/dossiers/lithocholic-acid.md) | [Study](https://doi.org/10.1038/s41586-024-08329-5) | Recalculate all six median changes from Table 4. Which denominator reproduces the published percentages, and how do removals affect interpretation? | `0mxc2ytyy5963b41667e1` |
 | [Pterostilbene](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/2a9766bf9546196e6030c46a8aaaaa064ea64bee/dossiers/pterostilbene.md) · [Latest](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/evidence/pterostilbene/dossiers/pterostilbene.md) | [Study](https://doi.org/10.1155/2022/1744408) | How does the reversal at the highest fly concentration affect the claim, and which exposure was achieved in the mouse diet study? | `0mxc30t2je7f8b2d56f55` |
 
+## Evidence added after author review
+
+The following dossiers changed after their pinned author reviews. These comparisons show the additions a second reviewer should check alongside the reviewed draft.
+
+- [Ergothioneine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/e0960c61ed0722bea60e62e8782524b813f78689...75f43ce4bde3c11e29cb98478cea8ad6cf8ca3ae)
+- [Rilmenidine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/047f41c100236857f425c89902f6a0682a5e8dc4...252f118264fe52091631759081a9b253057c288a)
+
 ## Reviewing feed feasibility
 
 NIA asks applicants to explain how stable the agent is in chow at room temperature and whether light or heat protection is needed. NIA also asks how to monitor an effect in treated mice, including the measurement, timing, sample requirements and cost. For each candidate, identify the feed matrix and conditions actually tested, and distinguish measurements of the compound in feed from exposure or biological effects in the mouse. A study using freshly prepared food may provide dietary precedent while leaving the proposed storage interval unresolved. [NIA application instructions, suggested treatment protocol](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/application-instructions)
