@@ -1,0 +1,26 @@
+# Spermidine · candidate under review
+
+**Eligibility remains open as of 6 December 2026.** The published survival experiment warrants review. Current ITP coverage, feed formulation and two reviewer sign-offs remain outstanding.
+
+## Primary mouse survival experiment
+
+| Comparison in C57BL/6J mice | Published evidence |
+| --- | --- |
+| Females, supplementation from 4 months | Spermidine in drinking water at 0.3 mmol/L. The early-start survival cohort was female. |
+| Both sexes, supplementation from 18 months | Spermidine in drinking water at 3 mmol/L. Figure 1d presents the combined survival comparison. Supplementary Figure 1 reports 41 control and 44 treated males (Breslow P < 0.05), and 50 control and 42 treated females (reported P < 0.1). The pooled result cannot establish significance for each sex. |
+
+The authors used regular drinking water in controls. Preserve the tenfold difference in water concentrations when comparing schedules. The methods passage identifies the solute as spermidine. Confirmation of the starting reagent and salt form is pending. [Eisenberg et al., Figure 1 and Methods, PMID 27841876](https://doi.org/10.1038/nm.4222) · [Supplementary Figure 1](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
+
+## Diet and exposure
+
+A separate experiment measured spermidine by HPLC in pelleted mouse feeds. The low, moderate and high diets contained 224, 434 and 1,540 nmol/g, respectively. Spermine and putrescine also varied, so survival in these groups cannot isolate the effect of spermidine. These measurements document a dietary background in that experiment. The baseline concentration in the Eisenberg survival cohort and the proposed ITP diet remain unverified. [Soda et al., Methods, PMID 23696883](https://doi.org/10.1371/journal.pone.0064357)
+
+To assess nomination feasibility, identify the commercial material, obtain measurements of native spermidine and retention after ITP chow processing and storage, and source chronic exposure and safety evidence. Converting a drinking-water concentration directly to a feed concentration would omit differences in intake and chemical form.
+
+## Eligibility and review log
+
+| Check, 6 December 2026 | Finding |
+| --- | --- |
+| [NIA supported interventions](https://www.nia.nih.gov/es/node/45) | Searched indexed cohort rows (2004–2025) for spermidine and the related compound spermine. No matching row. Coverage of selections after 2025 remains unconfirmed. |
+| [ITP DCC](https://phenome.jax.org/projects/ITP1) and [JAX publication index](https://mouseion.jax.org/itp_pubs/) | Searching the displayed pages for “spermidine” returned no matches. Publication availability can lag selection. |
+| Independent reviews | Author extraction only. Two distinct reviewers must record their findings before this counts toward the milestone. |
