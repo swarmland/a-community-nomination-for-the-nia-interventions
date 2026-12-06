@@ -5,6 +5,7 @@ The NIA asks applicants to assume 2,100 kg of food across the full study and rep
 | Historical mouse feeding study | Nominal active concentration | Active mass in 2,100 kg |
 | --- | ---: | ---: |
 | Rilmenidine, one month in young male UM-HET3 mice | 10 ppm by mass = 10 mg/kg | 21 g. [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) |
+| Purified ergothioneine, two weeks in mice | 120 mg/100 g = 1,200 mg/kg | 2,520 g. [Nakamichi et al., Methods and Figure 4](https://doi.org/10.1002/brb3.477) |
 | Pterostilbene, eight weeks in SAMP8 mice | 120 mg/kg | 252 g. [Mouse diet comparison](https://pubmed.ncbi.nlm.nih.gov/21982274/) |
 | 4,4′-Dimethoxychalcone, seven days in mice | 0.25% by mass = 2,500 mg/kg | 5,250 g. [Feeding methods and Supplementary Figure 15c](https://doi.org/10.1038/s41467-019-08555-w) |
 
@@ -19,3 +20,5 @@ For the annual budget use feed required in each treatment year and the actual pa
 ## Ergothioneine
 
 The mouse survival study administered the compound in drinking water. Its reported concentration and estimated intake per kilogram of body weight do not specify milligrams per kilogram of feed. The Thermo Scientific catalog identifies the L-(+) material and offers a bulk inquiry; a study-scale quantity and annual price remain unverified. The nutrition of the base diet also matters because the survival study reported unusually low background ergothioneine. [Mouse survival study](https://doi.org/10.1007/s11357-024-01111-5) · [Catalog specification](https://www.thermofisher.com/order/catalog/product/J67861.MD)
+
+For a separate procurement scenario, applying the NIA assumptions of 30 g body weight and 5 g food/day to the survival study’s estimated 4–5 mg/kg body weight/day gives 24–30 mg/kg feed. Over 2,100 kg of chow, this would require **50.4–63.0 g active** before manufacturing losses. The 2,520 g table entry uses the much higher concentration actually fed in a short tissue-exposure study. A quote should identify which scenario it prices. Achieved exposure and retained concentration at the lower level still need evidence. [NIA application instructions](https://www.nia.nih.gov/research/dab/application-instructions) · [Source comparison](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/167946b/screens/ergothioneine.md)
