@@ -6,6 +6,18 @@
 
 Katsube and colleagues studied male C57BL/6J mice given ergothioneine in drinking water from seven weeks of age. The water concentration was 0.055 mg/mL and the authors estimated intake at 4–5 mg/kg body weight/day. Figure 1a compares 36 treated mice with 35 water controls. The authors excluded one control with a malformation. They report a survival-curve difference (log-rank P < 0.001) and a 16% higher median survival in the treated group (Table 2). These observations apply to this male, single-strain cohort and water delivery. [Primary paper, Figure 1a and Table 2](https://doi.org/10.1007/s11357-024-01111-5) · [PubMed 38446314](https://pubmed.ncbi.nlm.nih.gov/38446314/)
 
+## How the control diet affects interpretation
+
+| Survival measure | Water controls | Ergothioneine | Difference calculated from Table 2 |
+| --- | ---: | ---: | ---: |
+| Median | 605 days | 704 days | +99 days (+16.4%) |
+| Mean | 590 days | 715 days | +125 days (+21.2%) |
+| P90 as defined by the authors | 672 days | 868 days | +196 days (+29.2%) |
+
+The authors report less than 0.01 µg ergothioneine per gram of basal chow in this experiment and cite approximately 0.2 µg/g in other diets. They also flag short control survival. Both arms shared the basal diet. The within-study difference therefore answers what supplementation did **on that low-background diet**. It leaves open whether supplementing ordinary ITP chow would give a comparable effect. The proposed explanation that dietary background contributed to the short control lifespan was not tested by a separate diet arm. A reviewer should seek an assay for the exact ITP basal feed and its lot before comparing added exposures. [Katsube et al., Table 2 and Discussion](https://doi.org/10.1007/s11357-024-01111-5)
+
+The Methods identify Tetrahedron (Paris) as the source used in the survival study. This is a historical supplier identification. Availability, lot specifications and current study-scale pricing still require verification.
+
 ## Evidence for dietary delivery
 
 Forster and colleagues fed parental rats diets containing 0.1%, 0.3% or 0.9% L-ergothioneine by weight. These concentrations equal 1, 3 and 9 g/kg of feed. Males received the diets for ten weeks before pairing and three weeks during pairing. Females received them for thirteen weeks before pairing and through gestation and early lactation. This supplies direct precedent for dietary administration in rats. A measurement of retention in the proposed ITP mouse feed after processing and storage is still needed. [Primary study, PMID 25736892](https://pubmed.ncbi.nlm.nih.gov/25736892/) · [Publisher record](https://doi.org/10.1016/j.fct.2015.02.019)
