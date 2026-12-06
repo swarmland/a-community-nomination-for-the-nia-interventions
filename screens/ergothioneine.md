@@ -20,6 +20,10 @@ The Methods identify Tetrahedron (Paris) as the source used in the survival stud
 
 ## Evidence for dietary delivery
 
+Nakamichi and colleagues fed mice purified ergothioneine at 120 mg per 100 g diet (1,200 mg/kg feed) for two weeks. Figure 4 reports brain, blood, liver and kidney measurements for six mice per group. The purified-compound arm provides direct evidence of tissue exposure from mouse feed. Figure 2's concentration series used mushroom extract. The study also measured background ergothioneine by LC–MS/MS in two commercial feeds, finding 0.2 µg/g in control feed and less than 0.01 µg/g in Basal Diet. The ITP feed lot still needs its own background assay. [Nakamichi et al., Materials and Methods and Figures 2 and 4](https://doi.org/10.1002/brb3.477)
+
+The NIA application uses a 30 g adult mouse eating 5 g of chow per day to estimate dietary concentration. Under those assumptions, the 4–5 mg/kg body weight/day estimated in the water survival study translates to 24–30 mg/kg feed (daily dose × 0.030 kg ÷ 0.005 kg feed/day). The purified dietary exposure study used a concentration 40–50 times that nominal range. Tissue exposure at 24–30 mg/kg feed and retention in stored pellets remain unverified. [NIA application instructions](https://www.nia.nih.gov/research/dab/application-instructions) · [Water survival study](https://doi.org/10.1007/s11357-024-01111-5)
+
 Forster and colleagues fed parental rats diets containing 0.1%, 0.3% or 0.9% L-ergothioneine by weight. These concentrations equal 1, 3 and 9 g/kg of feed. Males received the diets for ten weeks before pairing and three weeks during pairing. Females received them for thirteen weeks before pairing and through gestation and early lactation. This supplies direct precedent for dietary administration in rats. A measurement of retention in the proposed ITP mouse feed after processing and storage is still needed. [Primary study, PMID 25736892](https://pubmed.ncbi.nlm.nih.gov/25736892/) · [Publisher record](https://doi.org/10.1016/j.fct.2015.02.019)
 
 ## Oral exposure and safety
