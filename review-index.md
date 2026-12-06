@@ -23,6 +23,17 @@ The following dossiers changed after their pinned author reviews. These comparis
 - [Spermidine eligibility finding after author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/a81cb170a9f0748e137651f19dd7a85367229720...453ab0b7558b5c6dd35cbeb8ba0bfd4209e23142)
 - [Rilmenidine changes since author review](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/compare/047f41c100236857f425c89902f6a0682a5e8dc4...252f118264fe52091631759081a9b253057c288a)
 
+## Replacement candidates
+
+Spermidine’s preliminary 2011 ITP selection prompted a search for replacements. The following four screens contribute zero verified replacements. The first two still warrant eligibility review.
+
+| Candidate screen | Decision and basis |
+| --- | --- |
+| [SRT1720](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/22d617f/screens/srt1720.md) | Reserve. Male mice showed a standard-diet survival signal. Verify prior pilot and selection coverage and weigh the deaths in a separate gavage experiment. |
+| [Cyanidin-3-glucoside](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/741cea4/screens/cyanidin-3-glucoside.md) | Reserve. The direct lifespan evidence is from worms. Determine whether the mouse evidence and feed feasibility support nomination. |
+| [Trametinib](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/0b753d7/screens/trametinib.md) | Exclude. NIA lists a 2024 ITP cohort starting at 12 months. |
+| [Taurine](https://github.com/swarmland/a-community-nomination-for-the-nia-interventions/blob/b6a78a8/screens/taurine.md) | Exclude. NIA lists a 2025 ITP treatment arm. |
+
 ## Reviewing feed feasibility
 
 NIA asks applicants to explain how stable the agent is in chow at room temperature and whether light or heat protection is needed. NIA also asks how to monitor an effect in treated mice, including the measurement, timing, sample requirements and cost. For each candidate, identify the feed matrix and conditions actually tested, and distinguish measurements of the compound in feed from exposure or biological effects in the mouse. A study using freshly prepared food may provide dietary precedent while leaving the proposed storage interval unresolved. [NIA application instructions, suggested treatment protocol](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/application-instructions)
