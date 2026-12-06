@@ -12,6 +12,10 @@
 
 Marczylo et al. compared a 500 mg/kg oral gavage with a 1 mg/kg intravenous dose in C57BL/6J mice. They estimated systemic bioavailability at 1.7% for parent C3G and 3.3% for total anthocyanins. After oral dosing, parent C3G predominated among the flavonoids detected in gastrointestinal mucosa and liver. These results make the analyte and sampling site important when interpreting an exposure measurement. Applying the gavage estimate to the separate 0.2% feeding study would assume equivalent absorption across delivery schedules. Systemic exposure during feeding remains to be verified. [Primary pharmacokinetic study, PMID 19363608](https://pubmed.ncbi.nlm.nih.gov/19363608/)
 
+## Dependence of the metabolic result on diet
+
+A 20-week experiment in male mice compared low- and high-fat diets with and without C3G. At week 15, C3G improved glucose tolerance by 26.5% in the high-fat group. The investigators found no improvement in glucose tolerance in the low-fat group and no improvement in insulin tolerance in the high-fat group. For a standard-chow longevity nomination, this limits how much weight to give the diabetic-model result above. Neither experiment measured natural lifespan. [Primary study, experiment 2](https://pubmed.ncbi.nlm.nih.gov/32470979/)
+
 ## Prior ITP testing
 
 On 6 December 2026, an indexed NIA cohort result spanning 2004–2025 yielded no name match for cyanidin, C3G, kuromanin or the anthocyanin stem. The same result contains the 2025 glucosamine sulfate row as a positive control. A check for common berry names and extracts returned the 2007 green tea extract intervention. The listing gives no C3G assay for that extract. A negative name search cannot resolve constituents of mixtures or selections after the last indexed cohort. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
