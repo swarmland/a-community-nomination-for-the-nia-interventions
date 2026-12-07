@@ -74,6 +74,12 @@ Marone et al. gave synthetic EGT+ in distilled water by daily gavage to young Sp
 
 In high-dose females, the study reported lower thymus weights and higher relative liver and kidney weights. The authors interpreted these changes as incidental and concluded that 1,600 mg/kg/day caused no adverse effects under their study conditions. EFSA reviewed the same study, considered the combination of organ-weight, blood and serum findings possible early signs of toxicity and used 800 mg/kg/day as the no-observed-adverse-effect level. These are different interpretations of the EGT+ gavage data. The Tetrahedron reproductive study used a different material in feed. Chronic safety and achieved exposure in the proposed mouse chow still require direct evidence. [Marone et al., Clinical pathology and Discussion](https://doi.org/10.1177/1091581816653375) · [EFSA assessment, §3.7.4](https://doi.org/10.2903/j.efsa.2016.4629)
 
+### Longer water dosing in a diet-induced liver-disease study
+
+Lv et al. assigned male C57BL/6J mice at six weeks of age to normal or high-fat chow, each with or without ergothioneine in drinking water at a reported 35 mg/kg body weight/day. The Methods describe eight mice per group across two cages. Figure 1 instead gives n = 5 for the plotted outcomes. The difference between the assigned and plotted counts remains unresolved. Blood and liver were collected at 24 weeks of age. [Lv et al., Methods and Figure 1A, PMID 39609792](https://doi.org/10.1186/s12944-024-02382-9)
+
+In the high-fat comparison, the treated group had lower serum ALT and AST than the untreated group (Figure 1E–F, P < 0.01 and P < 0.05, respectively). The normal-chow groups also appear in the plots. The caption identifies statistical contrasts involving the high-fat groups and provides no formal estimate for the normal-chow pair. This study records selected liver outcomes after water administration at a scheduled endpoint. Survival and chronic safety in the proposed ergothioneine-containing chow remain open. [Lv et al., Results and Figure 1E–F](https://doi.org/10.1186/s12944-024-02382-9)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
