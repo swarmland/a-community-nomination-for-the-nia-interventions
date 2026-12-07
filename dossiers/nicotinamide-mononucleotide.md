@@ -1,6 +1,6 @@
 # Nicotinamide mononucleotide · candidate under review
 
-**Decision on 6 December 2026.** The female mouse survival result warrants independent review. The full report verified here is a preprint. The identity of the intervention, the age at treatment, and the evidence available for chow delivery matter for the proposed replication.
+**Decision on 6 December 2026.** The female mouse survival result warrants independent review. The full report from the Kane research series is a preprint. A separate published late-life gavage study did not detect a pooled survival effect. The identity of the intervention, the age at treatment, and the evidence available for chow delivery matter for the proposed replication.
 
 ## Survival and evidence version
 
@@ -22,6 +22,17 @@ The Methods describe allocation by cage based on baseline frailty and body weigh
 ### Overlapping animals in the frailty publication
 
 A later journal article explicitly identifies its metabolomics animals as a subset of the Kane intervention study. It included 40 females and 47 males, of whom 20 females and 23 males received NMN. Its longitudinal blood samples and frailty measurements can support analyses of those endpoints. Counting the paper as an independent survival replication would count animals from the same experiment twice. The authors link a public repository of mouse metadata, metabolite measurements and analysis code. Its stated scope covers the subset and does not establish a complete survival dataset for the parent study. [Companion paper, Methods and Data availability](https://doi.org/10.1038/s41514-025-00237-w)
+
+## Independent late-life survival comparison
+
+Weiss et al. included a single-agent NMN arm in their five-arm lifespan study. They purchased 160 C57BL/6 mice (80 male and 80 female), identified as C57BL/6J in Figure 1, and treated them from 18 months of age on the Total Western Diet (Envigo TD.110424, 45% of calories from fat). The NMN and water-vehicle groups received matched gavage handling six days per week. The NMN dose was 300 mg/kg body weight on dosing days. The Methods describe removal of whole cages following serious fighting injuries. Reported randomization and Figure 2 analysis counts differ. The pooled comparison does not give the sex-specific analytic counts or explain each missing animal.
+
+| Arm | Randomized | Figure 2 analysis | Median remaining lifespan (days, 95% CI) |
+| --- | ---: | ---: | --- |
+| Water vehicle | 44 | 42 | 263.5 (241.0–305.0) |
+| NMN | 24 | 22 | 246.0 (195.0–278.0) |
+
+The pooled Gehan–Breslow survival-curve comparison gave P = 0.50. This experiment did not detect a survival effect under its regimen. The separate SRN-901 combination used different ingredients and its survival effect cannot be assigned to the NMN arm. The Weiss experiment started five months later than Kane's, at a lower nominal dose, with intermittent gavage instead of drinking water and a Western diet. The pooled curve leaves the female-specific Kane result unresolved. A matched replication or individual-level outcomes by sex would be needed to distinguish sex and regimen as explanations. This evidence adds no ITP eligibility or reviewer credit. [Weiss et al., Methods and Figures 1–2, PMID 42011226](https://doi.org/10.2147/DDDT.S594895)
 
 ## Exposure and formulation
 
