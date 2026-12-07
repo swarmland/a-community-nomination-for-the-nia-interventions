@@ -153,10 +153,13 @@ with urllib.request.urlopen(base + "esearch.fcgi?" + query, timeout=30) as respo
     search = json.load(response)["esearchresult"]
 pmids = search["idlist"]
 assert len(pmids) == int(search["count"])
-time.sleep(0.5)
-query = urllib.parse.urlencode(dict(db="pubmed", id=",".join(pmids), retmode="xml"))
-with urllib.request.urlopen(base + "efetch.fcgi?" + query, timeout=30) as response:
-    articles = ET.parse(response).findall("./PubmedArticle")
+articles = []
+for start in range(0, len(pmids), 100):
+    time.sleep(0.5)
+    batch = pmids[start:start + 100]
+    query = urllib.parse.urlencode(dict(db="pubmed", id=",".join(batch), retmode="xml"))
+    with urllib.request.urlopen(base + "efetch.fcgi?" + query, timeout=30) as response:
+        articles.extend(ET.parse(response).findall("./PubmedArticle"))
 records = {}
 for entry in articles:
     citation = entry.find("MedlineCitation")
@@ -174,6 +177,18 @@ while pattern := input("Pattern (empty to finish): "):
 N-acetyl-L-cysteine matched PMID 20819793 (`acetyl[\s-]*(?:l[\s-]*)?cysteine`). Its funding link and UM-HET3 experiment establish association with a publication. The official disposition of the NAC arm remains open. The alpha-ketoglutarate control (`ketoglutaric\s+acid|ketoglutarate`) matched PMIDs 41843349 and 38753230. PMID 41843349 names AKG in its C2022 study. PMID 38753230 identifies AKG as a tested C2020 arm in the abstract even though its title names other interventions. Check the primary methods and cohort table for each arm before interpreting a publication match. [NAC study](https://pubmed.ncbi.nlm.nih.gov/20819793/) · [AKG C2022 study](https://pubmed.ncbi.nlm.nih.gov/41843349/) · [AKG C2020 study](https://pubmed.ncbi.nlm.nih.gov/38753230/) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
 
 Spermidine returned zero matches even though Michigan lists it as a preliminary C2011 selection. Sulforaphane, a second preliminary selection on the same page, also returned zero matches for `sulforaphane`. This title and abstract search leaves current selections, pilots, full text and supplementary materials outside its coverage. Dossier eligibility stays open. [Michigan C2011 record](https://websites.umich.edu/~millerr/ITP.htm)
+
+### Longevity Consortium publication matches
+
+On 7 December 2026, a separate PubMed search for `AG023122[gr]` returned 466 records. NIH RePORTER identifies U19AG023122 as the Longevity Consortium, which includes both drug testing and human longevity projects. To repeat the check, replace `term` in the Python block above with `"AG023122[gr]"` and use the same ten patterns. Ergothioneine matched five records and lithocholic acid matched two of those same records. The other eight candidates returned zero title and abstract matches. PMID 43065872 matched the Consortium query and returned zero hits when intersected with the four-grant ITP query above. [NIH RePORTER award and subprojects](https://reporter.nih.gov/quickSearch/U19AG023122) · [Badenoch et al. funding statement](https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.1972744/full)
+
+| PubMed records | Candidate match | What was measured and what was assigned |
+| --- | --- | --- |
+| [43065872](https://pubmed.ncbi.nlm.nih.gov/43065872/) and [42427596](https://pubmed.ncbi.nlm.nih.gov/42427596/) | Ergothioneine | Published paper and matching preprint. Ergothioneine was measured in male UM-HET3 mice. Assigned groups received rapamycin, acarbose, 17α-estradiol, canagliflozin or caloric restriction. |
+| [42783734](https://pubmed.ncbi.nlm.nih.gov/42783734/) | Ergothioneine | Analyte compared across plasma and tissues in male and female UM-HET3 mice. The five assigned interventions were caloric restriction, rapamycin, canagliflozin, 17α-estradiol and acarbose. |
+| [41888502](https://pubmed.ncbi.nlm.nih.gov/41888502/) and [41000658](https://pubmed.ncbi.nlm.nih.gov/41000658/) | Ergothioneine and lithocholic acid | Published paper and matching preprint from the observational New England Centenarian Study. The records describe serum lithocholic acid and a ratio involving ergothioneine among 213 participants. |
+
+The broader funding search found measured analytes in mouse and human studies. Current ITP selection and pilot status still require intervention-level records.
 
 ## Resolving the missing cohort roster
 
