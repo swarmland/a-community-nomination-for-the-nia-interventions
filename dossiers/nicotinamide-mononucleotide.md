@@ -58,6 +58,22 @@ EFSA reviewed tests on crystalline β-NMN intended for storage in sealed contain
 
 Shirouchi et al. pair-fed young male db/db mice a control diet (n = 6) or a diet supplemented with 0.5% NMN (5,000 mg/kg feed, n = 5) for four weeks. Table 2 gives mean plasma ALT of 24.4 IU/L in db/db controls and 43.5 IU/L with NMN. Mean albumin was 4.09 and 2.99 g/dL, respectively. Both differences were marked P < 0.05. The authors also measured higher hepatic NAD⁺ and NADH by enzyme assay. Those tissue measurements report downstream metabolites, leaving plasma parent NMN from the dietary regimen unquantified. The short study in young mice with leptin receptor deficiency informs the choice of monitoring endpoints. The findings leave chronic tolerability and achieved dietary exposure in aged heterogeneous mice unresolved. [Shirouchi et al., §§2.3 and 2.6 and Table 2](https://doi.org/10.3390/metabo15050333)
 
+### Six-week gavage in naturally aged male mice
+
+Hsu et al. assigned male C57BL/6J mice to young sedentary control, aged sedentary control, aged exercise, aged sedentary NMN or aged NMN plus exercise, with eight mice per group. The aged mice were 85 weeks old at enrollment. Both NMN groups received freshly prepared β-NMN by gavage at 300 mg/kg body weight/day for six weeks. The protocol ended at scheduled collection on day 56. [Hsu et al., Methods §§2.1–2.2, PMID 41097225](https://doi.org/10.3390/nu17193148)
+
+The original tables report the following means ± SD for the two aged sedentary groups. The significance column follows different or shared letters in the authors’ Duncan post hoc comparison. [Hsu et al., Tables 1 and 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12525689/)
+
+| Outcome | Aged control | Aged NMN | Significant by table letters |
+| --- | ---: | ---: | --- |
+| Food intake (g/mouse/day) | 5.68 ± 0.79 | 4.85 ± 0.89 | Yes |
+| ALT (U/L) | 39.63 ± 6 | 41.13 ± 18 | No |
+| Albumin (g/dL) | 3.63 ± 0.19 | 3.65 ± 0.10 | No |
+| Blood urea nitrogen (mg/dL) | 32.11 ± 4.82 | 31.86 ± 4.30 | No |
+| Circulating NAMPT (µg/mL) | 3.49 ± 0.44 | 5.68 ± 0.92 | Yes |
+
+The groups differed in food intake. The absence of a significant difference in the three selected organ-related measures is specific to this six-week comparison. Circulating NAMPT is an enzyme measurement and gives no concentration of parent NMN. Table 4 also prints HDL cholesterol above total cholesterol in each arm, for example 68.28 versus 58.38 mg/dL in aged sedentary controls. The lipid values need clarification before they can inform formulation safety. These results leave lifespan, chronic safety in the intended chow, current ITP coverage and a second distinct review open. [Hsu et al., Results §§3.1 and 3.7 and Tables 1 and 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12525689/)
+
 ### Interpreting the rat safety studies
 
 In a 90-day Sprague-Dawley study of NMN-C, the investigators reported no observed adverse effects at the highest oral dose tested, 1,500 mg/kg body weight/day. EFSA evaluated an applicant’s 90-day Wistar rat study with 10 animals per sex per group given 0, 200, 400 or 800 mg/kg body weight/day by gavage. The panel judged reproductive-organ changes at 800 mg/kg/day adverse and identified 400 mg/kg/day as the no-observed-adverse-effect level. These are findings for specific preparations, animals and study conditions. The mouse drinking-water survival study’s estimated 550 mg/kg/day falls between the Wistar study’s middle and high doses on a body-weight basis. This comparison flags an outcome for reviewers to examine and cannot establish a safe lifelong dietary exposure in mice. [Sprague-Dawley study, PMID 33587977](https://pubmed.ncbi.nlm.nih.gov/33587977/) · [EFSA assessment, §3.10.2](https://doi.org/10.2903/j.efsa.2026.10007)
