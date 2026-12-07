@@ -18,6 +18,19 @@ Takumi et al. fed 16-week-old male Wistar rats for four weeks on AIN-93M with 0.
 
 Table 1 reports 12.97 ± 4.66 nmol/g in liver, 3.11 ± 1.40 nmol/g in aorta and 2.67 ± 0.09 µmol/L in plasma (mean ± SD, three treated rats). The investigators hydrolyzed both plasma and tissue samples with β-glucuronidase and sulfatase activity before HPLC, so the signal includes hesperetin released from conjugates. The single control supplies a qualitative assay comparison. Native parent concentration, pellet retention, chronic tolerability and comparison with the direct analyte measurements from mouse chow remain open. [Original PDF, Figure 2 and Table 1](https://www.jstage.jst.go.jp/article/bbb/advpub/0/advpub_110157/_pdf#page=2)
 
+### Stability in aqueous buffers
+
+Srirangam and Majumdar measured hesperetin aglycone starting at 5 µg/mL in aqueous USP buffers. Aliquots were analyzed by reversed-phase HPLC with UV detection at 284 nm. Table 2 reports the following apparent first-order degradation rates and estimated half-lives (mean ± SD, n = 3). [Methods §§2.4 and 2.7 and Table 2, PMID 20438820](https://pmc.ncbi.nlm.nih.gov/articles/PMC2892274/#T2)
+
+| Buffer pH | Temperature (°C) | Rate constant (day⁻¹) | Estimated half-life (days) |
+| --- | ---: | ---: | ---: |
+| 7.4 | 25 | 0.010 ± 0.0003 | 72 ± 2 |
+| 7.4 | 40 | 0.041 ± 0.0007 | 17 ± 0.3 |
+| 9 | 25 | 0.021 ± 0.0007 | 34 ± 1 |
+| 9 | 40 | 0.121 ± 0.012 | 6 ± 0.6 |
+
+The Results report stability through three months at pH 3 and 5 and at one lower pH. The Methods label the lowest condition pH 1.3, while the Results give pH 1.2. The exact lowest condition remains unresolved. These measurements establish temperature- and pH-dependent behavior in the tested liquids. Recovery after manufacture and retention during storage need direct measurement in the proposed chow matrix, including the vehicle used in the mouse study. [Primary study, Methods §2.4 and Results §3.2](https://doi.org/10.1016/j.ijpharm.2010.04.036)
+
 ## Later liver and skin studies
 
 In the 2026 accepted liver manuscript, Shen et al. describe male C57BL/6 mice fed an estimated 100 mg hesperetin/kg body weight/day or 3.04% propylene glycol vehicle from 21 to 26 months of age. Mean food intake was 0.153 g feed/g body weight/day with vehicle and 0.164 with hesperetin (P = 0.62, Supplementary Figure S1A). Figure 1 reports serum ALT, AST and alkaline phosphatase measurements and liver histology, including the reported reductions in steatosis and fibrosis. These are measurements at the scheduled tissue endpoint. [Shen et al., Methods, Results and Figure 1, PMID 43086281](https://doi.org/10.1038/s41514-026-00479-2)
