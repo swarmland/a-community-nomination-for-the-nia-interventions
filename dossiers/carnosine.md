@@ -24,6 +24,14 @@ Ibrahim et al. fed 54 young male Sprague-Dawley rats diets containing 0, 200 or 
 
 An eight-week mouse obesity study describes supplemented diet groups, but its methods specify that the investigators dissolved carnosine in drinking water at 4 mmol/L. Its supplier and concentration document a water preparation. [Mouse study, §§2.1–2.2](https://www.mdpi.com/1661-3821/5/4/39)
 
+## Tolerability by route and study duration
+
+Rahman et al. gave 12–13-week-old female C57BL/6J mice carnosine dissolved in water orally at 300 mg/kg body weight for 21 days. The four-arm muscle atrophy experiment included a carnosine-only group and a matched vehicle group with six mice each. Body weight did not differ significantly between those two groups. This comparison supplies a short-term body-weight observation in young females, with chronic dietary exposure and organ safety still open. [Rahman et al., Methods §2.2 and Figure 1B–C, PMID 41158844](https://doi.org/10.1016/j.crphys.2025.100169)
+
+The Rahman Discussion attributes ten weeks of mouse tolerability at 300 mg/kg to Yılmaz et al. The cited experiment used rats and administered 250 mg/kg carnosine intraperitoneally in a methylglyoxal challenge model. The 100–300 mg/kg range in drinking water was methylglyoxal. The citation therefore supplies no ten-week oral carnosine result in mice. [Yılmaz et al., PMID 28276708](https://doi.org/10.1080/13813455.2017.1296468) · [Rahman et al., Discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC12554801/)
+
+Bae et al. monitored rats for 14 days after a single intravenous carnosine dose of 100–2,000 mg/kg body weight and found no deaths or significant differences in body weight or food intake. At 2,000 mg/kg, the investigators reported no toxicity in the examined organ sections and no abnormalities in the measured coagulation, blood count or serum chemistry variables. This acute study leaves repeated oral dosing unresolved. The proposed aged-mouse regimen still needs measured intake and exposure in both sexes, repeated-dose clinical and organ assessments at the intended dietary concentration, and pellet recovery and storage data. [Bae et al., Figure 4 and Supplementary Tables S3–S5, PMID 23250994](https://doi.org/10.1161/STROKEAHA.112.673954)
+
 ## ITP eligibility and review
 
 On 6 December 2026 the indexed NIA intervention rows through the 2025 cohort yielded zero matches for the stems “carnosin”, “alanyl” or “histidine”. A search for “carnosine” on both the ITP data portal and the JAX publication index also returned no match. Record this as a dated screen. Coverage of more recent selections remains unresolved. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1) · [JAX publication index](https://mouseion.jax.org/itp_pubs/)
