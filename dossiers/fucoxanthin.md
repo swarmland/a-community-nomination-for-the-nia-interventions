@@ -1,10 +1,11 @@
 # Fucoxanthin · candidate under review
 
-**Decision on 6 December 2026.** Advance to independent evidence review. The longevity evidence below is from flies. The mouse studies establish oral exposure and identify a safety signal. Current ITP eligibility and stability in pelleted feed remain open.
+**Decision on 7 December 2026.** Advance to independent evidence review. The dossier includes fly survival data and a mouse survival report with incomplete methods. Mouse studies also establish oral exposure and identify a safety signal. Current ITP eligibility and stability in pelleted feed remain open.
 
 | Question | Finding | Primary evidence |
 | --- | --- | --- |
 | Did treatment affect fly survival? | At 1 µM, median lifespan increased by 14.9% in male and 6.2% in female Drosophila versus controls. Each comparison had P < 0.001. | [Moskalev et al., Table 1, PMID 29504896](https://doi.org/10.1186/s12864-018-4471-x) |
+| Did treatment affect mouse survival? | The reported ICR (CD-1) survival comparison favored fucoxanthin (P = 0.0071). Figure 4 leaves the number at risk, sex composition, and analysis details unresolved. | [Kapralov et al., Methods and Figure 4](https://doi.org/10.60797/IRJ.2024.147.46) |
 | Does orally administered material reach mouse tissues? | Oral administration produced measurable fucoxanthinol and amarouciaxanthin A. A separate one-week feeding study in male C57BL/6J mice identified esters of these metabolites in liver and white adipose tissue. | [Distribution study, PMID 19173766](https://pubmed.ncbi.nlm.nih.gov/19173766/) and [dietary study, PMID 36608549](https://pubmed.ncbi.nlm.nih.gov/36608549/) |
 | What safety observation warrants follow-up? | Plasma total cholesterol increased in all treated groups in the mouse oral toxicity study. A separate 13-week rat study used microalgal oil containing fucoxanthin. Preserve the distinction between purified material and oil when interpreting safety. | [Mouse study, PMID 19797858](https://pubmed.ncbi.nlm.nih.gov/19797858/) and [rat oil study, PMID 21720124](https://pubmed.ncbi.nlm.nih.gov/21720124/) |
 
@@ -12,7 +13,15 @@
 
 Table 1 combines two replicates. Male median lifespan rose from 47 to 54 days (319 flies per arm), a 7/47 = 14.9% increase. Female median lifespan rose from 65 to 69 days (323 controls and 315 treated), a 4/65 = 6.2% increase. At the age when 90% of flies had died, the corresponding values were 68 and 71 days for males and 83 days in both female groups. The female median gain therefore did not extend to this later endpoint. The reported P values come from Gehan–Breslow–Wilcoxon comparisons of the survival curves. [Moskalev et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5836829/)
 
-## Interpreting the mouse measurements
+## Mouse survival and skin outcomes
+
+Kapralov et al. describe 60 outbred ICR (CD-1) mice overall, with 30 assigned to each of the treated and control groups. Treatment started at 10 months of age. The authors report nominal fucoxanthin exposure of 20 mg/kg body weight/day via freely available drinking water for eight months. Figure 4 plots percent survival against age in days and labels the comparison P = 0.0071, with higher survival in the treated group. [Kapralov et al., Methods and Results](https://doi.org/10.60797/IRJ.2024.147.46) and [Figure 4](https://doi.org/10.60797/IRJ.2024.147.46.5)
+
+The group sizes in Methods describe the overall experiment, which also included intracardiac blood sampling and behavioral tests. Figure 4 gives no numbers at risk or sex breakdown. The article leaves the handling of censoring, individual death ages, and the survival test used for the figure unresolved. The general statistical methods mention Student's t-test. The report therefore supports a preliminary survival signal, with the size of any lifespan gain and its applicability to both sexes still open. The nominal water dose does not establish feed exposure. [Kapralov et al., Methods and Figure 4](https://doi.org/10.60797/IRJ.2024.147.46)
+
+Fei et al. report that 0.01% and 0.1% dietary fucoxanthin attenuated increases in transepidermal water loss and wrinkle formation in 80-week-old C57BL/6J mice. Those nominal inclusions correspond to 100 and 1,000 mg/kg feed by mass. These skin outcomes add evidence from dietary administration. The abstract reports no survival comparison or measurements of parent compound retained in pellets. [Fei et al., primary abstract, PMID 41707922](https://pubmed.ncbi.nlm.nih.gov/41707922/)
+
+## Interpreting the mouse exposure and rodent safety measurements
 
 Beppu et al. administered 500 or 1,000 mg fucoxanthin/kg body weight orally for 30 days. They observed higher plasma total cholesterol in the treated groups. They also showed that fucoxanthinol interfered with the plasma bilirubin determination. That assay therefore cannot establish a biological bilirubin increase on its own. The cholesterol observation remains relevant when comparing the safety of a proposed dietary exposure. [Beppu et al., PMID 19797858](https://doi.org/10.2131/jts.34.501)
 
