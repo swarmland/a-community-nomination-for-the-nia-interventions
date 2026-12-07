@@ -29,6 +29,8 @@ NIA assigns the Steering Committee the decision on which Stage I studies proceed
 
 The separate NIA funding announcement for the Data Coordinating Center explicitly includes pilot data on drug stability, bioavailability and dose selection in the portal’s scope. It sets publication as the point when data must be public. For each portal match, record the compound, pilot endpoint and publication alongside the cohort search. A missing portal entry leaves unpublished pilots unresolved. The announcement describes the release requirement and does not inventory the records released to date. [NIA DCC funding announcement, Section I, objective 5](https://grants.nih.gov/grants/guide/rfa-files/RFA-AG-24-003.html)
 
+A December 2026 preprint reports a female UM-HET3 survival advantage for AZD-8055 plus celastrol in a study described as following the ITP protocol. The dated cohort table returns no match for either component. Treat the survival evidence and formal ITP participation as separate findings. [Study designs, outcomes and cohort queries](um-het3-combination-evidence.md)
+
 ### A historical check on what the cohort table covers
 
 Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. The dated list can recover a preliminary selection that the lifespan table misses. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
