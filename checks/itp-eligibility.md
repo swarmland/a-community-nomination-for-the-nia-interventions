@@ -32,6 +32,30 @@ The separate NIA funding announcement for the Data Coordinating Center explicitl
 
 Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. This within-cohort comparison demonstrates that retrieving dated entries for the correct year can still miss a preliminary selection. The Michigan account does not say which individual pilot arms received compound. Record spermidine as preliminarily selected and seek its specific disposition before counting it. Apply the same historical-site check to future candidates. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
 
+## Jackson portal coverage on 7 December 2026
+
+The Mouse Phenome Database identifies ITP1 as MPD:508. Its heading shows 2004–2026. The indexed result table links cohorts from C2004 through C2021, and its linked lifespan workbooks also end at C2021. The separately linked compounds page lists studied compounds by name and gives no cohort dates. The results table is useful for published arm details and phenotype links. Verify the latest linked cohort rather than using the project heading as the data cutoff. [Jackson ITP1 results and downloads](https://phenome.jax.org/projects/ITP1) · [Jackson compounds index](https://phenome.jax.org/projects/ITP1/compounds)
+
+| Control | Jackson result table | NIA or site record |
+| --- | --- | --- |
+| Metformin and ursodeoxycholic acid (UDCA) | C2011, 1,000 and 5,000 ppm respectively | Both appear in the NIA C2011 rows with the same doses. |
+| Glycine | C2014, 80,000 ppm | Same cohort and dose in the NIA table. |
+| Alpha-ketoglutarate | C2020, 20,000 ppm | NIA records C2020 and C2022. A published ITP study names C2022 for the later arm. |
+| Trametinib, taurine and urolithin A | No name match for any of the three in the indexed result table or compounds index | NIA lists trametinib in C2024 and both taurine and urolithin A in C2025, all in progress in the archived rows. |
+| Spermidine | No name match in the indexed result table or compounds index | The Michigan ITP page names it as a preliminary C2011 selection and leaves the pilot disposition open. |
+
+Sources for the comparison are the [Jackson portal](https://phenome.jax.org/projects/ITP1), the [NIA cohort table](https://www.nia.nih.gov/es/node/45), the [ITP C2022 study](https://doi.org/10.1007/s11357-026-02201-2) and the [Michigan C2011 account](https://websites.umich.edu/~millerr/ITP.htm).
+
+The name searches used the indexed text of both Jackson pages. Direct retrieval of the main page returned HTTP 403 during this check. The links and named controls were still visible in the indexed main page. To repeat the NIA side on the 118-row snapshot, use the repository row check:
+
+```sh
+python3 checks/search-cohort-table.py roster.tsv metformin 'ursodeoxycholic acid' glycine \
+  ketoglutarate trametinib taurine 'urolithin A' spermidine acetylcysteine \
+  'N-acetyl-L-cysteine' NAC hesperetin hesperidin neohesperidin
+```
+
+The portal's indexed result table had no name match for acetylcysteine or hesperetin, and neither name appeared in the indexed compounds page. The NAC paper still appears in the Jackson ITP publications collection, which covers papers rather than individual treatment arms. The published result tables and institutional publication index answer different questions. The reserve screens retain unresolved eligibility and zero dossier credit. A documented NIA or site match takes precedence over absence in the Jackson results view. [Jackson ITP publications](https://mouseion.jax.org/itp_pubs/) · [NAC screen](../screens/n-acetyl-l-cysteine.md) · [Hesperetin screen](../screens/hesperetin.md)
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
