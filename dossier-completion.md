@@ -19,11 +19,19 @@ Count a dossier once it has a dated source that resolves prior and current ITP t
 
 The credit column sums to **0**. Every row still needs a second reviewer. [Spermidine author review and current draft](https://www.swarmland.ai/projects/a-community-nomination-for-the-nia-interventions?tab=ideas&open=0mxc2h28t98a0397cc19d)
 
-| Additional screen | Status | Credit |
-| --- | --- | ---: |
-| [Cyanidin-3-glucoside](screens/cyanidin-3-glucoside.md) | Reserve. Current pilot and selection coverage, pellet recovery and second review remain open. | 0 |
-| [SRT1720](screens/srt1720.md) | Reserve. Current pilot and selection coverage, conflicting older-cohort summaries and second review remain open. | 0 |
-| [Taurine](screens/taurine.md) | Excluded from the untested milestone because it appears in the 2025 ITP cohort. | 0 |
-| [Trametinib](screens/trametinib.md) | Excluded from the untested milestone because it appears in the 2024 ITP cohort. | 0 |
+## Reserve decisions
+
+The four reserve screens provide different kinds of supporting evidence. All four need dated evidence on ITP selection and pilot status, relevant safety and formulation data, and two distinct reviewers before they can count.
+
+| Reserve | Survival and oral evidence | Open evidence needed | Credit |
+| --- | --- | --- | ---: |
+| [Hesperetin](screens/hesperetin.md) | Male wild-type mice on a C57BL/6 background. Late-start survival comparison against matched vehicle with 0.07% hesperetin in purified feed. Small vehicle group. The paper measures parent and conjugate exposure at a specified time and checks selected serum and blood-count endpoints. | Verify current ITP status, then prioritize finished-pellet assay, retention, intake and safety evidence relevant to both sexes. | 0 |
+| [N-acetyl-L-cysteine](screens/n-acetyl-l-cysteine.md) | Male survival improved in the UM-HET3 water experiment; female survival showed no significant effect. Treatment reduced intake. The glycine combination is a separate experiment. | Obtain the program disposition of the published NAC arm. Establish exposure and tolerability under an intake-controlled chow regimen before interpreting the male signal for a nomination. | 0 |
+| [SRT1720](screens/srt1720.md) | Standard-diet survival evidence in male C57BL/6J mice with a nominal chow concentration. The separate older high-fat cohort has conflicting published summaries. A gavage study in leptin-deficient mice reported deaths in its treated group. | Resolve the older-cohort records before pooling. Obtain evidence of finished-feed retention and an exposure margin for chronic chow administration before selecting a dose. | 0 |
+| [Cyanidin-3-glucoside](screens/cyanidin-3-glucoside.md) | Direct survival evidence in worms and flies. Mouse feeding studies measured metabolism and disease outcomes. A separate gavage experiment measured systemic exposure. | Establish mouse survival evidence relevant to the proposed context, verify the chemical form in feed and measure finished-pellet recovery and dietary exposure. Determine whether any listed mixture included the candidate. | 0 |
+
+If eligibility can be resolved, hesperetin is a candidate for further formulation review because the primary paper identifies a vehicle-controlled dietary regimen, measured exposure and a survival comparison. Its male-only result and small vehicle group leave the size and generality of the effect uncertain. [Hesperetin primary study](https://doi.org/10.1186/s12929-022-00838-7) · [ITP eligibility audit](checks/itp-eligibility.md)
+
+Taurine and trametinib have confirmed NIA ITP overlap and receive zero credit. [Taurine screen](screens/taurine.md) · [Trametinib screen](screens/trametinib.md)
 
 When evidence arrives, link the dated eligibility record and both reviewer findings, identify the dossier revision, and record the evidence that resolves the open scientific questions. Recompute the credit sum from the ten candidate rows. If a reserve replaces a candidate, record the replacement and its evidence before counting it.
