@@ -35,7 +35,11 @@ A 28-day chow study used a polyamine-rich wheat germ extract. Table 1 identifies
 
 ### A defined salt tested in feed
 
-Chrysostomou et al. tested high-purity spermidine trihydrochloride in a 90-day rat dietary study. At the highest concentration, 12,500 ppm in feed, the reported intakes of the test material were 728 mg/kg body weight/day for males and 829 mg/kg body weight/day for females. The authors found no adverse effects at that concentration and identified 728 mg/kg body weight/day as the study-specific no-observed-adverse-effect level. The intake figures refer to the trihydrochloride. Applying this evidence to a mouse lifespan proposal requires matching the chemical form, intended exposure and duration. Retention during storage in ITP chow remains unverified. [Primary study, PMID 38163454](https://doi.org/10.1016/j.fct.2023.114428)
+Chrysostomou et al. tested a spermidine trihydrochloride ingredient in a 90-day rat dietary study. At the highest concentration, 12,500 ppm in feed, the reported intakes of the test material were 728 mg/kg body weight/day for males and 829 mg/kg body weight/day for females. The authors found no adverse effects at that concentration and identified 728 mg/kg body weight/day as the study-specific no-observed-adverse-effect level. The intake figures refer to the trihydrochloride. Applying this evidence to a mouse lifespan proposal requires matching the chemical form, intended exposure and duration. Retention during storage in ITP chow remains unverified. [Primary study, PMID 38163454](https://doi.org/10.1016/j.fct.2023.114428)
+
+### EFSA reassessment of the rat study
+
+On 30 November 2026, EFSA published its assessment of the same 90-day Wistar rat study and received additional heart histology for all dose groups. Cardiomyocyte degeneration or necrosis occurred in 1/10 control, 1/10 low-dose, 5/10 middle-dose and 4/10 high-dose males. The panel identified the lowest tested exposures as the study's no-observed-adverse-effect levels on a trihydrochloride basis, 100 mg/kg/day in males and 115 mg/kg/day in females. The study authors reported a higher threshold from their original interpretation. EFSA could not conclude on the ingredient's safety under the proposed novel-food uses. Neither assessment supplies a chronic safety threshold for the proposed mouse chow. [EFSA opinion, §§3.10.3 and 5, PMID 43115930](https://doi.org/10.2903/j.efsa.2026.10390)
 
 ## Eligibility and review log
 
