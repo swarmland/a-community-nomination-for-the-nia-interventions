@@ -90,6 +90,19 @@ Lv et al. assigned male C57BL/6J mice at six weeks of age to normal or high-fat 
 
 In the high-fat comparison, the treated group had lower serum ALT and AST than the untreated group (Figure 1E–F, P < 0.01 and P < 0.05, respectively). The normal-chow groups also appear in the plots. The caption identifies statistical contrasts involving the high-fat groups and provides no formal estimate for the normal-chow pair. This study records selected liver outcomes after water administration at a scheduled endpoint. Survival and chronic safety in the proposed ergothioneine-containing chow remain open. [Lv et al., Results and Figure 1E–F](https://doi.org/10.1186/s12944-024-02382-9)
 
+## Ergothioneine measurements during other UM-HET3 interventions
+
+Greenfield et al. used historical 5LG6 as the base chow and collected plasma and tissues at 12 months from UM-HET3 mice assigned to caloric restriction, rapamycin, canagliflozin, 17α-estradiol or acarbose and age-matched untreated controls. Separate untreated young controls were sampled at four months. The study measured ergothioneine as a metabolite in those groups. Figure 6 marks concordant responses selected at q < 0.1 in both plasma and the indicated tissue for each comparison. Its displayed counts include highlighted young-control contrasts. The rows below show which increases remain among the assigned treatment comparisons. [Greenfield et al., Methods and Figure 6, PMID 42783734](https://doi.org/10.3390/metabo16090609) · [Original Figure 6](https://mdpi-res.com/metabolites/metabolites-16-00609/article_deploy/html/images/metabolites-16-00609-g006-550.jpg)
+
+| Tissue | Highlighted count including young controls | Female intervention contrasts | Male intervention contrasts |
+| --- | ---: | --- | --- |
+| Gastrocnemius | 4 | None | Canagliflozin, rapamycin |
+| Kidney | 3 | None | Acarbose, caloric restriction |
+| Liver | 5 | Caloric restriction | Acarbose, caloric restriction |
+| Inguinal fat | 6 | Caloric restriction | Canagliflozin, acarbose, caloric restriction |
+
+Figure 6 displays no ergothioneine row for gonadal fat under its selection rule. The design leaves the effect of assigned ergothioneine supplementation, the concentration in the historical 5LG6 lot and current ITP eligibility unresolved. The screen retains zero completed-dossier credit. [Greenfield et al., Results §3 and Figure 6](https://www.mdpi.com/2218-1989/16/9/609)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
