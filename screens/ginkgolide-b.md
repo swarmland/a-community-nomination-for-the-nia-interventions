@@ -1,6 +1,6 @@
 # Ginkgolide B reserve screen
 
-**Decision on 7 December 2026. Keep purified ginkgolide B on reserve and count zero completed dossiers.** One late-life study reports a female mouse survival benefit. Current ITP history, a matched male survival comparison, and measured dietary exposure and safety remain open.
+**Decision on 7 December 2026. Keep purified ginkgolide B on reserve and count zero completed dossiers.** One late-life study reports a female mouse survival benefit. Current ITP history, independent lifespan replication, a matched male survival comparison, and measured dietary exposure and safety remain open.
 
 ## Compound and ITP coverage
 
@@ -14,7 +14,9 @@ Figure 8 records tumors at necropsy in 26/35 vehicle and 18/35 treated mice. Det
 
 ## Route, exposure and safety
 
-The separate two-month phenotype cohort used young and aged female C57BL/6 mice, with ginkgolide B administered by oral gavage at 12 mg/kg body weight daily where assigned. This deposited protocol covers the two-month cohort. The public lifespan abstract specifies continuous oral administration. Confirm the survival arm's precise dose and vehicle directly from its Methods before using either to design a feeding study. [Investigators’ NCBI BioProject PRJNA901952](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA901952) · [Lee et al., abstract](https://pubmed.ncbi.nlm.nih.gov/39890935/)
+The investigators’ patent application reports daily 12 mg/kg body weight ginkgolide B in the lifespan cohort of female C57BL/6 mice starting at 20 months. The journal reports continuous oral administration. The patent Methods say animals euthanized for severe discomfort were counted as lifespan events. Patent Figure 11B matches the journal’s 35 animals per arm, 834- and 905-day medians and log-rank P = 0.0002. The matching cohort and result support treating these as two records of one experiment. [Journal Figure 8](https://www.nature.com/articles/s43587-024-00802-0/figures/8) · [US20240299345A1, paragraph 0054 and Figure 11B](https://patents.google.com/patent/US20240299345A1/en)
+
+The same patent paragraph and the deposited protocol document daily oral gavage at 12 mg/kg in the separate two-month phenotype cohorts. The patent identifies Sigma G6910 for the short-term experiment and gives sterile PBS for the ovariectomy experiment. The lifespan cohort’s vehicle, assigned reagent lot and exact oral handling remain unverified. At 30 g body weight and 5 g chow/day, the reported daily dose equals 0.36 mg per mouse or a nominal 72 mg/kg feed. This arithmetic estimates the same amount consumed under NIA’s planning assumptions. Matching the lifespan study’s achieved exposure and tolerability would require data from the intended feed and formulation. [Patent paragraph 0054](https://patents.google.com/patent/US20240299345A1/en) · [Deposited two-month protocol, PRJNA901952](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA901952) · [NIA application instructions](https://www.nia.nih.gov/research/dab/application-instructions)
 
 A separate oral pharmacokinetic experiment in rats analyzed plasma by LC–MS after dosing with purified ginkgolide B or a ginkgolide extract. The reported 0–12 h AUC values were 2,701 ± 655 and 2,889 ± 836 µg·h/L, respectively. This experiment provides formulation-specific exposure measurements. It does not identify the exposure from the late-life mouse regimen or from finished chow. [Primary rat monomer and extract comparison](https://manu41.magtech.com.cn/Jweb_clyl/EN/abstract/abstract11902.shtml)
 
