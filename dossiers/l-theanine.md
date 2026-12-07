@@ -8,6 +8,18 @@ Unno et al. studied male SAMP10 mice. Mice exposed to confrontational housing be
 
 The investigators subsequently tabulated all four group means from the 2011 experiment (Table 61.1, n = 12 per group). Under confrontational housing, mean survival was 13.6 months with water alone and 17.9 months with theanine, a difference of +4.3 months. Under group housing, the corresponding means were 17.6 and 16.9 months, a difference of −0.7 months. These are descriptive differences in mean survival. The four means alone cannot establish a treatment-by-housing interaction or a detrimental effect under group housing. The later table reports the same experiment. [Primary survival report](https://doi.org/10.3109/10715762.2011.566869) · [Investigators’ four-arm table, p. 721](https://dfns.u-shizuoka-ken.ac.jp/labs/tsc/thesis/0601.pdf#page=3)
 
+## Worm survival with and without added glucose
+
+Huang et al. started the worm survival experiments at young adulthood on nematode growth medium at 20 °C. The main comparison used N2 worms with 10 µmol/L L-theanine, alone or with 2% glucose. The relative changes below use the published mean lifespan cells and the relevant untreated or glucose-only mean as the denominator. [Huang et al., Methods §§2.1–2.2, Results §3.1 and Figure 1A, PMID 39856887](https://doi.org/10.3390/foods14020221) · [Publisher's supplementary workbook, Tables S1 and S2](https://www.mdpi.com/article/10.3390/foods14020221/s1)
+
+| Workbook comparison | Reference n, mean days | L-theanine n, mean days | Relative change |
+| --- | ---: | ---: | ---: |
+| S1, preliminary 10 µmol/L, rows 3 and 6 | 58, 18.06 | 62, 19.89 | +10.13% |
+| S2, no glucose added, rows 3–4 | 63, 15.89 | 61, 19.07 | +20.01% |
+| S2, 2% glucose, rows 5–6 | 65, 13.19 | 63, 15.21 | +15.31% |
+
+The Results cite Table S1 when discussing the 20.01% increase. That percentage agrees with the main Table S2 comparison. The summary tables allow a check of the group means and relative changes. Individual death and censoring times are unavailable in those tabs, so the survival tests cannot be reconstructed from them. These worm results leave ordinary mouse lifespan, finished-chow exposure and ITP eligibility open. The candidate retains zero completed-dossier credit. [Primary Results §3.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11764849/) · [Deposited summary data](https://www.mdpi.com/article/10.3390/foods14020221/s1)
+
 ## Mouse feeding and acute exposure
 
 Igarashi et al. fed individually housed male SAMP8/TaSlc mice AIN-93 with 0.45% L-theanine by weight in place of cornstarch for 96 days. There were five supplemented and five basal-diet SAMP8 mice, with a separate six-mouse SAMR1 basal-diet group. The formulation provides 4,500 mg/kg feed. The authors calculate 13.5 mg per mouse per day at 3 g of feed, equivalent to 500 mg/kg body weight/day using their 27 g mouse assumption. The animals were assessed for behavior and hippocampal endpoints, with tissue collected at day 96. This is a feeding precedent with no natural-lifespan comparison or assay of L-theanine recovery in stored feed. [Igarashi et al., Animals and diet and Table 1, PMID 38945886](https://doi.org/10.3177/jnsv.70.210)
