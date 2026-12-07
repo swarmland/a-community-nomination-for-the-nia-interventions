@@ -173,6 +173,64 @@ print("Name and code hits", dict(sorted(counts.items())))
 PY
 ```
 
+## ITP liver transcriptome sample coverage
+
+On 7 December 2026, Supplementary Table 1a from Tyshkovskiy et al. contained 182 unique mouse IDs. Its cohort counts are 42 in `C2015_CIP`, 68 in `C2016_CIP` and 72 in `C2017_CIP`. It contains 54 Jackson, 74 Michigan and 54 Texas samples, with 88 female and 94 male samples. GEO lists 182 samples in the corresponding liver series. GEO describes older sampling at 22 months, and the workbook records 166 animals at 22 months and four captopril samples at 23 months. The 12 young controls span ages four to six months. [Tyshkovskiy et al., Methods, PMID 42203874](https://doi.org/10.1038/s41586-026-10542-3) · [Supplementary Table 1 workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10542-3/MediaObjects/41586_2026_10542_MOESM3_ESM.xlsx) · [GEO GSE292884](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292884)
+
+The workbook flags 21 samples as outliers by sex-specific principal component analysis and leaves 161 unflagged. All 20 non-control intervention labels remain represented among the unflagged samples. The counts below describe sampled animals, using the full sheet before analysis exclusions. [Tyshkovskiy et al., Processing of generated bulk RNA-seq data and Supplementary Table 1a](https://doi.org/10.1038/s41586-026-10542-3)
+
+| Intervention | Sample workbook | NIA cohort table |
+| --- | --- | --- |
+| 17-DMAG | Six C2015 samples, 30 ppm from six months. | Same cohort, concentration and starting age under the expanded hydrochloride name and `DMAG` code. |
+| Nicotinamide riboside | Six C2016 samples, 1,000 ppm from eight months. | Same cohort, concentration and starting age under `NR`. This is a distinct intervention from nicotinamide mononucleotide (NMN). |
+| 17α-estradiol | Three samples each from the C2016 16- and 20-month starts, at 14.4 ppm. | The single C2016 Stage II row lists both starting ages at 14.4 ppm. |
+| Rapamycin plus acarbose | Six samples each from the C2017 nine- and 16-month starts, at 14.7 ppm and 1,000 ppm respectively. | The single C2017 Stage II row lists both starts with those concentrations. |
+| SG1002 | Zero sample labels. | Listed in C2016 as a hydrogen sulfide prodrug at 240 ppm from 19 months. |
+
+The cross-check uses the named arms and schedules from the [NIA cohort table](https://www.nia.nih.gov/es/node/45) and the [original sample workbook](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10542-3/MediaObjects/41586_2026_10542_MOESM3_ESM.xlsx). A dose and start alone cannot determine which full lifespan schedule a sample represents. For example, several C2015 rapamycin roster rows share 42 ppm and a 20-month start.
+
+The ten original candidate searches below each returned zero in the workbook's two treatment columns. The nicotinamide riboside positive control returned six and the roster-only SG1002 control returned zero. A missing label in this sample panel leaves other cohorts and pilot testing open. The known spermidine pilot still applies and no eligibility status or dossier credit changes. Download the original workbook and run the following check with its local filename. [Supplementary Table 1a](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10542-3/MediaObjects/41586_2026_10542_MOESM3_ESM.xlsx) · [Completion register](../dossier-completion.md)
+
+```sh
+python3 - 41586_2026_10542_MOESM3_ESM.xlsx <<'PY'
+from collections import Counter
+import re
+import sys
+import xml.etree.ElementTree as ET
+from zipfile import ZipFile
+
+with ZipFile(sys.argv[1]) as workbook:
+    strings = ["".join(entry.itertext()) for entry in
+               ET.fromstring(workbook.read("xl/sharedStrings.xml"))]
+    sheet = ET.fromstring(workbook.read("xl/worksheets/sheet1.xml"))
+
+rows = []
+for row in sheet.findall(".//{*}row"):
+    values = {}
+    for cell in row.findall("{*}c"):
+        value = cell.findtext("{*}v")
+        if value is not None:
+            column = cell.get("r").rstrip("0123456789")
+            values[column] = strings[int(value)] if cell.get("t") == "s" else value
+    if values.get("A") and values["A"] != "UMN":
+        rows.append(values)
+
+print("IDs:", len({row["A"] for row in rows}))
+for column in ("B", "C", "D", "F", "O"):
+    print(column, dict(sorted(Counter(row[column] for row in rows).items())))
+patterns = (
+    r"ergothione?in", r"spermidine", r"fucoxanthin",
+    r"nicotinamide\W+mononucleotide|\bNMN\b", r"rilmenidine|oxaminozoline",
+    r"dimethoxy[\s-]*chalcone", r"carnosine", r"theanine",
+    r"lithochol(?:ic\s+acid|ate)", r"pterostil|dimethylresveratrol",
+    r"nicotinamide\W+riboside", r"SG1002",
+)
+for pattern in patterns:
+    print(pattern, sum(bool(re.search(pattern, row["G"] + " " + row["I"], re.I))
+                       for row in rows))
+PY
+```
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
