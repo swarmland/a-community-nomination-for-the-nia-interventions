@@ -42,6 +42,12 @@ Zhejiang Tianrui's GRAS notice reports stability assays for its chemically synth
 
 The notifier also stored two tightly sealed ingredient samples at 25 °C. Initial HPLC assays were 99.48% for lot 20110109 and 99.34% for lot 20101228. Table 12 reports 24-month decreases of 0.33 and 0.24 percentage points, respectively. These observations apply to sealed ingredient and the aqueous results apply to buffered solution. Concentration, homogeneity and retention still need to be measured in the intended pellets after manufacture and during storage. [Notifier submission, Table 12](https://manuals.plus/m/65a4417dd0b0c2d553d23f206dad4b52b77fab5869e12288d12d95221435fa73.pdf#page=22)
 
+### L-theanine in baked matcha shortbread
+
+Phongnarisorn measured L-theanine in shortbread containing 2 or 4 g of matcha powder per 100 g flour. Figure 4.7 reports mg per biscuit, with SEM bars for four samples. The thesis reports 82.1 ± 4.4% and 97.1 ± 1.5% remaining after baking relative to dough, respectively. It gives 93.7 ± 3.8% and 96.6 ± 2.5% remaining after one month. The plotted amounts support freshly baked biscuits as the storage reference. For example, at the lower loading, the bars are approximately 0.73 mg in dough, 0.60 mg after baking and 0.56 mg after storage. [Phongnarisorn's University of Leeds thesis, §4.2.7 and Figure 4.7](https://etheses.whiterose.ac.uk/id/eprint/17084/1/thesis_corrected_Benjapor_Phongnarisorn%28Nannie%2928042017.pdf#page=125)
+
+The HPLC assay reported 95.22% recovery from L-theanine added to the prepared extract. Recovery through extraction from an intact biscuit was outside that check. These measurements apply to matcha shortbread. The purified compound still needs measured recovery, homogeneity and storage retention in finished ITP chow. The historical green tea extract lot's L-theanine content remains open, and the candidate has zero completed-dossier credit. [Primary thesis repository](https://etheses.whiterose.ac.uk/id/eprint/17084/) · [Thesis §§4.2.6–4.2.7](https://etheses.whiterose.ac.uk/id/eprint/17084/1/thesis_corrected_Benjapor_Phongnarisorn%28Nannie%2928042017.pdf#page=124)
+
 ## Prior ITP testing
 
 | Check on 6 December 2026 | Result |
