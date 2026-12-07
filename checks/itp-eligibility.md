@@ -92,6 +92,38 @@ print("C2011 by label", sorted(Counter(row["Drug/Site"] for row in cohort).items
 PY
 ```
 
+### Three-site cohort coverage in the Bouvet and Partridge input
+
+On 7 December 2026, the authors’ public `ITP_bodyweight_all_cohorts.xlsx` contained 36,973 unique cohort-and-mouse-ID pairs across 17 cohorts from C2004 through C2021. The companion `control_weight_gradient_input.csv` had the same total and cohort, site and arm counts. Site totals were 12,614 at Jackson (TJL), 12,184 at Michigan (UM) and 12,175 at Texas (UT). The preprint’s abstract reports an analysis of 33,780 mice. The counts here describe the deposited input. The authors identify the Mouse Phenome Database and GeneNetwork as ITP data sources. [Bouvet and Partridge preprint](https://doi.org/10.64898/2026.11.10.765234) · [Pinned files and data-source notes](https://github.com/QuantCell/body-weight-geroprotector-efficacy/tree/97a655660de7aaf6a25e3f5e7e3802d20762fe19)
+
+| Control | Observed in the authors’ input | Eligibility interpretation |
+| --- | --- | --- |
+| C2011 treatment arms | 2,082 records across Jackson (708), Michigan (708) and Texas (666). Each site has `Control`, `17aE2`, `Met`, `MetRapa`, `Prot` and `UDCA`. Jackson has 198 controls and 102 in each treatment arm. | The compilation fills the earlier export’s Jackson coverage gap for the published arms. Neither spermidine nor sulforaphane appears as a C2011 arm. The reported Michigan spermidine pilot stopped before lifespan testing. |
+| C2021 treatment arms | 2,388 records across the three sites. Each site contains `2BA`, `DCA`, `Epi`, `For`, `Hal` and `M160` plus `Control`. The authors’ reference file maps `M160` to mitoglitazone (MSDC-0160). | All six treatment labels reconcile to the NIA rows. NIA calls the last intervention `MSDC-160 (M160)`. A NIA query for `mitoglitazone` missed that row, and `M160` recovered it. The primary cohort paper uses `MIT`. |
+| Later known arms | C2022 and C2025 are outside the workbook and CSV. `AKG_18` is present in C2020 and the author crosswalk includes both C2018 fisetin arms. | The NIA table also records C2022 alpha-ketoglutarate and C2025 taurine and urolithin A. Current selection and unpublished pilot evidence still need separate checks. |
+
+The roster and cohort article substantiate the C2021 crosswalk. The Michigan investigator account provides the spermidine pilot evidence independently of the survival compilations. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [C2021 primary report, PMID 40973907](https://doi.org/10.1007/s11357-025-01881-6) · [Authors’ pinned inputs and reference CSV](https://github.com/QuantCell/body-weight-geroprotector-efficacy/tree/97a655660de7aaf6a25e3f5e7e3802d20762fe19/data/inputs) · [ITP investigator interview, 1:09:44–1:11:43](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s)
+
+Download `control_weight_gradient_input.csv` from the pinned inputs to repeat the cohort and site check. To repeat the NIA comparison, run `python3 checks/search-cohort-table.py roster.tsv '2BAct' dichloroacetate epicatechin forskolin halofuginone mitoglitazone M160 alpha-ketoglutarate taurine 'urolithin A' spermidine sulforaphane` against the dated NIA snapshot.
+
+```sh
+python3 - control_weight_gradient_input.csv <<'PY'
+import csv
+import sys
+from collections import Counter
+
+with open(sys.argv[1], newline="") as source:
+    rows = list(csv.DictReader(source))
+
+print("Input rows", len(rows))
+print("Cohorts", sorted(Counter(row["cohort"] for row in rows).items()))
+print("Sites", sorted(Counter(row["site"] for row in rows).items()))
+for cohort in ("C2011", "C2021"):
+    arms = Counter((row["site"], row["group"]) for row in rows if row["cohort"] == cohort)
+    print(cohort, sorted(arms.items()))
+PY
+```
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
