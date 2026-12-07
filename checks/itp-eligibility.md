@@ -31,7 +31,11 @@ The separate NIA funding announcement for the Data Coordinating Center explicitl
 
 ### A historical check on what the cohort table covers
 
-Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. This within-cohort comparison demonstrates that retrieving dated entries for the correct year can still miss a preliminary selection. The Michigan account does not say which individual pilot arms received compound. Record spermidine as preliminarily selected and seek its specific disposition before counting it. Apply the same historical-site check to future candidates. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. The dated list can recover a preliminary selection that the lifespan table misses. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
+In an interview published 12 April 2022, Michigan ITP lead Richard Miller reported that his team fed spermidine to mice for eight weeks and six months. He reported no increase in circulating or tissue spermidine, including in liver, and said the team stopped before a lifespan experiment. He also described the recommending investigators testing samples while blinded to assignment. Exclude spermidine from the untested shortlist on the basis of this reported pilot administration. The interview leaves the pilot year, exact reagent, numerical dose, underlying assay records and any subsequent ITP testing open. [Producer's dated episode and chapter index](https://www.livelongerworld.com/p/rmiller) · [Original interview, 1:09:44–1:11:43](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s)
+
+In the same interview, Miller described a separate sulforaphane effort that failed to deliver enough active compound in mouse feed to engage the intended Nrf2 response. The account establishes a reported formulation and target-engagement effort. Its dates, successful delivery of a defined dose and lifespan outcome remain unresolved. The subsequent discussion about botanical preparations concerns different interventions. [Original interview, 1:08:01–1:08:33](https://www.youtube.com/watch?v=42PzfNs9egA&t=4081s)
 
 ## Jackson portal coverage on 7 December 2026
 
@@ -43,7 +47,7 @@ The Mouse Phenome Database identifies ITP1 as MPD:508. Its heading shows 2004–
 | Glycine | C2014, 80,000 ppm | Same cohort and dose in the NIA table. |
 | Alpha-ketoglutarate | C2020, 20,000 ppm | NIA records C2020 and C2022. A published ITP study names C2022 for the later arm. |
 | Trametinib, taurine and urolithin A | No name match for any of the three in the indexed result table or compounds index | NIA lists trametinib in C2024 and both taurine and urolithin A in C2025, all in progress in the archived rows. |
-| Spermidine | No name match in the indexed result table or compounds index | The Michigan ITP page names it as a preliminary C2011 selection and leaves the pilot disposition open. |
+| Spermidine | No name match in the indexed result table or compounds index | The Michigan team reported administering it in pilot work and stopping before lifespan testing. |
 
 Sources for the comparison are the [Jackson portal](https://phenome.jax.org/projects/ITP1), the [NIA cohort table](https://www.nia.nih.gov/es/node/45), the [ITP C2022 study](https://doi.org/10.1007/s11357-026-02201-2) and the [Michigan C2011 account](https://websites.umich.edu/~millerr/ITP.htm).
 
@@ -63,7 +67,7 @@ Arends et al. link a GeneNetwork phenotype resource for 24,296 ITP mice born by 
 
 Both weight exports contain 1,309 C2011 mice across 12 `Drug/Site` labels. Michigan contributes 653 mice and Texas contributes 656. Each site has `Cont_11`, `Est_hi`, `Met`, `MetRapa`, `Prot` and `UDCA` with its own site suffix. These cover the control and the five roster entries for 17α-estradiol, metformin, metformin plus rapamycin, Protandim and ursodeoxycholic acid. Strong et al. give a Jackson site-specific survival result for metformin, and the exports contain zero C2011 Jackson mice. A separate 2020 control, `AKG_18_J`, is present in the exports and corresponds to the 18-month start in the NIA roster. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [Strong et al., metformin results, PMID 27312235](https://doi.org/10.1111/acel.12496) · [Pinned body-weight exports](https://github.com/DannyArends/UM-HET3/tree/e6c268c06fed2991da734eed26c1266d9fe0a992/DataSet/bodyweights)
 
-None of the enumerated C2011 labels matches `spermidine`, `spdm`, `spd`, `spe` or `sulforaphane` by prefix. The study exports corroborate the published C2011 arms at the two covered sites. Michigan's record still establishes preliminary selection of spermidine, with pilot administration and final disposition open. [Michigan 2011 account](https://websites.umich.edu/~millerr/ITP.htm)
+None of the enumerated C2011 labels matches `spermidine`, `spdm`, `spd`, `spe` or `sulforaphane` by prefix. The study exports corroborate the published C2011 arms at the two covered sites. The investigator account above establishes reported spermidine pilot administration despite the missing label. The interview leaves the pilot year open. [Michigan 2011 account](https://websites.umich.edu/~millerr/ITP.htm)
 
 Download either pinned CSV, then run this check with its local filename. The metadata header begins after the export description.
 
@@ -196,7 +200,7 @@ NIA invites prospective applicants to discuss candidates with an ITP principal i
 
 > We are preparing a community nomination for the Interventions Testing Program. The public cohort rows we could verify extend through 2025. Where can we find the complete list of interventions selected since then, including combination arms? Does that list cover pilots as well as lifespan cohorts, and through what date is it current?
 >
-> We have one question about the historical record. Michigan listed spermidine as a preliminary 2011 selection while pilot studies were underway. Was spermidine administered to ITP mice, and is there a public record of the final decision? [Michigan cohort account](https://websites.umich.edu/~millerr/ITP.htm)
+> Richard Miller described spermidine pilot administration at eight weeks and six months and said his team stopped before lifespan testing. Where can we find a public record of the pilot's dates, chemical form, doses and outcome? Was spermidine subsequently included in any ITP lifespan cohort? [Investigator interview](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s)
 >
 > If a complete roster is unavailable, could you identify any known pilot or lifespan-study overlap for the other nine candidates (ergothioneine, fucoxanthin, β-nicotinamide mononucleotide, rilmenidine, trans-4,4′-dimethoxychalcone, L-carnosine, L-theanine, lithocholic acid and trans-pterostilbene) or our two reserves (SRT1720 and cyanidin-3-glucoside, also called kuromanin)? For any match, the formulation, cohort and study stage would help us interpret it.
 
