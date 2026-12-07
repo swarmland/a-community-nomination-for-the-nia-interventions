@@ -68,6 +68,12 @@ In the rat feeding study, systemic exposure increased less than proportionally w
 
 Marone et al. verified dose concentration and homogeneity by HPLC during a 90-day rat study. The administered material was a gavage solution. Although the rats also received standard chow, the analytical results apply to the solution. A separate dietary study by Heath et al. found gradual erythrocyte accumulation when rats consumed a diet containing 0.1% synthetic ergothioneine. This supports checking the blood fraction and sampling time when interpreting dietary uptake, especially when comparing plasma with whole-blood results. Neither record verifies stability of the proposed ITP pellets. [Marone et al., dose-analysis methods](https://doi.org/10.1177/1091581816653375) · [Heath et al., dietary experiment and Table 2](https://doi.org/10.1042/bj0500530)
 
+### Interpretation of the high-dose rat findings
+
+Marone et al. gave synthetic EGT+ in distilled water by daily gavage to young Sprague-Dawley rats for at least 90 days, initially with ten animals per sex per group. Methods and Table 3 list 0, 400, 800 and 1,600 mg/kg body weight/day. Figure 1 instead labels the highest group 1,200 mg/kg/day. Use the dose series from Methods and Table 3. At two hours after dosing in week 12, mean plasma ergothioneine in males was 1,602 ng/mL in controls and 18,256 ng/mL in the highest-dose group. The corresponding female means were 2,484 and 19,676 ng/mL. These are single sampling-time values from a gavage experiment. [Marone et al., Methods, Table 3 and Figure 1](https://doi.org/10.1177/1091581816653375)
+
+In high-dose females, the study reported lower thymus weights and higher relative liver and kidney weights. The authors interpreted these changes as incidental and concluded that 1,600 mg/kg/day caused no adverse effects under their study conditions. EFSA reviewed the same study, considered the combination of organ-weight, blood and serum findings possible early signs of toxicity and used 800 mg/kg/day as the no-observed-adverse-effect level. These are different interpretations of the EGT+ gavage data. The Tetrahedron reproductive study used a different material in feed. Chronic safety and achieved exposure in the proposed mouse chow still require direct evidence. [Marone et al., Clinical pathology and Discussion](https://doi.org/10.1177/1091581816653375) · [EFSA assessment, §3.7.4](https://doi.org/10.2903/j.efsa.2016.4629)
+
 ## Eligibility audit
 
 | Public record checked on 2026-12-06 | Query or control | Result and coverage |
