@@ -20,4 +20,14 @@ The same patent paragraph and the deposited protocol document daily oral gavage 
 
 A separate oral pharmacokinetic experiment in rats analyzed plasma by LC–MS after dosing with purified ginkgolide B or a ginkgolide extract. The reported 0–12 h AUC values were 2,701 ± 655 and 2,889 ± 836 µg·h/L, respectively. This experiment provides formulation-specific exposure measurements. It does not identify the exposure from the late-life mouse regimen or from finished chow. [Primary rat monomer and extract comparison](https://manu41.magtech.com.cn/Jweb_clyl/EN/abstract/abstract11902.shtml)
 
+Zhao et al. randomized 15 fasted male beagles to a conventional tablet, an HME08 hot-melt-extruded capsule, or an LL06 liquid-layer pharmaceutical pellet (five per group). Each group received a single oral dose of 20 mg/kg ginkgolide B. Plasma LC–MS/MS yielded the following means and standard deviations. [Zhao et al., sections 2.1, 2.2, 2.7 and Table 5](https://doi.org/10.3390/molecules201119678)
+
+| Oral formulation | Peak plasma concentration (µg/L) | AUC from dosing to last measurable concentration (µg·h/L) |
+| --- | ---: | ---: |
+| Conventional tablet | 66.64 ± 29.30 | 236.2 ± 81.14 |
+| HME08 capsule | 309.2 ± 106.0 | 606.7 ± 125.03 |
+| LL06 pharmaceutical pellet | 192.4 ± 84.22 | 419.1 ± 55.58 |
+
+The HME08 and LL06 mean AUCs were 2.57 and 1.77 times the tablet mean, respectively. In separate plasma assay validation, samples held 30 days at −80 °C gave 93.80% and 94.69% of nominal at the two tested concentrations. Samples held six hours at room temperature showed substantial loss. These stability results apply to beagle plasma. The LL06 pellet is a pharmaceutical dosage form. To assess an ITP diet, measure ginkgolide B concentration, homogeneity and storage retention in the finished chow, and measure systemic exposure in mice consuming it. [Zhao et al., sections 2.1 and 3.3.5 and Tables 3 and 5](https://doi.org/10.3390/molecules201119678)
+
 The National Toxicology Program's two-year gavage study tested *Ginkgo biloba* extract in corn oil in B6C3F1/N mice. Liver tumors increased in several extract-treated groups, and survival fell in males at two test doses. Those outcomes concern the characterized extract. Purified ginkgolide B requires its own repeat-dose dietary safety data and a comparison of oral bolus and dietary exposure. An ITP dossier also needs lot identity and cost, feed homogeneity and retention at the proposed storage interval, intake data for both sexes and a second reviewer. [National Toxicology Program report TR-578](https://ntp.niehs.nih.gov/publications/reports/tr/tr578)
