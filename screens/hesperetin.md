@@ -66,6 +66,18 @@ During those five months, 10 of 16 vehicle mice (62.5%) and 5 of 19 hesperetin m
 
 The related 2024 skin study used nominal 0.07% H4125 hesperetin and a 3.04% propylene glycol vehicle comparison in aged WT males, from 21 months until scheduled tissue collection at 26 months. It reports higher cutaneous Cisd2, hair follicle density and sebaceous gland size with treatment. The two reports have overlapping investigators and scheduled tissue endpoints. Independent replication of the primary lifespan result remains unresolved. [Shen et al., Mouse models and Figure 4, PMID 38263133](https://doi.org/10.1186/s12929-024-01005-w)
 
+## Total plasma exposure with two oral carrier formulations
+
+Gu et al. randomized eight-week-old female Sprague–Dawley rats (180–200 g) into three groups of three and fasted them for 24 hours before oral administration. Each group received a nominal 100 mg hesperetin/kg body weight as suspension, D-α-tocopheryl polyethylene glycol 1000 succinate (TPGS) micelles or phosphatidylcholine complexes. Both formulated preparations used a 1:12 hesperetin-to-carrier mass ratio, corresponding to a nominal 1,200 mg carrier/kg body weight at the tested hesperetin dose. They sampled plasma from 0.25 through 9 hours. HPLC followed treatment with β-glucuronidase and sulfatase, so the reported total includes hesperetin released from conjugates. The assay does not quantify free hesperetin separately. [Gu et al., Methods 2.3 and 2.11, Results 3.1, PMID 30829014](https://doi.org/10.1631/jzus.B1800346)
+
+| Oral preparation | Total plasma peak (µg/mL) | Time to peak (h) | Total plasma AUC to last time point (µg·h/mL) |
+| --- | ---: | ---: | ---: |
+| Suspension | 2.64 ± 0.76 | 0.61 ± 0.24 | 3.28 ± 0.68 |
+| TPGS micelles | 20.67 ± 8.27 | 0.39 ± 0.10 | 53.01 ± 4.39 |
+| Phosphatidylcholine complexes | 33.09 ± 10.70 | 0.45 ± 0.26 | 59.13 ± 12.50 |
+
+Table 1 reports mean ± SD. The two mean AUC ratios relative to suspension are `53.01 / 3.28 = 16.16` and `59.13 / 3.28 = 18.03`. The authors found no statistically significant difference in the pharmacokinetic parameters between micelles and complexes. There was no intravenous comparison, so absolute oral bioavailability remains unresolved. These single-dose results use different carriers from the propylene glycol mouse diet and supply no direct evidence of retained concentration in finished chow, free parent exposure during feeding or chronic tolerability. ITP eligibility and dossier credit still require separate evidence. [Gu et al., Figure 7 and Table 1](https://jzus.zju.edu.cn/opentxt.php?doi=10.1631%2Fjzus.B1800346#page=7)
+
 ## Survival in worms and short-term survival in flies
 
 Wang et al. used wild-type Bristol N2 *C. elegans*, synchronized at L4 and transferred to solid growth medium with 97% hesperetin at 0, 50, 75, 100, 150 or 200 µM. The Methods describe daily survival scoring and three independent repeats. Against the untreated group, the authors report a 16.28% increase in mean lifespan (P < 0.05) and a 27.27% increase in maximum lifespan (P < 0.01) with 75 µM in Figure 2A. The other tested concentrations showed no statistically significant increases in those summaries. In Figure 3B, the authors report 43.94% and 33.3% increases in mean and maximum lifespan, respectively (both P < 0.01), with 75 µM hesperetin plus 1 mM hydrogen peroxide compared with peroxide alone. The combined treatment did not differ significantly from the untreated group on those summaries. These are author-reported percentages. The published curves and captions lack individual event times for reproducing the summaries. [Wang et al., Results 2.1–2.2, Methods 4.1–4.4 and Figures 2–3, PMID 39684858](https://doi.org/10.3390/ijms252313148)
