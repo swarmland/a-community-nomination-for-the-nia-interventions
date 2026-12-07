@@ -26,6 +26,12 @@ The carrier was Harlan Teklad Certified Rodent Diet 8728 CM. The team prepared f
 
 At the two higher target exposures, 3,000 and 4,000 mg/kg body weight/day, the investigators observed lower food consumption and body weight in males and females. They suggested palatability as an explanation and retained their reported NOAEL. For a survival experiment this matters even if the compound produces no overt toxicity: lower food intake changes both energy intake and the amount of test material consumed. Review intake and body weight alongside achieved exposure when assessing a proposed mouse diet. [Results §3.3, Figures 2–5](https://doi.org/10.1016/j.fct.2006.03.014)
 
+### Aqueous tests and sealed ingredient storage
+
+Zhejiang Tianrui's GRAS notice reports stability assays for its chemically synthesized L-theanine (at least 98% purity). In 0.2% aqueous preparations at pH 6, the reported assay changed from 99.63% to 96.80% after 24 hours at 25 °C (Table 9) and from 99.63% to 95.25% after 24 hours at 100 °C (Table 10). The separate temperature series used solutions from five production lots adjusted to pH 6. Its 100 °C row reports 99.85% at baseline and 99.01% after 24 hours (Table 11). Retain the two 100 °C results separately because the reported baseline assays and sample setups differ. [FDA inventory entry for GRN 501](https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=501&set=grasnotices) · [Notifier submission, Tables 9–11](https://manuals.plus/m/65a4417dd0b0c2d553d23f206dad4b52b77fab5869e12288d12d95221435fa73.pdf#page=21)
+
+The notifier also stored two tightly sealed ingredient samples at 25 °C. Initial HPLC assays were 99.48% for lot 20110109 and 99.34% for lot 20101228. Table 12 reports 24-month decreases of 0.33 and 0.24 percentage points, respectively. These observations apply to sealed ingredient and the aqueous results apply to buffered solution. Concentration, homogeneity and retention still need to be measured in the intended pellets after manufacture and during storage. [Notifier submission, Table 12](https://manuals.plus/m/65a4417dd0b0c2d553d23f206dad4b52b77fab5869e12288d12d95221435fa73.pdf#page=22)
+
 ## Prior ITP testing
 
 | Check on 6 December 2026 | Result |
