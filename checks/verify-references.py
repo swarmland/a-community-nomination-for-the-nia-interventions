@@ -16,8 +16,10 @@ def check_target(document, target):
     except ValueError:
         return "malformed link"
     path = unquote(destination.path)
-    if destination.hostname == "doi.org" and not DOI.fullmatch(path):
-        return "malformed DOI link"
+    if destination.hostname == "doi.org":
+        doi_path = path.removeprefix("/ra") if path.startswith("/ra/") else path
+        if not DOI.fullmatch(doi_path):
+            return "malformed DOI link"
     if destination.hostname == "pubmed.ncbi.nlm.nih.gov" and not PMID.fullmatch(path):
         return "malformed PubMed link"
     if not destination.scheme and not destination.netloc and path:

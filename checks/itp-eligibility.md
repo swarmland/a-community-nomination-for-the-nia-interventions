@@ -1,0 +1,70 @@
+# How current is the ITP eligibility search?
+
+On 6 December 2026 the indexed NIA table showed an update date of 13 April 2026. Counting rows with a cohort year in the second column and excluding the search snippet yielded 118 intervention rows through the 2025 cohort, including seven from 2024 and five from 2025. Multiple doses and start ages appear on separate rows. A separate announcement identified a selection in June 2026. This date difference affects each candidate dossier.
+
+| Control | What the sources show | How to interpret the result |
+| --- | --- | --- |
+| Alpha-ketoglutarate (AKG) | NIA records 20,000 ppm AKG in two cohorts, with treatment beginning at 18 months (2020) and seven months (2022). The ITP investigators report no significant extension with either start age. | Exclude from the untested shortlist. Preserve both ages when comparing with studies in other mouse strains. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [ITP survival study](https://doi.org/10.1007/s11357-026-02201-2) |
+| Urolithin A (Uro) | The indexed NIA table lists the 2025 cohort as in progress. [NIA table](https://www.nia.nih.gov/es/node/45) | A published lifespan result is unnecessary to establish overlap with this cohort. |
+| LNS8801 | No LNS8801 name match in the retrieved cohort rows through 2025. On 9 June 2026 the sponsor reported completed pilot testing and selection for lifespan testing in the **2026 cohort**. [Dated Linnaeus Therapeutics announcement](https://www.globenewswire.com/news-release/2026/06/09/3308743/0/en/linnaeus-therapeutics-announces-selection-of-lns8801-into-the-national-institute-on-aging-interventions-testing-program.html) | Record a sponsor-reported selection. Its announcement gives no complete roster, completed survival outcome, or proof that dosing began. |
+
+On 13 October 2026, the proposing institution, Southern Illinois University School of Medicine, named **cannabidiol and berberine** as ITP pilot selections. Searches for cannabidiol, CBD and berberine in the 118 indexed rows through 2025 returned zero matches. Keep both compounds off the replacement list pending their pilot disposition. The announcement establishes selection for pilots and leaves lifespan-study entry open. It identifies two proposals from one institution and gives no complete list of selections. [SIU School of Medicine announcement](https://aspects.siumed.org/discovery/nih-interventions-testing-program-selects-two-siu-aging-research-ideas/)
+
+The 2026 publication that includes AKG explicitly identifies its experimental cohort as **C2022**. Using publication year as cohort year would place those arms four years too late and could make a historical list look current. Record the cohort named in the methods or selection notice alongside its publication date. [ITP cohort report](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356140/)
+
+## Reserve candidates excluded by a direct match
+
+| Candidate screened | Matching ITP intervention | Decision |
+| --- | --- | --- |
+| D-glucosamine | Glucosamine sulfate (Gsa), 2025 cohort, 5,500 ppm from seven months. NIA lists testing in progress. | Exclude from the untested-compound milestone. The separate late-start mouse study is relevant to efficacy, but the NIA cohort establishes overlap. [NIA table](https://www.nia.nih.gov/es/node/45) · [Weimer et al., Figure 3](https://doi.org/10.1038/ncomms4563) |
+| 4-phenylbutyrate | PBA, 2019 cohort, 1,000 ppm from nine months. The ITP publication reports no significant lifespan effect in either sex at the dose and schedule tested. | Exclude from the milestone. Searching the full name also distinguishes PBA from other butyrate compounds. [NIA table](https://www.nia.nih.gov/es/node/45) · [ITP survival study, PMID 38041783](https://pubmed.ncbi.nlm.nih.gov/38041783/) |
+| Oxaloacetate | The ITP tested oxaloacetic acid (OAA) at a nominal 2,200 mg/kg chow. The investigators estimated that mice received at most one-quarter of the intended amount because of instability. They found no indication of a lifespan benefit in either sex. | Exclude from the untested shortlist. The formulation problem limits interpretation of the survival result while the documented administration establishes prior testing. [ITP study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3598361/) |
+
+## Selections, pilots and lifespan cohorts
+
+NIA's 18 February 2026 call sought proposals for **2027 study entry**. It set a 27 February 2026 receipt deadline and anticipated about five acceptances. It names no selected compounds. For each candidate, check announced selections for future study entry as well as cohorts already under way, and record the notice date separately from the planned entry year. [NIA call, NOT-AG-25-014](https://grants.nih.gov/grants/guide/notice-files/NOT-AG-25-014.html)
+
+NIA assigns the Steering Committee the decision on which Stage I studies proceed to Stage II. The program also distinguishes real-time sharing of pilot data among centers from public dissemination of published data. A candidate could therefore have undergone an ITP pilot without appearing in a published lifespan cohort. Record a documented pilot separately and leave its progression unresolved until a source confirms it. [NIA cooperative agreement, Sections I and VI](https://grants.nih.gov/grants/guide/rfa-files/RFA-AG-24-002.html)
+
+The separate NIA funding announcement for the Data Coordinating Center explicitly includes pilot data on drug stability, bioavailability and dose selection in the portal’s scope. It sets publication as the point when data must be public. For each portal match, record the compound, pilot endpoint and publication alongside the cohort search. A missing portal entry leaves unpublished pilots unresolved. The announcement describes the release requirement and does not inventory the records released to date. [NIA DCC funding announcement, Section I, objective 5](https://grants.nih.gov/grants/guide/rfa-files/RFA-AG-24-003.html)
+
+### A historical check on what the cohort table covers
+
+Michigan’s December 2011 ITP account names spermidine, sulforaphane, metformin, metformin plus rapamycin and ursodeoxycholic acid (UDCA) as preliminary selections. It says final selection depended on ongoing pilots. The NIA cohort table records metformin and UDCA under 2011, with dietary concentrations of 1,000 and 5,000 ppm respectively. The earlier name search found no spermidine row. This within-cohort comparison demonstrates that retrieving dated entries for the correct year can still miss a preliminary selection. The Michigan account does not say which individual pilot arms received compound. Record spermidine as preliminarily selected and seek its specific disposition before counting it. Apply the same historical-site check to future candidates. [Michigan ITP account, cohort 2011](https://websites.umich.edu/~millerr/ITP.htm) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
+## Repeating the check
+
+1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
+2. Search the compound name, aliases, salt or ester names, abbreviations and combination arms. Compare the historical and active controls above. For the announcement control, also search `LNS8801`, `LNS-8801` and `LNS 8801`.
+3. Cross-check the [ITP DCC](https://phenome.jax.org/projects/ITP1), the [ITP publication index](https://mouseion.jax.org/itp_pubs/), and dated selection announcements for the candidate itself. Preserve source links and distinguish compound administration from measurement as a metabolite.
+4. If searches return no candidate match, report the specific sources and cohort years checked. Where newer selections exist and complete coverage remains unverified, record eligibility as unresolved. A compound with unresolved eligibility needs further evidence before it counts toward the ten.
+
+### Running the row check
+
+Copy the NIA table cells to a UTF-8 text file, preserving tab or pipe separators and one row per line. From the repository root run `python3 checks/search-cohort-table.py roster.tsv trametinib taurine resveratrol spermidine SRT1720`. For the 13 April 2026 table, the check read 118 rows and returned 1, 1, 3, 0 and 0 matches respectively. The search matches whole names or phrases within the compound cell after case and punctuation normalization. Supply alternate spellings, abbreviations and salt names explicitly. Record the source, retrieval date and cohort coverage with the output. A zero result applies only to the supplied names and rows. [Row check](search-cohort-table.py)
+
+### Shortlist verification, 6 December 2026
+
+The following command checked the ten original candidates and both open reserves against the same 118 rows. Each candidate term returned zero matches.
+
+```sh
+python3 checks/search-cohort-table.py roster.tsv \
+  ergothioneine ERGO EGT spermidine fucoxanthin 'nicotinamide mononucleotide' NMN \
+  rilmenidine oxaminozoline 'S 3341' S3341 dimethoxychalcone DMC carnosine L-carnosine \
+  theanine 'lithocholic acid' lithocholate LCA pterostilbene \
+  'cyanidin-3-glucoside' 'cyanidin-3-O-glucoside' kuromanin C3G SRT1720 SRT-1720
+```
+
+Checks on the same input found nicotinamide riboside in 2016, ursodeoxycholic acid in 2011, green tea extract in 2007, trametinib in 2024 and taurine in 2025. Nicotinamide riboside and ursodeoxycholic acid are distinct from NMN and lithocholic acid respectively. The extract row has no ingredient assay. The historical preliminary selection of spermidine remains a positive finding outside this table. Each candidate still needs review against current selections and prior pilots. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [Michigan preliminary selections](https://websites.umich.edu/~millerr/ITP.htm)
+
+## Resolving the missing cohort roster
+
+NIA invites prospective applicants to discuss candidates with an ITP principal investigator before submission. A dated, complete intervention list is preferable because reviewers can repeat the check for every candidate. The following inquiry is ready for a project representative to use. [NIA program contacts](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) · [NIA description of pre-submission discussions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp)
+
+> We are preparing a community nomination for the Interventions Testing Program. The public cohort rows we could verify extend through 2025. Where can we find the complete list of interventions selected since then, including combination arms? Does that list cover pilots as well as lifespan cohorts, and through what date is it current?
+>
+> We have one question about the historical record. Michigan listed spermidine as a preliminary 2011 selection while pilot studies were underway. Was spermidine administered to ITP mice, and is there a public record of the final decision? [Michigan cohort account](https://websites.umich.edu/~millerr/ITP.htm)
+>
+> If a complete roster is unavailable, could you identify any known pilot or lifespan-study overlap for the other nine candidates (ergothioneine, fucoxanthin, β-nicotinamide mononucleotide, rilmenidine, trans-4,4′-dimethoxychalcone, L-carnosine, L-theanine, lithocholic acid and trans-pterostilbene) or our two reserves (SRT1720 and cyanidin-3-glucoside, also called kuromanin)? For any match, the formulation, cohort and study stage would help us interpret it.
+
+This draft records no contact or response. When evidence becomes available, record its date, scope and source in each affected dossier. A response about a subset of compounds or cohorts resolves only that subset.

@@ -1,0 +1,31 @@
+# Fucoxanthin · candidate under review
+
+**Decision on 6 December 2026.** Advance to independent evidence review. The longevity evidence below is from flies. The mouse studies establish oral exposure and identify a safety signal. Current ITP eligibility and stability in pelleted feed remain open.
+
+| Question | Finding | Primary evidence |
+| --- | --- | --- |
+| Did treatment affect fly survival? | At 1 µM, median lifespan increased by 14.9% in male and 6.2% in female Drosophila versus controls. Each comparison had P < 0.001. | [Moskalev et al., Table 1, PMID 29504896](https://doi.org/10.1186/s12864-018-4471-x) |
+| Does orally administered material reach mouse tissues? | Oral administration produced measurable fucoxanthinol and amarouciaxanthin A. A separate one-week feeding study in male C57BL/6J mice identified esters of these metabolites in liver and white adipose tissue. | [Distribution study, PMID 19173766](https://pubmed.ncbi.nlm.nih.gov/19173766/) and [dietary study, PMID 36608549](https://pubmed.ncbi.nlm.nih.gov/36608549/) |
+| What safety observation warrants follow-up? | Plasma total cholesterol increased in all treated groups in the mouse oral toxicity study. A separate 13-week rat study used microalgal oil containing fucoxanthin. Preserve the distinction between purified material and oil when interpreting safety. | [Mouse study, PMID 19797858](https://pubmed.ncbi.nlm.nih.gov/19797858/) and [rat oil study, PMID 21720124](https://pubmed.ncbi.nlm.nih.gov/21720124/) |
+
+## Checking the fly survival estimates
+
+Table 1 combines two replicates. Male median lifespan rose from 47 to 54 days (319 flies per arm), a 7/47 = 14.9% increase. Female median lifespan rose from 65 to 69 days (323 controls and 315 treated), a 4/65 = 6.2% increase. At the age when 90% of flies had died, the corresponding values were 68 and 71 days for males and 83 days in both female groups. The female median gain therefore did not extend to this later endpoint. The reported P values come from Gehan–Breslow–Wilcoxon comparisons of the survival curves. [Moskalev et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5836829/)
+
+## Interpreting the mouse measurements
+
+Beppu et al. administered 500 or 1,000 mg fucoxanthin/kg body weight orally for 30 days. They observed higher plasma total cholesterol in the treated groups. They also showed that fucoxanthinol interfered with the plasma bilirubin determination. That assay therefore cannot establish a biological bilirubin increase on its own. The cholesterol observation remains relevant when comparing the safety of a proposed dietary exposure. [Beppu et al., PMID 19797858](https://doi.org/10.2131/jts.34.501)
+
+In the one-week feeding study, esters of fucoxanthinol accumulated in liver and esters of amarouciaxanthin A accumulated in epididymal white adipose tissue. The investigators found these esters less readily in serum. A reviewer evaluating uptake should record the tissue and the chemical form the assay measured. Feed retention requires a separate measurement of the parent compound in chow. [Takatani et al., PMID 36608549](https://doi.org/10.1016/j.foodchem.2022.135318)
+
+## Parent compound measured in prepared mouse feed
+
+Figure 4 of a mouse feeding study reports HPLC measurements on ethanol extracts of prepared diets containing 15% or 30% Phaeodactylum tricornutum powder. The investigators found 771.1 and 1,273.18 µg fucoxanthin per gram of whole diet, respectively. These values document measurable parent compound after preparation in two algae-containing feeds. The experiment provides a feed-assay precedent. Its two measurements compare different formulations at one stage of preparation, so they cannot establish a storage interval for fucoxanthin in ITP pellets. [Primary feeding study, Figure 4 and accompanying results](https://doi.org/10.1007/s13765-016-0151-1)
+
+## ITP eligibility audit
+
+A search of the indexed NIA cohort rows through 2025 using the stems “fuco” and “fucox” returned no candidate row. Astaxanthin returned entries in the 2019 and 2022 cohorts. Astaxanthin is a distinct carotenoid. A separate page search of the ITP data portal for “fucoxanthin” returned no match. Coverage of compounds selected after the latest displayed cohort remains unresolved. [NIA supported interventions](https://www.nia.nih.gov/es/node/45) · [ITP data portal](https://phenome.jax.org/projects/ITP1)
+
+## Open requirements
+
+Identify a chemically specified source and its current price. Check feed retention immediately after processing and over the intended storage interval, identify the assayed parent compound versus its metabolites, and compare achievable mouse exposure to the safety literature. A fly-medium concentration does not determine a rodent feed concentration. Independent reviewers should verify current ITP coverage and the sex-specific survival comparisons. Reviewer sign-offs and milestone credit remain pending.

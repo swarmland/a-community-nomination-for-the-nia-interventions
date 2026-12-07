@@ -1,0 +1,50 @@
+# Nicotinamide mononucleotide · candidate under review
+
+**Decision on 6 December 2026.** The female mouse survival result warrants independent review. The full report verified here is a preprint. The identity of the intervention, the age at treatment, and the evidence available for chow delivery matter for the proposed replication.
+
+## Survival and evidence version
+
+Kane and colleagues gave male and female C57BL/6NIA mice drinking water supplying approximately 550 mg NMN/kg body weight/day, starting at 13 months. Figure 1H reports a male survival-curve log-rank P of 0.36. Figure 1I reports a female log-rank P of 0.009. The authors report an 8.5% increase in female median lifespan. The log-rank test compares survival curves, so quote it separately from the change in the median. A formal comparison between sexes requires a treatment-by-sex interaction test. [Research Square preprint, Results and Figure 1H–I](https://doi.org/10.21203/rs.3.rs-10913337/v1)
+
+The 2023 conference abstract and 2024 bioRxiv preprint report the same female effect size. The 2026 report describes two cohorts within the study. Count the versions as a single research series. Crossref identifies the 2026 record as a preprint. [Conference abstract](https://doi.org/10.1093/geroni/igad104.3459) · [2024 preprint, PMID 38979132](https://pubmed.ncbi.nlm.nih.gov/38979132/)
+
+## What the two cohorts show separately
+
+| Sex | Cohort 1, animals per arm | Cohort 1 log-rank P | Cohort 2, animals per arm | Cohort 2 log-rank P |
+| --- | ---: | ---: | ---: | ---: |
+| Male | 109 | 0.35 | 84–89 | 0.98 |
+| Female | 20 | 0.18 | 62–63 | 0.009 |
+
+Supplementary Figure 1M–P gives the cohort-level comparisons above. Among the two female cohorts analysed separately, only the larger cohort reached P < 0.05. The smaller cohort's P value leaves the size and direction of its effect uncertain without an effect estimate and interval. Comparing the two P values cannot establish an interaction with cohort. [Versioned preprint and supplement](https://doi.org/10.21203/rs.3.rs-10913337/v1)
+
+The Methods describe allocation by cage based on baseline frailty and body weight. The paper reports censoring 94 animals (16.9%): 66 for deaths or euthanasia classified as unrelated to aging and 28 for tissue collection. Its data-availability statement points to molecular datasets. I did not identify an individual-level survival file from that statement. The P values here were transcribed from the plotted panels. Reanalysis would require event time, event or censor status and reason, sex, cohort, cage and treatment for each mouse.
+
+### Overlapping animals in the frailty publication
+
+A later journal article explicitly identifies its metabolomics animals as a subset of the Kane intervention study. It included 40 females and 47 males, of whom 20 females and 23 males received NMN. Its longitudinal blood samples and frailty measurements can support analyses of those endpoints. Counting the paper as an independent survival replication would count animals from the same experiment twice. The authors link a public repository of mouse metadata, metabolite measurements and analysis code. Its stated scope covers the subset and does not establish a complete survival dataset for the parent study. [Companion paper, Methods and Data availability](https://doi.org/10.1038/s41514-025-00237-w)
+
+## Exposure and formulation
+
+Mills and colleagues studied male C57BL/6N mice given drinking-water NMN at 100 or 300 mg/kg/day for twelve months from five months of age. Their study also measured plasma NMN and liver NAD after an oral dose. This provides independent exposure evidence. The fixed-duration assessments cannot replicate the survival result. Feed manufacture, background dietary concentrations, retention during storage, current supplier and price, and chronic safety at the intended chow exposure require specific evidence. [Mills et al., Figure 1, PMID 28068222](https://pubmed.ncbi.nlm.nih.gov/28068222/)
+
+### Long-term mouse feeding precedent
+
+A separate study assigned 15 male SAMP8 mice to a positive-control group receiving AIN-93M food supplemented with 0.3 g NMN/kg feed (300 mg/kg feed), beginning at three months of age and ending at twelve months. Table 1 distinguishes this NMN group from the nucleotide-mixture groups. The investigators reported increased Sirt-1 expression in brown adipose tissue compared with standard-fed SAMP8 controls. This provides a nine-month precedent for dietary administration. The tissue endpoint supplies no estimate of lifespan or of NMN retained in stored pellets. Comparing the nominal feed concentration to the survival study’s 550 mg/kg **body weight** per day requires food intake and body weight. [Primary feeding study, Table 1 and Discussion, PMID 35889753](https://doi.org/10.3390/nu14142796)
+
+### Stability of the ingredient and the feed
+
+EFSA reviewed tests on crystalline β-NMN intended for storage in sealed containers. Three batches tested at baseline and at 24 months under 25 °C and 60% relative humidity showed unchanged measured parameters, including purity and water content. A separate liquid-matrix study identified nicotinamide (NAM) as a degradation product by LC–MS/MS. A feed assay should therefore report parent β-NMN separately from NAM and compare recovery after manufacture with recovery at the end of storage. The available ingredient and liquid results leave retention in the proposed pellets unresolved. [EFSA, §3.4.1](https://doi.org/10.2903/j.efsa.2026.10007) · [Degradation product identification, Figure 5](https://doi.org/10.1111/jocd.70222)
+
+### Interpreting the rat safety studies
+
+In a 90-day Sprague-Dawley study of NMN-C, the investigators reported no observed adverse effects at the highest oral dose tested, 1,500 mg/kg body weight/day. EFSA evaluated an applicant’s 90-day Wistar rat study with 10 animals per sex per group given 0, 200, 400 or 800 mg/kg body weight/day by gavage. The panel judged reproductive-organ changes at 800 mg/kg/day adverse and identified 400 mg/kg/day as the no-observed-adverse-effect level. These are findings for specific preparations, animals and study conditions. The mouse drinking-water survival study’s estimated 550 mg/kg/day falls between the Wistar study’s middle and high doses on a body-weight basis. This comparison flags an outcome for reviewers to examine and cannot establish a safe lifelong dietary exposure in mice. [Sprague-Dawley study, PMID 33587977](https://pubmed.ncbi.nlm.nih.gov/33587977/) · [EFSA assessment, §3.10.2](https://doi.org/10.2903/j.efsa.2026.10007)
+
+## ITP records and review
+
+On 6 December 2026, a search of indexed NIA intervention rows through 2025 for “nicotinamide”, “mononucleotide” and whole-word “NMN” returned a 2016 entry for nicotinamide riboside (NR). No row matched NMN or mononucleotide. NR is a different NAD precursor. Complete coverage of more recent selections remains open. [NIA intervention table](https://www.nia.nih.gov/es/node/45)
+
+### What the prior ITP precursor trial established
+
+In cohort 2016, UM-HET3 mice began dietary nicotinamide riboside chloride at eight months (1,000 mg salt/kg feed). The pooled three-site survival analysis found no significant effect in either sex. The investigators assayed both riboside and nicotinamide in four pellet batches. In serum, mean nicotinamide was 401 ng/mL in treated mice and 105 ng/mL in controls. Riboside was below the assay’s 500 ng/mL detection limit. For an NMN nomination, a downstream nicotinamide measurement alone would leave the identity and amount of the administered precursor unresolved. The historical trial informs the monitoring rationale while NMN eligibility remains a separate question. [Harrison et al., Table 1, Figure 3 and Experimental Procedures](https://doi.org/10.1111/acel.13328)
+
+**Verification transcript.** Queried Crossref for DOI 10.21203/rs.3.rs-10913337/v1 and confirmed title and subtype. Downloaded the versioned Research Square PDF, extracted page 78 using pdftotext, and compared the plotted values 0.36 and 0.009 to the sex labels in the Figure 1 legend and the Results. Two independent reviewer sign-offs, a complete active-cohort check, and feed feasibility remain pending.
