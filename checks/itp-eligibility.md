@@ -39,6 +39,19 @@ In an interview published 12 April 2022, Michigan ITP lead Richard Miller report
 
 In the same interview, Miller described a separate sulforaphane effort that failed to deliver enough active compound in mouse feed to engage the intended Nrf2 response. The account establishes a reported formulation and target-engagement effort. Its dates, successful delivery of a defined dose and lifespan outcome remain unresolved. The subsequent discussion about botanical preparations concerns different interventions. [Original interview, 1:08:01–1:08:33](https://www.youtube.com/watch?v=42PzfNs9egA&t=4081s)
 
+### A published late-start mitoglitazone arm missing from the C2022 snapshot
+
+The 13 April 2026 NIA snapshot has 118 rows and ten C2022 entries. Searches for `mitoglitazone` and `MSDC-0160` return zero rows. Searches for `MSDC-160` and `M160` each recover the same C2021 row, at 300 ppm beginning at seven months. The indexed NIA page checked on 7 December showed that C2021 entry and the same C2022 block. Direct page retrieval returned HTTP 405. [NIA supported interventions](https://www.nia.nih.gov/es/node/45)
+
+Korstanje et al. describe eleven distinct C2022 interventions, counting a repeat schedule as a distinct arm. The C2022 paper's `M160_late` arm began at 18 months in male and female UM-HET3 mice. Table 3 lists 300 ppm target and 126 ppm measured in food. Table 1 includes 153 males and 132 females in the treated arm. Supplementary Tables S1–S2 give 54, 48 and 51 males, and 44, 44 and 44 females at Jackson, Michigan and Texas, respectively. The site counts sum to the totals. The C2022 program publication establishes this separate historical test. Current selections and unpublished pilots still need separate coverage, and this check adds zero dossier credit. [Korstanje et al., Tables 1 and 3, PMID 41843349](https://pmc.ncbi.nlm.nih.gov/articles/PMC13356140/) · [Supplementary Tables S1–S2](https://static-content.springer.com/esm/art%3A10.1007%2Fs11357-026-02201-2/MediaObjects/11357_2026_2201_MOESM2_ESM.docx)
+
+Repeat the name and cohort counts on the tab-separated snapshot.
+
+```sh
+python3 checks/search-cohort-table.py roster.tsv mitoglitazone MSDC-160 MSDC-0160 M160
+awk -F '\t' '$2 == 2022 { count++ } END { print count }' roster.tsv
+```
+
 ## Jackson portal coverage on 7 December 2026
 
 The Mouse Phenome Database identifies ITP1 as MPD:508. Its heading shows 2004–2026. The indexed result table links cohorts from C2004 through C2021, and its linked lifespan workbooks also end at C2021. The separately linked compounds page lists studied compounds by name and gives no cohort dates. The results table is useful for published arm details and phenotype links. Verify the latest linked cohort rather than using the project heading as the data cutoff. [Jackson ITP1 results and downloads](https://phenome.jax.org/projects/ITP1) · [Jackson compounds index](https://phenome.jax.org/projects/ITP1/compounds)
