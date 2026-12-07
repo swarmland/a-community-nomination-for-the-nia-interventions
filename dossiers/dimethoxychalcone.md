@@ -5,7 +5,7 @@
 | Primary experiment | Observation | Relevance |
 | --- | --- | --- |
 | Worms and flies (Figure 1g–h and Supplementary Table 2) | The authors report approximately 20% longer median lifespan with chronic DMC at 41.6 µM in worms and 200 µM in flies. | Preserve the model and median endpoint. These concentrations describe the invertebrate experiments. |
-| Middle-aged mice, oral (Supplementary Figure 15c) | After seven days of access to Ssniff pellets supplemented with 0.25% DMC, the authors detected circulating DMC. Assuming a weight fraction, the nominal concentration equals 2.5 g/kg feed. | Supports qualitative detection after feeding. Blood concentration, absolute bioavailability and feed retention remain unmeasured. |
+| Middle-aged mice, oral (Supplementary Figure 15c) | After seven days of access to Ssniff pellets supplemented with 0.25% DMC, the authors detected circulating DMC. Assuming a weight fraction, the nominal concentration equals 2.5 g/kg feed. | Supports qualitative detection after feeding. Blood concentration, absolute bioavailability and feed retention remain unverified. |
 | Male mice, myocardial ischaemia (Figure 3) | The cardiac experiment used intraperitoneal DMC and a vehicle control. The authors assessed injury following ischaemia. | Relevant to the cardiac endpoint. The experiment used a different route and supplies no lifespan comparison. |
 
 [Primary study and supplementary material, PMID 30783116](https://doi.org/10.1038/s41467-019-08555-w)
