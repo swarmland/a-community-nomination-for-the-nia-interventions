@@ -6,10 +6,12 @@
 
 | Comparison in C57BL/6J mice | Published evidence |
 | --- | --- |
-| Females, supplementation from 4 months | Spermidine in drinking water at 0.3 mmol/L. The early-start survival cohort was female. |
+| Females, supplementation from 4 months | Spermidine in drinking water at 0.3 mmol/L. Figure 1b compares 41 treated females with 40 controls. Figure 1c uses the same 40 controls for the putrescine and spermine comparisons. |
 | Both sexes, supplementation from 18 months | Spermidine in drinking water at 3 mmol/L. Figure 1d presents the combined survival comparison. Supplementary Figure 1 reports 41 control and 44 treated males (Breslow P < 0.05), and 50 control and 42 treated females (reported P < 0.1). The pooled result cannot establish significance for each sex. |
 
 The authors used regular drinking water in controls. Preserve the tenfold difference in water concentrations when comparing schedules. The methods passage identifies the solute as spermidine. Confirmation of the starting reagent and salt form is pending. [Eisenberg et al., Figure 1 and Methods, PMID 27841876](https://doi.org/10.1038/nm.4222) · [Supplementary Figure 1](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
+
+Figure 1e reports higher whole-blood spermidine in a separate late-start male measurement (15 untreated and 18 treated mice at 24 months). This establishes systemic exposure in that measured group. It leaves exposure in the lifelong female arm and in the proposed feed unresolved. [Primary study, Figure 1e](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806691/)
 
 Supplementary Figure 1 accounts for 91 late-start controls (41 males and 50 females) and 86 treated mice (44 males and 42 females). Supplementary Figure 2f reports food and water consumption for late-start aged males in nine cages per group, four mice per cage. The cage is the unit of measurement for intake. Its mean cannot assign an individual daily dose to every mouse in the pooled survival analysis. The young female intake data in panel 2a also used cages and a different substrain (C57BL/6N). [Supplementary Figures 1 and 2, legends](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
 
