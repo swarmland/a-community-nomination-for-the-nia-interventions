@@ -20,6 +20,19 @@ The 2026 Methods specify approximately 450 mg corylin/kg feed (minimum 98% purit
 
 In the 2022 report, serum after oral gavage contained a mean of 0.68 µmol/L at one hour and 0.26 µmol/L at 15 hours (four male mice). The 2026 study also reports plasma detection after a single oral administration at 3 and 24 months of age. Neither measurement sets the steady-state exposure from a pellet. In the 2026 130-week phenotyping comparisons, the investigators report higher total cholesterol, HDL cholesterol and glucose in both sexes, and AST moving in opposite directions by sex. Figure 3 lists four mice in each old group and evaluates selected liver and kidney lesions. These outcomes help identify endpoints for repeat-dose assessment. A nomination would still need a lot-specific identity and cost, post-manufacture and storage assays in ITP chow, dietary exposure by sex, and dose-ranging clinical and organ safety. [2022 Figure 7D and pharmacokinetic methods](https://doi.org/10.1038/s41467-022-28908-2) · [2026 Figure 3 and Supplementary Figure 11](https://doi.org/10.1038/s41467-026-74184-9)
 
+### Nine-hour plasma measurements by sex and age
+
+Cheng et al. administered a single 50 mg corylin/kg body weight by oral gavage to C57BL/6J mice aged three or 24 months. They measured plasma corylin by LC–MS at nine hours, with three treated mice in each age-by-sex group. Recalculating the arithmetic mean and sample SD from column I (µmol/L) in the deposited `Fig. S11` worksheet reproduces all four entries in the supplement. [Supplementary Figure 11](https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41467-026-74184-9/MediaObjects/41467_2026_74184_MOESM1_ESM.pdf#page=22) · [Publisher source data](https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41467-026-74184-9/MediaObjects/41467_2026_74184_MOESM16_ESM.xlsx)
+
+| Age and sex | Source workbook cells | Plasma corylin at 9 hours (µmol/L, mean ± SD) |
+| --- | --- | ---: |
+| 3 months, male | I32:I34 | 0.64 ± 0.16 |
+| 3 months, female | I26:I28 | 0.69 ± 0.07 |
+| 24 months, male | I35:I37 | 0.50 ± 0.11 |
+| 24 months, female | I29:I31 | 0.52 ± 0.03 |
+
+In the acute female kidney comparison, tissue was collected nine hours after the same bolus dose. Supplementary Figure 12 reports no significant differences in phosphorylated mTOR, phosphorylated S6K or SIRT3 between treated and control mice within each age group (n = 3 per group). These measurements describe one post-dose time. They do not establish age- or sex-related pharmacokinetic differences, target engagement during long-term feeding or steady-state concentrations from the 450 mg/kg chow. Pellet retention, dose-ranging safety and current or pilot ITP eligibility remain open for this zero-credit reserve. [Cheng et al., Supplementary Figure 12](https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41467-026-74184-9/MediaObjects/41467_2026_74184_MOESM1_ESM.pdf#page=23) · [Primary study, PMID 42265126](https://doi.org/10.1038/s41467-026-74184-9)
+
 ### Metabolite signals after a bolus and a longer oral study
 
 Qin et al. administered a single 40 mg corylin/kg body weight by gavage in 0.3% sodium carboxymethyl cellulose to young male Kunming mice. They obtained mice at 6–8 weeks of age and acclimated them for a week. The Methods report plasma sampling at 0.5 and 6 hours (n = 3) and distinct collections of urine, bile and feces. Table 1 lists parent corylin at *m/z* 319.0974 and six assigned metabolite signals in plasma (M1, M2, M4, M5, M7 and M9). The proposed parent glucuronide M7 also appeared in urine and bile, and the proposed parent sulfate M11 appeared in urine and feces. Those assignments are based on mass and fragments. The study reports detections by compartment without a validated concentration–time profile for these analytes. [Qin et al., Methods §2.2, Figure 1 and Table 1, PMID 29631076](https://pmc.ncbi.nlm.nih.gov/articles/PMC6666405/)
