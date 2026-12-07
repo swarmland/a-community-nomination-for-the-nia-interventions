@@ -2,6 +2,8 @@
 
 The NIA asks applicants to assume 2,100 kg of food across the full study and report projected treatment cost in dollars per year. The scenarios below use previously studied mouse feed concentrations to show the scale of procurement. Selecting an intervention concentration requires separate evidence for exposure, tolerability and stability in the proposed diet. [ITP application instructions, section 4](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/application-instructions)
 
+The [historical ITP feed measurements](itp-finished-feed.md) show how processing, storage and preparation-to-preparation variation can change the concentration actually delivered in feed.
+
 | Historical mouse feeding study | Nominal active concentration | Active mass in 2,100 kg |
 | --- | ---: | ---: |
 | Rilmenidine, one month in young male UM-HET3 mice | 10 ppm by mass = 10 mg/kg | 21 g on the reported concentration basis. Salt form is unresolved (see below). [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) |
