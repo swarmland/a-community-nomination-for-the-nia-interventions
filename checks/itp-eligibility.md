@@ -56,6 +56,37 @@ python3 checks/search-cohort-table.py roster.tsv metformin 'ursodeoxycholic acid
 
 The portal's indexed result table had no name match for acetylcysteine or hesperetin, and neither name appeared in the indexed compounds page. The NAC paper still appears in the Jackson ITP publications collection, which covers papers rather than individual treatment arms. The published result tables and institutional publication index answer different questions. The reserve screens retain unresolved eligibility and zero dossier credit. A documented NIA or site match takes precedence over absence in the Jackson results view. [Jackson ITP publications](https://mouseion.jax.org/itp_pubs/) · [NAC screen](../screens/n-acetyl-l-cysteine.md) · [Hesperetin screen](../screens/hesperetin.md)
 
+## GeneNetwork animal-level coverage for C2011
+
+Arends et al. link a GeneNetwork phenotype resource for 24,296 ITP mice born by 20 October 2020. Their paper repository includes two GeneNetwork body-weight exports, `ITP_10003.csv` (14 November 2024) and `ITP_50601.csv` (24 March 2025). At revision `e6c268c06fed2991da734eed26c1266d9fe0a992`, the exports contain identical mouse ID, cohort, site and `Drug/Site` metadata for 24,297 unique mice in 16 cohort years through C2020, with 277 distinct raw `Drug/Site` labels. The stated paper total and these export counts differ by one. The authors separately publish a 6,438-mouse genotype analysis file. Its `treatment` field is binary and provides no drug-identity lookup. [Arends et al., data availability](https://doi.org/10.1038/s41586-026-10407-9) · [Pinned author data repository and files](https://github.com/DannyArends/UM-HET3/tree/e6c268c06fed2991da734eed26c1266d9fe0a992/DataSet)
+
+Both weight exports contain 1,309 C2011 mice across 12 `Drug/Site` labels. Michigan contributes 653 mice and Texas contributes 656. Each site has `Cont_11`, `Est_hi`, `Met`, `MetRapa`, `Prot` and `UDCA` with its own site suffix. These cover the control and the five roster entries for 17α-estradiol, metformin, metformin plus rapamycin, Protandim and ursodeoxycholic acid. Strong et al. give a Jackson site-specific survival result for metformin, and the exports contain zero C2011 Jackson mice. A separate 2020 control, `AKG_18_J`, is present in the exports and corresponds to the 18-month start in the NIA roster. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [Strong et al., metformin results, PMID 27312235](https://doi.org/10.1111/acel.12496) · [Pinned body-weight exports](https://github.com/DannyArends/UM-HET3/tree/e6c268c06fed2991da734eed26c1266d9fe0a992/DataSet/bodyweights)
+
+None of the enumerated C2011 labels matches `spermidine`, `spdm`, `spd`, `spe` or `sulforaphane` by prefix. The study exports corroborate the published C2011 arms at the two covered sites. Michigan's record still establishes preliminary selection of spermidine, with pilot administration and final disposition open. [Michigan 2011 account](https://websites.umich.edu/~millerr/ITP.htm)
+
+Download either pinned CSV, then run this check with its local filename. The metadata header begins after the export description.
+
+```sh
+python3 - ITP_50601.csv <<'PY'
+import csv
+import sys
+from collections import Counter
+
+with open(sys.argv[1], newline="") as source:
+    header = next(line for line in source if line.startswith("Index,"))
+    rows = [row for row in csv.DictReader([header, *source])
+            if (row.get("Index") or "").isdigit()]
+
+print("Unique mice", len({row["Name"] for row in rows}))
+years = {row["Year"] for row in rows}
+print("Cohort years", len(years), min(years), max(years))
+print("Drug/Site labels", len({row["Drug/Site"] for row in rows}))
+cohort = [row for row in rows if row["Year"] == "2011"]
+print("C2011 by site", Counter(row["Site"] for row in cohort))
+print("C2011 by label", sorted(Counter(row["Drug/Site"] for row in cohort).items()))
+PY
+```
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
