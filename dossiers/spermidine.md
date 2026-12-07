@@ -1,6 +1,10 @@
 # Spermidine · candidate under review
 
-**Hold spermidine outside the untested shortlist.** The Michigan ITP site names spermidine among the preliminary selections for its 2011 cohort. Its December 2011 account says final selection depended on ongoing pilots. It does not give a spermidine-specific administration record, pilot outcome or final decision. Confirm that disposition before reconsidering eligibility. [Michigan ITP site, 2011 cohort](https://websites.umich.edu/~millerr/ITP.htm)
+**Keep spermidine outside the untested shortlist.** The Michigan ITP site names it as a preliminary selection for its 2011 cohort. Michigan ITP lead Richard Miller subsequently described administering spermidine to mice in a pilot and stopping before lifespan testing. Its pilot chemical form, numerical dose, dates and underlying assay records remain open. [Michigan ITP site, 2011 cohort](https://websites.umich.edu/~millerr/ITP.htm) · [Miller interview, 12 April 2022, 1:09:44–1:11:43](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s)
+
+## Prior ITP pilot
+
+In the April 2022 interview, Miller said his team administered spermidine for eight weeks and six months. They observed no increase in spermidine in circulating or tissue samples, including liver, at either duration. The recommending investigators assayed the tissues while blinded to their assignment. Miller said the team followed their recommendations about the amount and material form and stopped when the assays showed no effect. The interview identifies neither the exact reagent nor dose, and it gives no treatment dates linking the pilot to a particular cohort. The account documents administration and the decision to stop before a lifespan study. It gives no survival outcome and does not rule out later testing under a different protocol. [Episode date and chapter index](https://www.livelongerworld.com/p/rmiller) · [Original interview, 1:09:44–1:11:43](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s)
 
 ## Primary mouse survival experiment
 
@@ -47,4 +51,5 @@ On 30 November 2026, EFSA published its assessment of the same 90-day Wistar rat
 | --- | --- |
 | [NIA supported interventions](https://www.nia.nih.gov/es/node/45) | Searched indexed cohort rows (2004–2025) for spermidine and the related compound spermine. No matching row. Coverage of selections after 2025 remains unconfirmed. |
 | [ITP DCC](https://phenome.jax.org/projects/ITP1) and [JAX publication index](https://mouseion.jax.org/itp_pubs/) | Searching the displayed pages for “spermidine” returned no matches. Publication availability can lag selection. |
+| [Michigan investigator interview](https://www.youtube.com/watch?v=42PzfNs9egA&t=4184s), checked 7 December 2026 | Eight-week and six-month pilot administration described by program investigator. No measurable increase reported and no lifespan study proceeded from that pilot. Reagent, numerical dose and cohort assignment absent from the interview. |
 | Independent reviews | Author extraction only. Two distinct reviewers must record their findings before this counts toward the milestone. |
