@@ -124,6 +124,53 @@ for cohort in ("C2011", "C2021"):
 PY
 ```
 
+### Historical treatment labels missed by name and code searches
+
+On 7 December 2026, applying the row check’s whole-phrase matching rule within each cohort to the 93 entries in the authors’ pinned `itp_experiment_references.csv` found 42 by both name and code, 29 by name alone, 11 by code alone and 11 by neither. These are counts of source entries with one or more text hits. A text hit alone leaves the regimen to verify. Some NIA entries group multiple start ages into one row. [Pinned reference CSV](https://github.com/QuantCell/body-weight-geroprotector-efficacy/blob/97a655660de7aaf6a25e3f5e7e3802d20762fe19/data/inputs/itp_experiment_references.csv) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
+| Cohort and missed labels | Match supported by the roster and original study |
+| --- | --- |
+| C2015 `rapa_hi_continuous`, `rapa_hi_cycle`, `rapa_hi_start_stop` | Rapamycin at 42 ppm from age 20 months. Separate arms continued treatment, alternated drug and off-drug months, or stopped at 23 months. [Strong et al., Table 1](https://doi.org/10.1111/acel.13269) |
+| C2016 `17aE2_16m`, `17aE2_20m` | 17α-estradiol at 14.4 ppm with separate starts at 16 and 20 months. The roster groups both starts under `17-a-estradiol (17aE2)`. [Harrison et al., Table 1](https://doi.org/10.1111/acel.13328) |
+| C2017 `RaAc_9`, `RaAc_16` | Rapamycin plus acarbose with starts at 9 and 16 months. The roster groups both ages under `Rapamycin + Acarbose (RaAc)` and lists nominal 14.7 ppm rapamycin and 1,000 ppm acarbose. [Strong et al., treatment groups](https://doi.org/10.1111/acel.13724) |
+| C2018 `Fis_On`, `Fis_Cyc` | 600 ppm fisetin from 20 months with continuous feeding or three treated days per 14-day cycle. The roster records two arms as `Fisetin (Fis)` and `Fisetin (Fis) - Cycling`. [Harrison et al., treatment groups](https://doi.org/10.1007/s11357-023-01011-0) |
+| C2020 `AKG_18`, `OH-EST` | `AKG_18` is alpha-ketoglutarate at 20,000 ppm from 18 months. `OH-EST`, called `OH_Est` in the primary paper, maps to the NIA row `16 alpha-hydroxyestradiol`, 5 ppm from 12 months. [Miller et al., Table 1](https://doi.org/10.1007/s11357-024-01176-2) · [Name correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634909/) |
+
+Two corrections apply to the C2020 article. The first, published online 15 July 2024, adds two authors and restores `AKG_Late` in Figure 3. The second, published online 19 June 2025, corrects five uses of the compound name to **16-hydroxyestradiol**, including the article title and Table 1. The indexed original text can still show 16-hydroxyestriol. The same arm code, concentration and start age link the corrected paper to the NIA row. Exact preparation beyond the names and identifiers in those sources remains unverified by this check. [Figure and authorship correction, PMID 39004654](https://pmc.ncbi.nlm.nih.gov/articles/PMC12397457/) · [Compound name correction, PMID 40536755](https://pmc.ncbi.nlm.nih.gov/articles/PMC12634909/)
+
+The command below compares each full field against the labels for its cohort. Give it the pinned author reference CSV and the tab- or pipe-separated roster snapshot used by the row check.
+
+```sh
+python3 - itp_experiment_references.csv roster.tsv <<'PY'
+import csv
+import re
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+def normalize(value):
+    value = unicodedata.normalize("NFKC", value).casefold()
+    return re.sub(r"[^\w]+", " ", value).strip()
+
+labels = defaultdict(list)
+for line in Path(sys.argv[2]).read_text(encoding="utf-8-sig").splitlines():
+    cells = [cell.strip() for cell in re.split(r"\t|\|", line.strip().strip("|"))]
+    if len(cells) >= 2 and re.fullmatch(r"20\d{2}", cells[1]):
+        labels[f"C{cells[1]}"].append(f" {normalize(cells[0])} ")
+
+counts = Counter()
+with open(sys.argv[1], newline="") as source:
+    for entry in csv.DictReader(source):
+        terms = [f" {normalize(entry[field])} " for field in ("intervention", "group")]
+        found = tuple(any(term in label for label in labels[entry["cohort"]]) for term in terms)
+        counts[found] += 1
+        if not any(found):
+            print(entry["cohort"], entry["group"], entry["intervention"])
+print("Name and code hits", dict(sorted(counts.items())))
+PY
+```
+
 ## Repeating the check
 
 1. Open the [NIA program home](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) and follow Supported Interventions. Record the retrieval date, latest actual cohort row and whether the full table was accessible. In this run, the indexed search was for `site:nia.nih.gov/es/node/45 Supported Interventions "Cinnarizine"`. It yielded rows with cohort years ranging from 2004 through 2025. The index can change.
