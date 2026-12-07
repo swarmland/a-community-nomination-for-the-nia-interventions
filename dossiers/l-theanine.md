@@ -56,4 +56,21 @@ Mooiman et al. tabulated a green tea extract with the same G6817 catalog number 
 
 Bedner et al. quantified theanine by liquid chromatography–electrospray mass spectrometry with an isotope-labelled internal standard in three green tea matrices. Their distinct powdered extract reference material (SRM 3255) assayed at 0.33 mg theanine/g. That result applies to the reference material. For the historical intervention, look for a theanine result tied to the actual G6817 lot or measure an archived feed sample alongside matched base chow. Record a matrix-specific quantitation limit, extraction recovery, and the analyte and units reported. The purified L-theanine candidate’s prior testing status remains open. [Bedner et al., Table 1 and Methods](https://doi.org/10.1007/s00216-010-3713-9)
 
+### Survival in the related green tea extract arm
+
+The C2007 ITP workbook labels 283 mice `GTE` across the three sites, all at 2,000 ppm extract beginning at four months. In females, the data include 275 control and 129 extract events, plus six control and one extract removal. In males there are 276 control and 145 extract events, plus 18 control and eight extract removals. The site-stratified tests retain the removals as right-censored at the listed ages. [Jackson C2007 lifespan workbook](https://phenome.jax.org/getcurationfile?id=804&mode=download) · [Strong et al., Methods, PMID 22451473](https://doi.org/10.1093/gerona/gls070)
+
+| Sex | Nominal log-rank P | Nominal Peto-weighted P |
+| --- | ---: | ---: |
+| Female | 0.368592 | 0.034367 |
+| Male | 0.392096 | 0.224004 |
+
+The female results reproduce the log-rank and Peto-modified Gehan values printed by Jiang et al. (0.3686 and 0.0344). Strong et al. found no significant effect by the primary log-rank analysis and reported a secondary two-sided Wilcoxon–Breslow P = 0.03 in females. No individual site reached significance in that secondary analysis. Jiang et al. describe a 5% false discovery rate threshold across 132 comparisons. The printed female value matches the unadjusted comparison above, and a separate adjusted value for that arm could not be verified. Both papers apply to the same whole-extract intervention. The records supply no L-theanine-specific survival outcome or measured exposure, and prior pilot and current eligibility for purified L-theanine remain unresolved. [Strong et al., GTE Effects on Mid-Life Survival in Females](https://pmc.ncbi.nlm.nih.gov/articles/PMC3598361/) · [Jiang et al., Table 1 and analysis methods, PMID 38630424](https://doi.org/10.1007/s11357-024-01161-9)
+
+To repeat the nominal comparisons, download the C2007 workbook and run the [survival check](../checks/c2007-green-tea-survival.py) from the repository root:
+
+```sh
+python3 checks/c2007-green-tea-survival.py ITP_C2007_Lifespan.xlsx
+```
+
 Two reviewers should verify the survival contrasts from the original figures, the related extract's formulation, and current ITP selections before this dossier is counted. No independent sign-offs have been recorded.
