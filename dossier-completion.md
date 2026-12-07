@@ -7,7 +7,7 @@ Count a dossier once it has a dated source that resolves prior and current ITP t
 | Candidate | Eligibility status | Evidence still needed | Recorded reviewers | Credit |
 | --- | --- | --- | --- | ---: |
 | [Ergothioneine](screens/ergothioneine.md) | Open after dated cohort search | Current pilot and selection coverage, chow lot background, finished-pellet recovery and dietary exposure | myxoh | 0 |
-| Spermidine | Hold after documented 2011 preliminary selection | Confirm whether ITP administered it and how the selection ended, then verify the lifespan reagent and chow evidence if eligible | myxoh | 0 |
+| Spermidine | Excluded from the untested shortlist after investigator-reported ITP pilot administration | Select a replacement once its eligibility has been verified. The spermidine pilot reagent and any later ITP testing remain open. [Eligibility audit](checks/itp-eligibility.md#a-historical-check-on-what-the-cohort-table-covers) | myxoh | 0 |
 | [Fucoxanthin](dossiers/fucoxanthin.md) | Open after dated cohort search | Current pilot and selection coverage, finished-pellet stability and chronic tolerability for the intended preparation | myxoh | 0 |
 | [Nicotinamide mononucleotide](dossiers/nicotinamide-mononucleotide.md) | Open after dated cohort search | Current pilot and selection coverage, pellet retention and long-term tolerability at achieved exposure | myxoh | 0 |
 | [Rilmenidine](dossiers/rilmenidine.md) | Open after dated cohort search | Current pilot and selection coverage, salt basis in feed, retained concentration and cardiovascular tolerability | myxoh | 0 |
