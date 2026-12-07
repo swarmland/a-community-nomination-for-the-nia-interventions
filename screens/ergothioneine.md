@@ -48,7 +48,7 @@ Tetrahedron submitted stability results for three batches of synthetic ergothion
 
 ### Measurements before and after food processing
 
-Ulziijargal et al. measured ergothioneine in bread formulations containing mushroom mycelia. The reported concentrations ranged from 1.19 to 5.29 mg/g dry matter before baking and from 0.79 to 2.10 mg/g dry matter afterward. These ranges span multiple formulations. A retention percentage requires the matched before-and-after measurements for a given formulation. The result establishes that ergothioneine was detectable after baking in these foods. Recovery of purified ergothioneine during ITP chow manufacture and subsequent storage remains unmeasured here. [Primary study, PMID 23265457](https://pubmed.ncbi.nlm.nih.gov/23265457/)
+Ulziijargal et al. measured ergothioneine in four bread formulations containing mushroom mycelia. In Table 4, the unbaked means range from 1.19 to 5.39 mg/g dry matter and the baked means range from 0.79 to 2.10 mg/g dry matter. Dividing each baked mean by its paired unbaked mean gives approximately 43%, 66%, 39% and 58% in Table 4 order. These are concentration ratios on a dry-matter basis. The total dry mass of each batch before and after baking would be needed for mass recovery. The study verifies detection after baking in these formulations. Purified ergothioneine recovery during ITP chow manufacture and storage remains unmeasured. [Primary study, Table 4, PMID 23265457](https://doi.org/10.1016/j.foodchem.2012.10.051)
 
 ## Oral exposure and safety
 
