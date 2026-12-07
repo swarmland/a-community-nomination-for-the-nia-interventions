@@ -47,6 +47,14 @@ Serum total cholesterol was higher in both supplemented high-cholesterol arms (F
 
 These comparisons support tracking serum cholesterol and liver endpoints separately at lower nominal feed concentrations in these disease models. They leave cholesterol fractions, parent/metabolite exposure, retention in finished pellets and chronic safety in aged mice open.
 
+### Parent compound and alkali-derived products
+
+Fei et al. purchased six-week-old male C57BL/6JmsSlc mice and acclimated them for one week on AIN-93G. They then randomized eight per group to AIN-93G, an unsupplemented high-fat diet, or a high-fat diet with 0.05% by weight of one of three compounds for eight weeks. The diets contained parent fucoxanthin, isofucoxanthinol or fucoxanthinol hemiketal separately, each at a nominal 500 mg/kg feed. [Fei et al., Animals and Diets and Tables 1–2](https://doi.org/10.51029/jtnrs.41.0_35)
+
+Plasma total cholesterol was 167.43 ± 6.15 mg/dL in the high-fat control, 198.73 ± 10.85 with parent fucoxanthin, 205.02 ± 4.34 with isofucoxanthinol and 169.04 ± 5.72 with fucoxanthinol hemiketal (means ± SEM). The first two supplemented groups had higher total and free cholesterol than the high-fat control (Tukey P < 0.05). The hemiketal group shared the control letter for both endpoints. HDL, AST and ALT showed no significant group differences. These are plasma endpoints in a short high-fat study of young males. They leave chronic tolerability, dietary exposure and survival at these concentrations open. [Fei et al., Table 4 and accompanying results](https://www.jstage.jst.go.jp/article/jtnrs/41/0/41_35/_pdf/-char/en#page=6)
+
+In a separate HPLC-PDA experiment, the parent peak disappeared after one hour of forced alkali treatment and two peaks appeared, which the authors assigned to isofucoxanthinol and fucoxanthinol hemiketal. Those observations apply to the analytical preparation. A finished-feed assay would need to establish whether either product forms during pelleting or storage and how much parent compound is retained. [Fei et al., Alkali Treatment, HPLC Condition and Figure 1](https://doi.org/10.51029/jtnrs.41.0_35)
+
 ## Parent compound measured in prepared mouse feed
 
 Figure 4 of a mouse feeding study reports HPLC measurements on ethanol extracts of prepared diets containing 15% or 30% Phaeodactylum tricornutum powder. The investigators found 771.1 and 1,273.18 µg fucoxanthin per gram of whole diet, respectively. These values document measurable parent compound after preparation in two algae-containing feeds. The experiment provides a feed-assay precedent. Its two measurements compare different formulations at one stage of preparation, so they cannot establish a storage interval for fucoxanthin in ITP pellets. [Primary feeding study, Figure 4 and accompanying results](https://doi.org/10.1007/s13765-016-0151-1)
