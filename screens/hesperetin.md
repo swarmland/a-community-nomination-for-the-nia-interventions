@@ -10,7 +10,20 @@ Yeh et al. followed naturally aged wild-type male mice on a C57BL/6 background. 
 
 The dietary methods specify Sigma H4125 hesperetin (>95% HPLC area) and an AIN-93G purified diet. Supplementary Table S2 records 0.07% hesperetin by feed weight and 3.04% propylene glycol by feed weight for each of the active and vehicle diets. The hesperetin concentration is 700 mg/kg feed (0.07 ÷ 100 × 1,000,000). Figure 1A labels the dose 100 mg/kg body weight/day. At that stated feed concentration, the dose implies daily feed intake of roughly 14.3% of body weight. The ITP application’s 30 g body weight and 5 g daily feed assumptions would instead imply about 117 mg/kg body weight/day at 700 mg/kg feed. These are conversions from stated inputs. The animals’ individual intake and achieved dose need separate verification. [Yeh et al., Methods and Supplementary Table S2](https://doi.org/10.1186/s12929-022-00838-7) · [NIA application instructions](https://www.nia.nih.gov/es/node/34031)
 
-After four months of dietary treatment, LC–MS/MS detected hesperetin, hesperetin-7-O-glucuronide and hesperetin-7-O-sulfate in serum, liver, skeletal muscle and heart. Sampling was performed after a six-hour fast and a two-hour refeeding window. That design supplies tissue exposure at a stated collection point. The authors report no toxicity signal in their six-month serum panel or seven-month blood-count panel in old males, within the measured endpoints. The application would still need a defined lot and stereochemical specification, pellet assay, retention and homogeneity data, and exposure and tolerability evidence relevant to both sexes and to the ITP chow matrix. [Yeh et al., Methods and Supplementary Figures S2–S4](https://doi.org/10.1186/s12929-022-00838-7)
+### Measured exposure and tolerability in mice
+
+After four months of dietary treatment, Yeh et al. used LC–MS/MS to measure parent hesperetin and two conjugates. Supplementary Figure S4A labels the wild-type males as 8–10 months old without specifying when that age applies. The protocol used a six-hour fast from 2 to 8 p.m. and two hours of refeeding with the hesperetin diet before sample collection. The concentrations below are the printed means ± SD in ng/g for all matrices, including serum. [Yeh et al., LC–MS/MS Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9310407/) · [Supplementary Figure S4A–D](https://static-content.springer.com/esm/art%3A10.1186%2Fs12929-022-00838-7/MediaObjects/12929_2022_838_MOESM1_ESM.pdf#page=9)
+
+| Matrix | Hesperetin (ng/g) | Hesperetin-7-O-glucuronide (ng/g) | Hesperetin-7-O-sulfate (ng/g) |
+| --- | ---: | ---: | ---: |
+| Serum | 14.3 ± 15.8 | 1853 ± 1154 | 154.6 ± 124.4 |
+| Liver | 1124 ± 1089 | 1794 ± 1285 | 962.6 ± 840.4 |
+| Skeletal muscle (femoris) | 5.4 ± 5.1 | 87.4 ± 87.4 | 21.6 ± 15.1 |
+| Heart | 10.7 ± 15.5 | 114.0 ± 94.6 | 22.3 ± 11.3 |
+
+Glucuronide has the highest printed mean in each matrix. These data give one sampling point after refeeding. They do not establish a concentration–time profile, absolute bioavailability or exposure at the 21-month start of the survival study. [Supplementary Figure S4](https://static-content.springer.com/esm/art%3A10.1186%2Fs12929-022-00838-7/MediaObjects/12929_2022_838_MOESM1_ESM.pdf#page=9)
+
+Supplementary Figure S2 reports serum biochemistry after treatment from 20 to 26 months, including lower AST versus the aged vehicle group. Supplementary Figure S3 reports a blood-count panel after treatment from 19 to 26 months, including a lower neutrophil percentage versus the aged vehicle group. The authors found no signal of toxicity within the measured endpoints in these male comparisons. The proposed chow still needs a defined lot and stereochemical specification, pellet assay, retention and homogeneity data, and relevant exposure and tolerability data in both sexes. Current ITP disposition and a second distinct review remain open. [Supplementary Figure S2](https://static-content.springer.com/esm/art%3A10.1186%2Fs12929-022-00838-7/MediaObjects/12929_2022_838_MOESM1_ESM.pdf#page=7) · [Supplementary Figure S3](https://static-content.springer.com/esm/art%3A10.1186%2Fs12929-022-00838-7/MediaObjects/12929_2022_838_MOESM1_ESM.pdf#page=8)
 
 ### Stereochemistry and intravenous exposure
 
