@@ -21,12 +21,13 @@ The credit column sums to **0**. Every row still needs a second reviewer. [Sperm
 
 ## Reserve decisions
 
-The four reserve screens provide different kinds of supporting evidence. All four need dated evidence on ITP selection and pilot status, relevant safety and formulation data, and two distinct reviewers before they can count.
+The reserve screens below provide different kinds of supporting evidence. Each needs dated evidence on ITP selection and pilot status, relevant safety and formulation data, and two distinct reviewers before it can count.
 
 | Reserve | Survival and oral evidence | Open evidence needed | Credit |
 | --- | --- | --- | ---: |
 | [Hesperetin](screens/hesperetin.md) | Male wild-type mice on a C57BL/6 background. Late-start survival comparison against matched vehicle with 0.07% hesperetin in purified feed. Small vehicle group. The paper measures parent and conjugate exposure at a specified time and checks selected serum and blood-count endpoints. | Verify current ITP status, then prioritize finished-pellet assay, retention, intake and safety evidence relevant to both sexes. | 0 |
 | [N-acetyl-L-cysteine](screens/n-acetyl-l-cysteine.md) | Male survival improved in the UM-HET3 water experiment; female survival showed no significant effect. Treatment reduced intake. The glycine combination is a separate experiment. | Obtain the program disposition of the published NAC arm. Establish exposure and tolerability under an intake-controlled chow regimen before interpreting the male signal for a nomination. | 0 |
+| [N-acetyl-L-carnosine](screens/n-acetyl-l-carnosine.md) | A preprint reports higher female C57BL/6 survival through a scheduled six-month endpoint with drinking-water administration. The male comparison showed no improvement. | Verify current and pilot ITP status, follow animals through natural lifespan, and establish finished-feed exposure and repeat-dose safety. | 0 |
 | [SRT1720](screens/srt1720.md) | Standard-diet survival evidence in male C57BL/6J mice with a nominal chow concentration. The separate older high-fat cohort has conflicting published summaries. A gavage study in leptin-deficient mice reported deaths in its treated group. | Resolve the older-cohort records before pooling. Obtain evidence of finished-feed retention and an exposure margin for chronic chow administration before selecting a dose. | 0 |
 | [Cyanidin-3-glucoside](screens/cyanidin-3-glucoside.md) | Direct survival evidence in worms and flies. Mouse feeding studies measured metabolism and disease outcomes. A separate gavage experiment measured systemic exposure. | Establish mouse survival evidence relevant to the proposed context, verify the chemical form in feed and measure finished-pellet recovery and dietary exposure. Determine whether any listed mixture included the candidate. | 0 |
 
