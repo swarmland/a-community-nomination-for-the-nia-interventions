@@ -45,4 +45,6 @@ If eligibility can be resolved, hesperetin is a candidate for further formulatio
 
 Taurine and trametinib have confirmed NIA ITP overlap and receive zero credit. [Taurine screen](screens/taurine.md) · [Trametinib screen](screens/trametinib.md)
 
+Kaempferol is set aside after statistically nonsignificant survival comparisons at two doses in late-life C57BL/6J chow. Its eight-week functional and male tolerability findings do not change the lifespan priority. [Kaempferol screen](screens/kaempferol.md)
+
 When evidence arrives, link the dated eligibility record and both reviewer findings, identify the dossier revision, and record the evidence that resolves the open scientific questions. Recompute the credit sum from the ten candidate rows. If a reserve replaces a candidate, record the replacement and its evidence before counting it.
