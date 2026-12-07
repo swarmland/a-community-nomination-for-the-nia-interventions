@@ -13,6 +13,10 @@ The authors used regular drinking water in controls. Preserve the tenfold differ
 
 Supplementary Figure 1 accounts for 91 late-start controls (41 males and 50 females) and 86 treated mice (44 males and 42 females). Supplementary Figure 2f reports food and water consumption for late-start aged males in nine cages per group, four mice per cage. The cage is the unit of measurement for intake. Its mean cannot assign an individual daily dose to every mouse in the pooled survival analysis. The young female intake data in panel 2a also used cages and a different substrain (C57BL/6N). [Supplementary Figures 1 and 2, legends](https://push-zb.helmholtz-munich.de/deliver.php?id=16714)
 
+### Reagent reported for the related cardiac cohort
+
+A later analysis of cardiac samples from the broader experiment reports Sigma–Aldrich S2626 in the drinking water of older male C57BL/6J mice. The supplier identifies S2626 as spermidine free base (CAS 124-20-9, molecular weight 145.25 g/mol). For that cohort, 3 mmol/L corresponds to 435.75 mg free base/L before accounting for intake. The sampled cardiac cohort was followed for six months before collection. The later report does not document the material used in each lifespan arm, so the original survival-cohort reagent remains unresolved. Its product identifier also differs from the trihydrochloride salt used in the rat feeding safety study below. [Cardiac sample study, Methods §2.1](https://doi.org/10.1111/joa.13618) · [Supplier specification](https://www.sigmaaldrich.com/IN/en/specification-sheet/sigma/s2626)
+
 ## Diet and exposure
 
 A separate experiment measured spermidine by HPLC in pelleted mouse feeds. The low, moderate and high diets contained 224, 434 and 1,540 nmol/g, respectively. Spermine and putrescine also varied, so survival in these groups cannot isolate the effect of spermidine. These measurements document a dietary background in that experiment. The baseline concentration in the Eisenberg survival cohort and the proposed ITP diet remain unverified. [Soda et al., Methods, PMID 23696883](https://doi.org/10.1371/journal.pone.0064357)
