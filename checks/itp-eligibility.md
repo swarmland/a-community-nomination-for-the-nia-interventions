@@ -113,6 +113,68 @@ python3 checks/search-cohort-table.py roster.tsv \
 
 Checks on the same input found nicotinamide riboside in 2016, ursodeoxycholic acid in 2011, green tea extract in 2007, trametinib in 2024 and taurine in 2025. Nicotinamide riboside and ursodeoxycholic acid are distinct from NMN and lithocholic acid respectively. The extract row has no ingredient assay. The historical preliminary selection of spermidine remains a positive finding outside this table. Each candidate still needs review against current selections and prior pilots. [NIA cohort table](https://www.nia.nih.gov/es/node/45) · [Michigan preliminary selections](https://websites.umich.edu/~millerr/ITP.htm)
 
+## PubMed publications indexed under ITP grants
+
+On 7 December 2026, the PubMed Grants and Funding search below returned 172 records. The awards cover Michigan (U01AG022303), Texas (U01AG022307), Jackson (U01AG022308) and the Data Coordinating Center (U24AG066346). The search uses the institute and serial number in PubMed's `[gr]` field. PubMed funding links can describe shared resources or underlying data. They can also miss publications with incomplete funding metadata. [PubMed field documentation](https://www.nlm.nih.gov/oet/ed/pubmed/mesh/mod04/03-500.html) · [Michigan award](https://taggs.hhs.gov/Detail/AwardDetail?arg_AwardNum=U01AG022303&arg_ProgOfficeCode=102) · [Texas award](https://taggs.hhs.gov/Detail/AwardDetail?arg_AwardNum=U01AG022307&arg_ProgOfficeCode=102) · [Jackson award](https://taggs.hhs.gov/Detail/AwardDetail?arg_AwardNum=U01AG022308&arg_ProgOfficeCode=102) · [Data Coordinating Center award](https://taggs.hhs.gov/Detail/AwardDetail?arg_AwardNum=U24AG066346&arg_ProgOfficeCode=102)
+
+```text
+AG022303[gr] OR AG022307[gr] OR AG022308[gr] OR AG066346[gr]
+```
+
+All 172 PubMed XML articles were retrieved with the NLM ESearch and EFetch utilities. The case-insensitive regular expressions below were applied to title and abstract text only. Each count is the number of matching articles. [NLM E-utilities documentation](https://www.ncbi.nlm.nih.gov/books/NBK25501/)
+
+| Candidate | Regular expression | Matches |
+| --- | --- | ---: |
+| Ergothioneine | `ergothione?in` | 0 |
+| Spermidine | `spermidine\|124[- ]20[- ]9\|334[- ]50[- ]9` | 0 |
+| Fucoxanthin | `fucoxanthin` | 0 |
+| Nicotinamide mononucleotide | `nicotinamide\W+mononucleotide\|\bNMN\b` | 0 |
+| Rilmenidine | `rilmenidine` | 0 |
+| 4,4′-Dimethoxychalcone | `dimethoxy[\s-]*chalcone` | 0 |
+| L-carnosine | `\bcarnosine\b\|beta.alanyl.l.histidine` | 0 |
+| L-theanine | `theanine\|ethylglutamine` | 0 |
+| Lithocholic acid | `lithochol(?:ic\s+acid\|ate)` | 0 |
+| Pterostilbene | `pterostilbene` | 0 |
+
+To repeat the check, run the following and enter each expression from the table at the prompt. Table cell escapes before expression alternation bars are Markdown formatting. The script checks that every returned PMID is present in the export.
+
+```python
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+term = "AG022303[gr] OR AG022307[gr] OR AG022308[gr] OR AG066346[gr]"
+query = urllib.parse.urlencode(dict(db="pubmed", term=term, retmax=1000, retmode="json"))
+with urllib.request.urlopen(base + "esearch.fcgi?" + query, timeout=30) as response:
+    search = json.load(response)["esearchresult"]
+pmids = search["idlist"]
+assert len(pmids) == int(search["count"])
+time.sleep(0.5)
+query = urllib.parse.urlencode(dict(db="pubmed", id=",".join(pmids), retmode="xml"))
+with urllib.request.urlopen(base + "efetch.fcgi?" + query, timeout=30) as response:
+    articles = ET.parse(response).findall("./PubmedArticle")
+records = {}
+for entry in articles:
+    citation = entry.find("MedlineCitation")
+    fields = citation.findall("Article/ArticleTitle") + citation.findall(
+        "Article/Abstract/AbstractText"
+    )
+    records[citation.findtext("PMID")] = " ".join("".join(field.itertext()) for field in fields)
+assert set(records) == set(pmids)
+print(len(records), "title and abstract records")
+while pattern := input("Pattern (empty to finish): "):
+    matches = [pmid for pmid, text in records.items() if re.search(pattern, text, re.I)]
+    print(len(matches), ", ".join(matches))
+```
+
+N-acetyl-L-cysteine matched PMID 20819793 (`acetyl[\s-]*(?:l[\s-]*)?cysteine`). Its funding link and UM-HET3 experiment establish association with a publication. The official disposition of the NAC arm remains open. The alpha-ketoglutarate control (`ketoglutaric\s+acid|ketoglutarate`) matched PMIDs 41843349 and 38753230. PMID 41843349 names AKG in its C2022 study. PMID 38753230 identifies AKG as a tested C2020 arm in the abstract even though its title names other interventions. Check the primary methods and cohort table for each arm before interpreting a publication match. [NAC study](https://pubmed.ncbi.nlm.nih.gov/20819793/) · [AKG C2022 study](https://pubmed.ncbi.nlm.nih.gov/41843349/) · [AKG C2020 study](https://pubmed.ncbi.nlm.nih.gov/38753230/) · [NIA cohort table](https://www.nia.nih.gov/es/node/45)
+
+Spermidine returned zero matches even though Michigan lists it as a preliminary C2011 selection. Sulforaphane, a second preliminary selection on the same page, also returned zero matches for `sulforaphane`. This title and abstract search leaves current selections, pilots, full text and supplementary materials outside its coverage. Dossier eligibility stays open. [Michigan C2011 record](https://websites.umich.edu/~millerr/ITP.htm)
+
 ## Resolving the missing cohort roster
 
 NIA invites prospective applicants to discuss candidates with an ITP principal investigator before submission. A dated, complete intervention list is preferable because reviewers can repeat the check for every candidate. The following inquiry is ready for a project representative to use. [NIA program contacts](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/) · [NIA description of pre-submission discussions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp)
