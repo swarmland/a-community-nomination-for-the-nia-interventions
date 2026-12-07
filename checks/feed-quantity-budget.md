@@ -60,6 +60,18 @@ At 2.5 g/kg feed, 2,100 kg of chow requires 5,250 g active. Fisher Scientific’
 
 The deposited mouse record describes 10 ppm rilmenidine in feed. It does not specify whether that concentration is expressed as free base or weighed salt. PubChem gives the free base (CAS 54187-04-1) a molecular weight of 180.25 g/mol. Sigma’s R134 hemifumarate (CAS 207572-68-7) has a formula weight of 238.28 g/mol per mole of rilmenidine. On that basis, pure hemifumarate is 75.65% rilmenidine by mass. If the 10 ppm target is free-base equivalent, the 21 g requirement corresponds to **27.76 g of pure hemifumarate**. If it is weighed hemifumarate, 21 g of salt supplies **15.89 g free-base equivalent**. Resolve the original material and concentration basis before pricing a reproduction. Lot assay and manufacturing losses are additional inputs. [Deposited feeding record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6267543) · [PubChem free base](https://pubchem.ncbi.nlm.nih.gov/compound/68712) · [Supplier salt specification](https://www.sigmaaldrich.com/US/en/product/sigma/r134)
 
+### Rilmenidine catalog pack scenarios, 7 December 2026
+
+Cayman's US catalog entry lists free-base item 32879 (CAS 54187-04-1, catalog purity ≥95%) at USD 920 per 1 g pack. MedKoo lists hemifumarate item 574387 (CAS 207572-68-7, catalog purity >98% or as given in the lot certificate) at USD 3,850 per 1 g pack. The examples use hypothetical lot assays of 95% free base or 98% hemifumarate **by mass as supplied**. The catalog purity values leave that mass basis unverified. [Cayman item 32879](https://www.caymanchem.com/product/32879/rilmenidine) · [MedKoo item 574387](https://www.medkoo.com/products/38735)
+
+| Concentration basis and material | As-supplied material required | 1 g packs | Full-study ingredient subtotal |
+| --- | ---: | ---: | ---: |
+| 21 g free base from free-base material | 22.11 g | 23 | USD 21,160 |
+| 21 g hemifumarate from salt material | 21.43 g | 22 | USD 84,700 |
+| 21 g free-base equivalent from salt material | 28.33 g | 29 | USD 111,650 |
+
+Divide the target mass by 0.95 for the base, 0.98 for the salt, or 0.98 × 180.25 ÷ 238.28 for base equivalent from the salt. Masses are rounded up to 0.01 g and pack counts are rounded up to whole packs. These scenarios cover 2,100 kg of treated feed before manufacturing losses, freight, testing or feed costs. The historical concentration basis, suitable bulk lots, quantity pricing and annual purchase schedule remain open.
+
 ## L-theanine ingredient estimate, 6 December 2026
 
 The survival study estimated intake at 6 mg/kg body weight/day from drinking water. Under the NIA assumptions of a 30 g mouse consuming 5 g feed/day, the same nominal daily intake corresponds to 0.18 mg per mouse per day, or 36 mg/kg feed. Across 2,100 kg of feed that gives **75.6 g active L-theanine** before manufacturing losses. The route change leaves actual intake and tissue exposure unverified. [Study table](https://dfns.u-shizuoka-ken.ac.jp/labs/tsc/thesis/0601.pdf#page=3) · [NIA application instructions](https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/application-instructions)
